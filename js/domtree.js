@@ -1,4 +1,4 @@
-/* bbauska/Brians-Template/js/domtree.js for Brians-Template.bauska.org */
+/* bbauska/Out-of-the-Shadows/js/domtree.js for shadows.bauska.org */
 const width = 500;
 const height = 600;
 const quantity = 150;
