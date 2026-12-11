@@ -3,8 +3,8 @@
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <!-- from the book -->
 <h2>OUT OF THE SHADOWS<br>
-REVEALING THE TRUTH ABOUT<br>
-NON-HUMAN INTELLIGENT LIFE</h2>
+<i>REVEALING THE TRUTH ABOUT<br>
+NON-HUMAN INTELLIGENT LIFE</i></h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <cite>JAY STRATTON</cite>
 
