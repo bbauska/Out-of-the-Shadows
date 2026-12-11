@@ -1,24 +1,33 @@
-OUT OF THE SHADOWS
-REVEALING THE TRUTH ABOUT 
-NON-HUMAN INTELLIGENT LIFE
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<!-- README.md of Out-of-the-Shadows for shadows.bauska.org -->
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<!-- from the book -->
+<h2>OUT OF THE SHADOWS<br>
+REVEALING THE TRUTH ABOUT<br>
+NON-HUMAN INTELLIGENT LIFE</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<cite>JAY STRATTON</cite>
 
-JAY STRATTON
-
-Dedication
-
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h3>Dedication</h3>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <cite>This book is dedicated my wife, Michele, and my sons, Chris and Jonny, who
 courageously lived this journey with me.<br/>
 And in loving memory of my mother, who taught me to persevere when the
 path wasn’t easy. I wish you could have seen this day.</cite>
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Contents
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Cover 
 Title Page
 Note to Readers
 Dedication
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Forward
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Awakening
 
@@ -91,6 +100,7 @@ Awakening
 67. The Way Forward
 68. Why Me?
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Acknowledgments
 Appendix A: Acronyms
 Appendix B: The Defense Intelligence Reference Documents (DIRDs)
@@ -103,6 +113,7 @@ About the Author
 Copyright
 About the Publisher
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Foreward
 For over fifty years, I have worked as a senior scientist in classified
 programs for the intelligence community and the Department of War,
@@ -745,3 +756,2816 @@ deployment to Baghdad, Iraq. I was headed into a war zone, embedded
 within one of the most complex intelligence operations of the post-9/11
 era. In hindsight, I can’t help but wonder if they were intentionally
 pulling my focus away from my pursuit of the truth about UAP.
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch4">4. Baghdad Station</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+In June of 2006, I arrived at a classified airstrip and boarded a plane
+bound for Baghdad. I was part of the CIA’s mission to support the
+Global War on Terror. For me, this mission had a weight that went
+beyond orders. The need to support the Global War on Terror wasn’t
+just a call to duty; it was personal.
+
+As the plane took off, I thought back to Tuesday, the 11th of
+September, 2001. It started like any other day. I was at my desk at ONI
+in Washington, D.C., before most people were even awake. We had just
+finished listening to the global threat update that was piped over from
+the office of the Chief of Naval Operations in the Pentagon. It was only
+about 6:30 a.m. when my supervisor at the time, Brad, came over and
+told me that there was an important meeting in the Pentagon that he
+couldn’t make and asked me to attend it for him.
+
+My meeting was at 9:00 a.m. on the fourth deck near the third
+corridor in the E-Ring, which is the outermost ring of the Pentagon. For
+insiders, this is very near the South Parking entrance. I arrived early,
+probably around 8:30 a.m. One thing about Navy and Marine Corps
+offices: We always had coffee available, so I made my way to it and
+poured a cup. Moments later, a plane flew into the North Tower of the
+World Trade Center. We all huddled around the very small TV in the
+coffee room and watched the coverage. At 9:03 a.m. a second plane hit
+the South Tower.
+
+It didn’t take us long to realize that we were under attack, and that
+everything was about to change. At about 9:30 a.m., we forced
+ourselves to suppress the anger rising inside us and reluctantly started
+working our way into the small conference room for the meeting that
+still had to happen. A Marine Major was standing next to me as we
+looked out the window into the South Parking lot and talked about the
+morning’s attack while others funneled in.
+
+A flash of light caught my eyes and I started to focus on what I was
+seeing. The Major yelled, “Oh fuck, it’s an airplane!” He was right. Very
+clearly, I saw an airplane coming our way. Its right wing was dipped,
+and it was heading right for us. Before we could do anything else, there
+was this incredibly loud sound, like a fast-moving freight train next to a
+building that is too close to the tracks. Everything went dark upon
+impact. We took cover as parts of the ceiling fell down on us. A harsh
+smoke that smelled like fuel, melting rubber, and other elements filled
+the room. You could taste it.
+
+In a room full of Marines, there weren’t any screams, just a loud and
+resounding “what the fuck!” After the shock subsided, we moved with a
+purpose through the dark room, working our way down the lines of
+cubicles, making sure everyone was up and moving toward the doors.
+There were a couple of secretaries that were in a daze—confused, upset,
+in shock—we had to get them up and moving. My earlier experience in
+the Army was useful: I issued direct and forceful commands to “get up
+and move!” We cleared our spaces and made our way downstairs to the
+exit, along with an estimated 20,000 of our colleagues. Of course, I
+knew, as we all knew, some would not make it out that day.
+
+As I made it into the sunlight, smoke billowed out of the Pentagon,
+and I realized how close the attack had been to the room we were in.
+
+I pulled out my trusty Motorola StarTAC and called ONI to let them
+know that the Pentagon had been hit. They asked if there were any
+more planes or damage. I looked toward the Capitol and the White
+House first, and seeing no smoke or aircraft, I told them that I thought
+this was it. Then I immediately called Michele. I let her know what had
+happened and that I was all right. I could hear the emotion on the other
+end of the phone, but at that point my connection died, and all I heard
+was a fast-beeping sound. The network was saturated. I put my phone
+away and stood there trying to decide my next move, realizing my
+generation’s war had just begun.
+
+I can remember it vividly, the sounds, the smells, the people’s faces.
+I was in a war zone on U.S. soil. The first since Pearl Harbor. Suddenly,
+one of the Pentagon police officers started yelling, “Move away from the
+building, there’s another plane coming!” While scanning the skies, I
+moved farther away and over toward the road on the River Entrance
+side of the Pentagon. I knew I had to get home to Michele and the kids.
+
+Our boys were only eight and four years old at the time, and the
+shock of watching all this happen on TV, not knowing if I was okay,
+was very hard for them. Fortunately, I was one of the lucky ones who
+made it home to my family.
+
+Of the Pentagon employees who were present that day, 125 people
+never got to go home to their families, including 8 of my teammates at
+ONI: Commander Dan Shanower; Lieutenant Commander Otis Vincent
+Tolbert, whom I called Vince; “Angie” Houtz; Lieutenant Jonas Panik;
+Lieutenant Darin Pontell; “Jerry” Moran; Information Systems
+Technician First Class Julian Cooper; and Mr. Brady Howell. I was
+closest with Vince, who was on a rotational assignment from an ONI
+group called Strike Projection Evaluation and Anti-air Research (better
+known across the Navy simply as SPEAR), a group that I would go on to
+lead in later years. That morning, we had gotten donuts and sent out an
+email to let everyone know. Vince replied all, “I’ll come over after our
+briefs, save me a Boston Cream.” To this day, every 9/11, his closest
+friends and I eat Boston cream donuts in his honor.
+
+The work ahead of me in Baghdad was complicated and, at times,
+frustrating, but the memory of 9/11 reminded me of why I was there. I
+knew that every piece of intel, every assessment could make the
+difference in preventing another terror attack on American soil.
+Baghdad was a world like no other, loud, tense, and unforgiving. As
+part of a two-man team operating in the heart of the city, I was
+embedded within the CIA’s Directorate of Operations.
+
+The CIA operated differently than anything I had been a part of.
+Whereas military units typically focused on collecting and acting on
+observable threats and facts, much of the agency’s work centered on
+shaping perceptions, framing events, steering narratives, and using
+influence as an operational tool. Influence can protect troops and
+sources, but it can also be used to hide, divert, and entrench in secrecy.
+
+I spent hours in the field with Iraqis, watching the small mercies and
+the daily horrors of life in a country ripped apart by sectarian violence,
+criminality, and the long echoes of Saddam’s repression. Checkpoints
+were sparse, gunfire could erupt without warning, and civilians came to
+you with desperate, personal pleas, “Help me find my son,” “My mother
+is dying,” “I have information about an armed cell.”
+
+Those encounters were raw and human. People looked at us as if we
+could fix what had gone wrong overnight. But beneath every appeal
+was the institutional reality: a tangled web of authorities and agendas.
+The ambassador, the Multi-National Force Commander, the military
+chain of command, and my boss, the CIA’s Chief of Station, all claimed
+different priorities. That bureaucratic friction was not merely annoying;
+it shaped who got information, who acted on it, and who paid the price
+for delays or secrecy.
+
+In the intelligence business we say, “If it isn’t in writing, it didn’t
+happen.” So the hours and hours of conversations, images I captured, or
+documents I retrieved would have to be logged as quickly as possible,
+making for very long days. These raw intelligence reports would detail
+the who, what, when, where, and why for all-source analysts back in
+D.C. and elsewhere.
+
+The work was relentless. By the time I finished one report, new
+information was already coming in, forcing me to stay ahead of a flood
+that never slowed. Every detail mattered, because once the raw
+reporting left my hands, it took on a life of its own. Analysts,
+policymakers, even the President might make decisions based on what I
+wrote. That’s a heavy weight to carry, but that was the job. No excuses,
+no shortcuts. Accuracy was everything, or at least it should have been.
+
+I saw firsthand how the reports I authored, detailing threats or
+regional instability, would often be rewritten as they moved up the
+chain at the agency. By the time they reached policymakers in
+Washington, the message had been altered, not by accident, but by
+design, to serve the agency’s strategic narrative. The raw truth from the
+field was too often sacrificed to bureaucratic convenience, massaged
+until it fit what headquarters wanted to see. It made me realize that for
+the CIA, reality is negotiable, and bureaucracy can be as dangerous as
+any enemy.
+
+The CIA is the only agency authorized to conduct both clandestine
+and covert operations, hidden even from Congress, legally deniable;
+they possess tools most Americans would struggle to imagine. They can
+shape foreign events, deploy special operations forces under their
+authority, and act without legislative oversight. Even the President’s
+communications with the agency are shielded by executive privilege.
+It’s not just secrecy. It is autonomy.
+
+My experience with the CIA left a mark. If battlefield intelligence
+could be reshaped to fit a narrative, what else had been? I remember
+thinking: Could the same mechanisms have been applied to the UAP
+topic? Was the agency involved in scrubbing DIA’s UAP files before I
+arrived? Were they the hidden hand silencing eyewitnesses and
+controlling the black UAP program?
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch5">5. Skinwalker Ranch</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+By February of 2007, I was back in the office at DIA, getting up to speed
+on what I’d missed while in Iraq. That’s when Jim and I began talking
+about a remote 512-acre property in northeast Utah known as
+Skinwalker Ranch. The ranch had been the subject of years of
+investigation by civilian researchers. Reports from the property
+described a litany of regularly occurring and unexplained events:
+strange lights in the sky, UAP, both crafts and orbs (self-illuminated
+spheres of light that often appeared to move with intelligence and
+sometimes interacted with the environment), electromagnetic
+interference, sightings of unusual creatures, animal mutilations,
+disembodied voices, poltergeist-like disturbances, and even accounts of
+portals linking two distant locations.
+
+Some of the observations resembled those I had seen in historical
+intelligence reporting, occurrences separated by decades and continents
+that nonetheless shared strikingly similar characteristics. Most notably,
+the orb activity observed at the ranch resembled countless reports from
+credible military eyewitnesses going back to World War II.
+
+The first question we had: If there is regular UAP activity in Utah
+where the ranch is, why isn’t the North American Aerospace Defense
+Command (NORAD) consistently scrambling fighter aircraft to
+investigate? Are these things not visible to our radar or other systems?
+If so, then that is another important reason to better understand them,
+because we would love to be invisible to our enemy’s radar too.
+
+Of course, there were the obvious questions that apply to all UAP:
+What is their power source? Where are they from, and where are they
+going? What is their intention?
+
+Many of the reports mentioned the orbs getting very close to people,
+which also concerned us. We realized that if these platforms had an
+exotic power source, they could be dangerous to anyone nearby.
+
+Considering how regular the activity was said to be, we decided to
+try and see it for ourselves.
+
+In June of 2007, Jim and I drafted a letter on DIA letterhead to the
+owner of Skinwalker Ranch, Las Vegas billionaire and real estate
+magnate Robert T. Bigelow. Our letter had a simple goal: to get one of
+us to the ranch in person. It was written from Jim and said, “The
+purpose of my [Jim’s] visit would be to assist me in developing a
+strategy on how my office can characterize the potential threat aspects
+of the phenomena encountered in your research efforts.”
+After reading our letter, Robert Bigelow called his longtime friend
+Senator Harry Reid of Nevada, then Senate Majority Leader, to discuss
+the significance of a scientist at DIA reaching out. This prompted
+Senator Reid to want to learn about what we were up to, and he invited
+Jim to speak with him.
+
+We game-planned the discussion carefully. By this point, Jim and I
+had been looking into the UAP issue for two years, building a body of
+evidence that was impossible to ignore. We knew this meeting was a
+rare opportunity to brief the Senate Majority Leader directly, so our
+discussion had to be clear, credible, and concise.
+
+Jim would lay out our backgrounds and explain why DIA was taking
+the matter seriously. He would present select credible historical data
+showing that UAP are a persistent issue, with data going back decades.
+He would highlight incidents involving highly trained military
+personnel, corroborated by radar and other sensor data, demonstrating
+that these objects displayed capabilities beyond known aerospace
+technology. He’d stress that these events were occurring in and around
+sensitive military ranges, strategic assets including nuclear weapons and
+defense capabilities, and sometimes during active operations. He’d
+make it clear that ignoring these incursions posed numerous national
+security risks and threatened U.S. technological superiority.
+
+We would outline the limitations of existing data collection efforts,
+the need for a dedicated program with proper funding and scientific
+rigor, and how such an effort could be structured to yield credible,
+actionable intelligence while protecting classified equities. And finally,
+we would make him aware of a hidden hand that was operating with
+autonomy, silencing witnesses, and hoarding evidence.
+
+We believed Reid would be receptive if we made the case with
+evidence and a plan, as it was about addressing an indisputable
+intelligence gap with real-world implications.
+
+The meeting went well, and Jim debriefed me in detail. Senator Reid
+understood the significance immediately and made it clear he was
+willing to work with us behind the scenes to elevate the issue to the
+highest levels of government. He viewed our work as a rare opportunity
+to drag this topic out of the shadows and into official channels.
+
+What stood out most were the things he didn’t say outright. Reid
+asked pointed, unusually informed questions about classification
+structures, access compartments, and why certain data streams seemed
+to “fall off the books.” These weren’t the questions of someone being
+briefed for the first time. They were the questions of someone who
+already had pieces of the puzzle and was measuring how much we
+knew.
+
+He clearly knew a lot more. And he wanted us to keep going.
+
+A month later, Jim went to meet with Robert Bigelow at his ranch
+on our behalf. When he got back to the office, I couldn’t wait to hear
+how it went. I wasn’t disappointed!
+
+Sitting together in our SCIF office, Jim had a look I didn’t see often:
+unsettled, like he was still processing what he’d witnessed. “You’re not
+going to believe what I saw,” he said. He went on to tell me how he’d
+been sitting at the kitchen table inside a small house on the ranch with
+Bigelow and the caretakers when, without warning, something
+manifested in the air a few feet away. He described it as a semiopaque,
+yellowish, tubular structure, not touching the floor or ceiling, not
+projecting from any surface, simply hanging there in the open air. It
+stayed in place for roughly thirty seconds, completely silent, before
+disappearing as abruptly as it had appeared.
+
+Listening to him, a man not prone to exaggeration, visibly affected
+by what he’d witnessed, made it clear something real had revealed itself
+to him, in a controlled environment, at close range.
+
+There was truly something anomalous at that ranch. Jim had gone
+out there curious; he returned convinced. And from that moment
+forward, we both knew it demanded a closer look. From our
+perspective, the implications were serious enough to warrant official
+attention through the lens of national security.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch6">6. Stephenville, Texas</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+In January 2008, multiple UAP sightings were reported in and around
+Stephenville, Texas. Witnesses described large, silent aircraft with
+bright lights moving at high speeds, performing maneuvers far beyond
+the capabilities of any known aircraft. The story instantly made national
+headlines.
+
+Military radar tracks showed UAP, which were confirmed by FAA
+systems as well.
+
+The UAP activity took place near Crawford, Texas, home to
+President George W. Bush’s ranch, often referred to as the Western
+White House. That ranch wasn’t just a retreat; it was a diplomatic
+venue, a site of strategic importance. Any unexplained aerial activity in
+that vicinity had to be taken very seriously.
+
+U.S. Air Force fighter jets were scrambled out of Carswell Air Force
+Base in response. UAP had been tracked on multiple radars and pursued
+by Air Force fighters.
+
+The Air Force Commander at Carswell Air Force Base at the time
+had once been in my squadron at Barksdale. Given our relationship, I
+assumed I’d be able to get an honest read on what really happened, so I
+traveled to Texas to dig into it firsthand.
+
+When I arrived, I made my way to the squadron operations building.
+I’d spent years in a fighter squadron and was no stranger to the
+environment. I felt at home around the half-zipped flight suits, the
+locker room banter, and the smell of jet fuel emanating from the flight
+line. I knew this world, and they could tell. I’d already checked in with
+the intelligence officer, respecting this is his turf, before I pulled the
+pilots aside. I made it clear I was there on official business, representing
+DIA.
+
+Instead of the camaraderie I expected, I was met with awkward
+silence. Finally, one of them spoke.
+
+“Jay, we did scramble on something, we did chase something. But
+we can’t tell you what we saw. The Air Force Office of Special
+Investigations [AFOSI] came in right after and had us sign
+nondisclosure agreements [NDAs]. We were ordered not to speak about
+it. But yes, it’s real, and yes, we scrambled for it.”
+
+That response hit hard. Perhaps most important, it confirmed for me
+that there was an active hidden hand at work, one with real authority,
+real access, quick response time, and a deliberate interest in keeping
+people like me from seeing the full picture. And the Air Force was in the
+middle of it.
+
+They were actively covering up the UAP situation and silencing
+witnesses. Moreover, they were interfering with a DIA investigation
+with significant stakes for national security.
+
+I left the pilots, frustrated. Here I was investigating a potential non-
+U.S. disruptive technology encroaching on American airspace,
+outrunning Air Force fighter jets, near the President’s ranch, and yet
+AFOSI had effectively shut me down. They had silenced the very people
+we needed to hear from most. That kind of interference didn’t just
+complicate my job; it raised red flags about who was really in control of
+our government.
+
+This wasn’t just about secrecy. It was about control: control of
+information, narratives, and our perceived reality.
+
+Experiencing the cover-up in person left me resolute. I thought again
+about 9/11 and how government agencies failing to share information
+had contributed to one of the most catastrophic intelligence failures in
+modern history. Had there been more interagency coordination, that
+tragedy might have been avoided. Now I knew that the U.S. Air Force
+was consciously risking the same or worse happening. Their
+involvement in the cover-up confirmed what military eyewitnesses had
+reported. I remembered how many of those reports also said the CIA
+was involved, so if they were right about the Air Force, they most likely
+were right about the CIA too. The narrative control also screamed CIA.
+My gut instinct was that they were involved.
+
+I made the decision right there in Texas. No matter how difficult it
+would be, come hell or high water, I would uncover the truth and flesh
+out every element of this hidden program. I would peel back every layer
+of deception and would not rest until whoever these people were and
+whatever they were doing was dragged into the light.
+
+But resolve alone wasn’t enough, we needed infrastructure,
+authority, and resources. We needed a real program with appropriated
+funding.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch7">7. New Program</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+We had a very small staff in our office at DIA. A new official UAP
+program would have to be much larger. We were going to need a lot of
+very specialized help.
+
+Government turns to the private sector to hire scientists, engineers,
+and other specialized experts, and access cutting-edge technological
+insight and research methods. These experts are well compensated for
+their specialized knowledge and innovative thinking, so we needed to
+secure significant funding.
+
+Fortunately, Senator Reid agreed to help us get what we needed. He
+reached out to two respected colleagues, Senators Ted Stevens of Alaska
+and Daniel Inouye of Hawaii, both fellow senior members of the Senate
+Appropriations Committee. With their backing, funding was secured to
+support DIA in launching a formal UAP research effort starting in fiscal
+year (FY) 2008.
+
+We called our program the Advanced Aerospace Weapon System
+Applications Program (AAWSAP). Jim and I cofounded the program.
+AAWSAP was built to explore any advanced aerospace technology,
+foreign, theoretical, or non-human, that could pose a threat or an
+opportunity. Our team and the contractors we hired would study next-
+generation propulsion, lift, and power systems; examine materials with
+unusual properties; analyze human physiological effects from close
+encounters; investigate stealth and signature-management technologies;
+model breakthrough aerospace vehicles; and evaluate how such systems
+could operate in space, air, or underwater. Simply put, we would take a
+comprehensive, scientific look at technologies far beyond anything in
+the current U.S. arsenal.
+
+With our funding secured, we put our contracting opportunity “on
+the street,” as we say in government, open for competition in the
+private sector. Surprisingly, we had only one bidder, Bigelow Aerospace
+Advanced Space Studies (BAASS), a subsidiary of Bigelow Aerospace.
+Their proposal met all our criteria, and on September 22, 2008, we
+awarded them the contract. The funding was for $22 million over two
+years, fully dedicated to supporting AAWSAP’s ambitious objectives.
+
+Shortly after the contract was awarded, we hosted a formal kickoff
+meeting at DIA. In attendance with Jim and me were Robert Bigelow
+and our DIA leadership team. The government requires one program
+manager to be listed in the actual contract, and we agreed that would
+be Jim in this case, but we were equals, each responsible for our
+respective areas, and worked closely together as a team to support the
+program’s objectives.
+
+During the meeting, Jim and I reiterated our expectations and
+operational priorities. This guidance would help Robert shape his hiring
+decisions and structure his team to meet the demands of the program.
+
+One of the first big tasks was preparing a secure facility, essentially
+upgrading one of his buildings so it could pass government inspection
+and be approved to hold Top Secret information. That way, once we
+started sharing classified material, the people he hired would have a
+safe and authorized space to work in. We would be responsible for
+making sure the facility and the new staff received the necessary
+security clearances.
+
+By November of 2008, Robert had hired Dr. Colm Kelleher as the
+BAASS Deputy Administrator, his number two. Dr. Kelleher was a
+seasoned scientist with a unique background that made him an ideal fit
+for the unconventional mission we were undertaking. Trained as a
+biochemist, Colm brought years of experience in both mainstream
+biomedical research and frontier science. He had previously served as
+the Deputy Administrator of the National Institute for Discovery Science
+(NIDS), where he investigated anomalous phenomena and conducted
+extensive work at Skinwalker Ranch. Colm had a rare ability to move
+seamlessly between rigorous scientific methodology and open-minded
+inquiry into the unknown.
+
+The next key hire was retired U.S. Marine Corps Lieutenant Colonel
+Douglas “Cheeks” Kurth, former squadron commander of the VMFA-232
+Red Devils. Given that many UAP encounters involved military aviators,
+having someone with his firsthand experience in fast jets and tactical
+operations added a vital layer of credibility and aviation expertise to
+our efforts.
+
+Next came a lineup of thinkers whose résumés read like the who’s
+who of advanced science and intelligence. These were not your average
+academics, they were seasoned professionals with deep roots in defense,
+intelligence, and frontier science.
+
+Dr. Harold “Hal” Puthoff was one of the first high-profile names
+brought into the fold. A leading quantum physicist and theorist in
+breakthrough propulsion and power physics for spaceflight applications,
+the study of the quantum vacuum and its relationship to general
+relativity theory and space-time, applied electron plasma physics, and
+applied laser physics, Dr. Puthoff is a legend in a league of his own.
+Since the 1960s, he has founded, directed, and managed a variety of
+unclassified and deeply classified defense research programs for the
+DoD and elements of the IC. He is regularly called on to serve NASA,
+DoD, CIA, NSA, and other elements of the IC as advisor on leading-edge
+technologies and future technology trends. While he has countless
+legendary accomplishments in black programs that few people will ever
+know about, he is perhaps best known publicly for his pioneering work
+in remote viewing under the U.S. Government’s very successful and
+previously classified Star Gate program, which he cofounded and ran.
+What drew us initially to Hal was his incomparable understanding of
+advanced propulsion and space-time metrics. He wasn’t just curious
+about UAP; he had the scientific knowledge to explore how they
+operate. His credibility and deep knowledge base, coupled with his
+willingness to look into the unknown without flinching, made him a
+cornerstone of the program.
+
+Hal brought with him Dr. Eric Davis, a leading physicist with a PhD
+in astrophysics and an unparalleled understanding of advanced concepts
+in propulsion systems, energy, and general relativity. He had worked
+closely with Hal for years and was unafraid to tackle the most
+controversial questions head-on, whether that meant traversable
+wormholes, exotic energy, or materials with unusual properties. Eric
+had a knack for breaking down complex theoretical physics into
+actionable ideas. He also had a relentless curiosity and deep
+relationships across the defense and intelligence communities. Eric had
+written numerous papers for the Air Force and the DoD on
+breakthrough propulsion concepts, some of which were so ahead of
+their time they bordered on science fiction at first glance but were in
+fact in-line with reality.
+
+Dr. Christopher “Kit” Green was another heavyweight who joined
+the team. A former senior CIA analyst and physician who had once
+served as the Chief of Biomedical Sciences at the CIA’s Office of
+Scientific and Weapons Intelligence, Kit had been around during the
+early days of CIA UAP inquiries and carried with him an institutional
+memory that few could match. What made him truly unique was his
+dual focus on medicine and intelligence, especially his interest in how
+exposure to UAP might affect human biology. He was one of the first
+people in government to treat that question seriously and was in all
+ways the national expert. He also happened to be Hal’s best friend, and
+their work together went back further than their collaboration on Star
+Gate.
+
+Through their past experiences, Hal, Eric, and Kit had incredibly
+valuable knowledge of UAP, NHI, and our government’s past and
+current handling of the matter.
+
+Dr. Jacques Vallée rounded out the initial legends who joined the
+team. A renowned scientist and UFO investigator, Jacques had actually
+been a part of the Air Force’s Project Blue Book decades ago. He had
+been an advisor to the French space agency and was one of the few
+people able to speak credibly about the global nature of the phenomena
+—anything observed but not yet fully understood. Jacques had
+developed an incomparable understanding of the psychological
+dimension of UAP, how witnesses interpret what they see, how UAP
+seem to interact with human perception, and how those factors shape
+the reports we collect. His perspective made it clear that UAP aren’t just
+a nuts-and-bolts issue; they also involve the human mind, and ignoring
+that side of it leads to incomplete analysis.
+
+Dr. Colm Kelleher, Dr. Eric Davis, and Dr. Hal Puthoff had all
+worked together along with former astronaut Dr. Edgar Mitchell and
+other scientists representing a range of disciplines when they were part
+of Bigelow’s NIDS. During their time at NIDS, they conducted a series of
+scientific investigations at Skinwalker Ranch and documented their
+findings, which included unexplained magnetic fields, radio frequency
+activity, video footage of UAP, and other sensor data supporting the
+presence of unexplainable phenomena.
+
+BAASS went on to hire more than seventy full-time and several
+hundred part-time contractor personnel, some with Top Secret/SCI-level
+clearances, but all employees were cleared to at least the Secret level.
+There were PhD and master’s-level engineers and scientists; experienced
+field investigators; and security personnel, including physical, cyber,
+and counterintelligence (CI), which is a law enforcement and security
+role focused on detecting, preventing, and neutralizing threats from
+espionage, sabotage, and other foreign intelligence activities. We had a
+PhD-level computer scientist who created databases and managed data-
+entry personnel. We also hired a variety of administrative employees.
+All this, in addition to the large, cleared facility that was involved, far
+exceeded the contract’s value, but Robert Bigelow is a patriot who
+wanted to serve his country and find the answers to our questions, so he
+never charged us a penny over the contract amount and funded the
+balance out of his own pocket. In fact, we didn’t know the effort had
+gone over budget and been covered by him until many years later.
+
+With the team in place and infrastructure established, the next step
+was to apply our capabilities to real-world cases that posed both
+national security concerns and scientific unknowns. Jim and I had
+pulled it off. We had cofounded AAWSAP, the first official and
+congressionally funded/overseen government program to investigate
+UAP since the Air Force’s Project Blue Book decades prior. Jim and I
+had willed it into existence, and I couldn’t have been prouder. The
+deeply hidden program, the hidden hand, was no longer the only game
+in town, and we cautiously braced ourselves for their pushback. We
+knew it would come, just didn’t know when or how.
+
+At that same time, my larger career was entering a new phase. In
+2008, without taking my eyes off AAWSAP, I transferred from DIA back
+to ONI, as the Deputy Director of Air Warfare. It was a promotion in
+both scope and responsibility. I was now leading two distinct but
+equally critical analytical teams within ONI: scientific and technical
+intelligence analysts, primarily career civilians with deep technical
+expertise, and operational intelligence analysts, the majority of whom
+were active-duty naval aviators. Together, we formed a dynamic team
+with complementary strengths. At the same time, I was still working in
+AAWSAP with Jim.
+
+The operational side of my ONI portfolio included oversight of
+SPEAR. SPEAR was established before Operation Desert Storm with the
+goal of embedding naval aviators into the IC. These were pilots and
+flight officers from various Navy and Marine Corps aviation platforms
+who were assigned to the IC to serve as a vital bridge between frontline
+operators and strategic intelligence.
+
+The program’s philosophy was simple: Take combat-experienced
+aviators, give them access to the full weight of U.S. intelligence
+capabilities, train them to think like analysts, and then send them back
+to the fleet as smarter, more informed war fighters. Their standard tour
+at ONI lasted three years.
+
+By the end of their assignments, they were among the best aviation-
+focused intelligence analysts in the U.S. Government. Watching them
+graduate from our program and return to the fleet was always
+bittersweet. We were saying goodbye to teammates, but we knew they
+were headed back with the kind of insight that could one day save lives,
+possibly even their own.
+
+This move to ONI didn’t hurt my involvement with AAWSAP, it
+expanded it.
+
+When Jim ran into roadblocks at DIA, I could often push through the
+bureaucracy from ONI, leveraging the Navy’s operational networks and
+long-standing relationships across the IC. ONI offered reach that few
+other agencies could match. And perhaps most important, I now had
+direct access to naval aviation, our literal eyes in the sky.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch8">8. The Legacy Program</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+By early 2009, the pressure was building. Our work inside AAWSAP had
+begun to attract attention from unknown elements. Certain channels
+were being closed, questions that once went unanswered were suddenly
+being met with hostility, and it was obvious that someone, somewhere,
+knew we were getting too close. That was the environment when Hal
+Puthoff and Eric Davis asked to have an in-person meeting at DIA to
+discuss a sensitive situation.
+
+It wasn’t casual. The tone was urgent, deliberate. Hal made it clear
+from the start: Doors were starting to slam shut, but in the process,
+cracks were appearing too. For the first time, insiders within the hidden
+program were signaling that they wanted to talk. That shift, the sudden
+urgency, gave us the sense that opportunity and danger were both
+surging.
+
+Hal shared that he had opened dialogue with scientists involved in
+the deeply buried UAP program, the hidden hand, and that they were
+open to collaborating with us, but their communications had been
+swiftly shut down by the program’s leadership, which had somehow
+found out about private conversations between Hal, Eric, and their
+scientists.
+
+That moment hit hard. Now, suddenly, we weren’t talking about an
+abstract hidden hand anymore, we were talking about actual people
+inside it. That made the program real in a way nothing else had. And
+within minutes, it got even more real.
+
+Hal leaned forward and said: “It’s called the Legacy Program.”
+
+Hearing the name hit me harder than I expected. For years I’d been
+chasing shadows of a mysterious and powerful hand I couldn’t quite
+define. Now, here it was. A name. More proof that the shadow I’d been
+chasing was real.
+
+Hal and Eric exchanged a look, and Hal finally said, “We know more
+than we’ve told you.”
+
+I leaned in. “Okay. How much more?”
+
+“A lot,” Eric replied. “This isn’t some small cell or hobby shop
+operation. The Legacy Program is massive, sprawling, heavily funded,
+deeply compartmentalized.”
+
+“It’s a UAP crash retrieval and reverse engineering program,” Hal
+said.
+
+“Since when?” I asked.
+
+“Since the 1940s,” Hal said. “It’s been running continuously, buried
+layer after layer.”
+
+I started to get a bit angry at the thought of all of this and asked,
+“Who’s involved?”
+
+Hal didn’t hesitate. “Elements of the CIA. The Air Force. Department
+of Energy.”
+
+Eric added, “And some of the biggest defense contractors. Lockheed
+Martin plays a central role, but they’re not the only ones. There are
+others, major firms with the right capabilities for the kind of work this
+program handles.”
+
+I sat back, and it sank in. The picture forming was far larger, far
+more entrenched, than even I had suspected. This wasn’t just
+confirmation of a hidden program; it reframed everything I thought I
+understood.
+
+Hal and Eric spoke with the calm confidence of people who had
+spent years in the trenches, cross-checking accounts and validating
+details. Their information came from a mixture of firsthand knowledge
+and learnings from close, long-term relationships inside government,
+industry, and the IC, including from a former President of the U.S. who
+had privately gone on record with them both.
+
+Then came the hook. The Why now? The reason they were starting
+to crack the door open after years of silence. Hal leaned forward again.
+“One of their key people wants to meet with us. Quietly. Off the
+record.”
+
+Showing my excitement, I cut him off a bit. “Someone inside the
+Legacy Program?”
+
+Hal nodded. Eric confirmed it with a look.
+
+“Who?” I asked.
+
+“Dr. Jim Ryder,” Hal said. “Vice President at Lockheed Martin Space
+Systems. Former head of their Advanced Technology Center.”
+“He’s ready,” Eric said. “After decades of keeping his mouth shut.”
+
+I was still absorbing that when Hal dropped the part that stopped me
+cold. “Jim worked directly for Ben Rich on the UAP crash retrieval
+program,” he said. “He knows everything. Everything.”
+
+The room went quiet for a moment. Not the heavy silence of doubt,
+but the charged silence when you realize the thing you’ve been chasing
+might finally be stepping out of the dark.
+
+Ben Rich was a legendary aerospace engineer and the second
+Director of Lockheed’s Skunk Works—the company’s elite, highly
+classified, advanced development division responsible for aircraft like
+the U-2, SR-71, and F-117. He ran Skunk Works from 1975 until his
+retirement in 1991, succeeding its founder, Kelly Johnson, and
+remained involved as a senior advisor until his death in 1995.
+
+Hal calmly reminded me that once I stepped through the door they
+were opening, there would be no going back. I understood what Hal
+was saying. There are significant stakes that come with learning deeply
+buried knowledge. I nodded and agreed to the secret meeting with Jim.
+
+No official invites. No email chains. No paper trail. Just a date, a
+time, and the barest directions on where to be. All relayed verbally
+through Hal.
+
+A few weeks later, Jim and I entered an unremarkable building, the
+kind of place you could drive past a thousand times without ever
+registering it. Neutral beige walls, gray carpeting, fluorescent lights
+buzzing overhead. Nothing about it suggested history would unfold
+inside.
+
+Jim and I waited in a conference room until Hal and Eric entered,
+followed by Ryder.
+
+I had seen Ryder’s official Lockheed photo. In it, he presented as a
+clean-shaven, silver-haired aerospace executive in a suit and tie; it was
+the kind of portrait corporations hang in lobbies. In person, he looked
+exactly like the type of man who spent four decades inside America’s
+most compartmented aerospace work; he was sharp featured, alert, with
+a posture trained by years of protecting secrets. He carried himself with
+the quiet confidence of someone who’d seen many things most people
+don’t know exist. No theatrics. No hesitation. Just a steady gaze that
+told me he’d been waiting a long time to have this conversation.
+
+We shook hands. His grip was firm, businesslike, but his eyes did
+something his résumé never could; they telegraphed burden. This wasn’t
+a man chasing attention or validation. This was someone who had been
+sitting on something heavy for a very long time.
+
+We sat at the conference table, Jim and me on one side, across from
+Ryder, who was flanked by Hal and Eric like they were anchoring the
+moment. No introductions were needed. Ryder understood exactly why
+we were there, and we understood exactly what it meant that he had
+shown up at all.
+
+We shared with Ryder the design and goals of AAWSAP, some of the
+journey that led us to establish the program, and samples of the
+reporting we had at that point. We stressed how national security was
+sincerely what motivated us and expressed our frustration knowing
+there was a group within the government that had answers to a lot of
+our questions but was out of reach.
+
+Ryder was friendly and understanding. It was very clear he had a
+long history with Hal and Eric and trusted them. The initial meeting
+was primarily about him getting a read on me and Jim. Fortunately, we
+hit it off, and the meeting led to another meeting with just Ryder and
+me. Over the following months, I built a foundation of mutual trust in
+numerous private meetings. With that trust established, he began to
+open up with me.
+
+Ryder eventually told me the UAP crash retrieval and reverse
+engineering program, known as the Legacy Program, was real, how it
+worked, and who was involved and the program’s history. This program
+had been active since the 1940s. He shared details of his direct
+experience as part of the program, explaining how he reported to Ben
+Rich, who oversaw the company’s role in the operation.
+
+He also shared that the bodies of non-humans were recovered at
+multiple UAP crash sites. Based on the differences in appearance, they
+were presumably not all the same species, and they were certainly not
+human.
+
+To understand how something of this scale could remain hidden for
+so long, he said to think back to the Manhattan Project. Its success, and
+secrecy, depended on extreme compartmentalization. You break the
+effort into enough pieces, distribute it across enough locations and
+contracts, and very few people ever see the full picture. The Legacy
+Program worked exactly the same way but was even more hidden than
+the Manhattan Project.
+
+He went on to explain that elements of the CIA were in operational
+control of the program and only the Directorate of Science and
+Technology at the CIA had the full picture.
+
+The Air Force was used for field operations, for retrieving and
+transporting crashed UAP, facilitating investigations, and silencing
+witnesses with NDAs.
+
+Private defense contractors were brought in to do specific work on
+recoveries and reverse engineering efforts. Lockheed had been involved
+the longest.
+
+Rather than the CIA directly contracting a private corporation, a
+move that would draw suspicion and face legal scrutiny, the agency
+used the U.S. Air Force to make the contracts with industry. The Air
+Force already had thousands of active contracts with defense
+contractors, so hiding a program within one of them was easy. Under
+this arrangement, the Air Force managed the contract, providing the
+necessary legal and logistical cover, while the CIA, specifically its
+Directorate of Science and Technology, retained control of access,
+security, and operational oversight. Most people would think this was a
+DoD program, but it wasn’t. In fact, Ryder added that over the years,
+defense contractors had gained great control of the situation, which
+resulted from actually having the UAP in their possession and doing the
+reverse engineering. While they stayed a constant in the program over
+decades, the CIA point overseer would come and go, as would those in
+the know at the Air Force.
+
+The Department of Energy (DOE) is also a major part of the
+program. Not just for their unparalleled expertise in nuclear physics,
+radiation analysis, and materials science, but to reinforce the program’s
+layers of secrecy with the classification protections afforded to the DOE
+under the Atomic Energy Act of 1954. This allowed information to be
+protected with a classification system that stood separate from standard
+DoD and intelligence community information controls. The Atomic
+Energy Act also allowed the program to enforce secrecy with the threat
+of death.
+
+Recovery and transport of crashed UAP and non-human bodies were
+primarily executed through Air Force Special Operations, but sometimes
+other special operations units from the Army and Navy were used, as
+well as other covert special operations teams. These units were trained
+to rapidly deploy and secure UAP crash sites in friendly and unfriendly
+locations and to extract sensitive exotic materials before they could be
+compromised. These teams had the authority to classify both what they
+recovered and the existence of the mission itself.
+
+The combination of CIA direction, DOE classification authority, Air
+Force transport, contracting, and Special Operations formed a web of
+compartmentalization so effective that even senior government officials
+and the President were kept out of the loop. They wouldn’t even know
+where to look for answers or what questions to ask. This program,
+deeply compartmented, legally shielded, and quarantined, was never
+briefed to Congress. According to Ryder, it was never intended to be
+something elected officials, temporary seat holders, would ever have
+visibility into. Under the strictest security protocols, even the President
+of the U.S. could be denied access unless a clear operational need-to-
+know was established in a specific scenario. Even then, they would be
+told only the bare minimum of a specific event, not informed of the
+bigger picture. Candidly, he said Presidents were viewed within these
+frameworks as temporary. If nothing during their four- or eight-year
+term absolutely required direct involvement, they were told nothing.
+
+The UAP crash retrieval and reverse engineering program has been
+the most deeply hidden and blackest program that has ever existed.
+
+He said point-blank that some of the capabilities they successfully
+reverse engineered were so extraordinary that revealing them, even to
+win a war, would be too dangerous of a risk. The logic was simple and
+stern: Once disclosed, even in a limited way, those capabilities could
+trigger global instability far more damaging than a war, and our
+adversaries might eventually be able to use their observations to
+replicate what we have. In their view, the only justification for using or
+revealing such capabilities would be to prevent a civilization-ending
+nuclear exchange. Anything short of that wasn’t worth the risk.
+
+Ryder added that in the decades before I embarked on this mission,
+the Legacy Program had engineered the cultural stigma around UAP
+and non-human intelligent life that successfully poisoned the topic and
+deterred people from looking into it. It had essentially served as another
+layer of security. Since the 1940s, the Legacy Program’s strategy had
+been to systematically debunk UAP reports with a sophisticated and
+relentless disinformation campaign, not because the reports lacked
+merit, but because public belief in UAP was deemed a security risk to
+the Legacy Program. Burying the subject under ridicule in the scientific
+community, the press, the military, pop culture, and the intelligence
+world made it far easier to keep the program concealed.
+
+They enlisted respected scientists, media outlets, and even
+entertainment to discredit sightings and ridicule witnesses. They made
+sure the giggle factor became ingrained in the culture and spread
+around the world so generation after generation would grow up
+everywhere thinking you were crazy if you thought UFOs and non-
+human intelligent life were real. The Air Force carried that agenda
+forward through Project Blue Book, which was all theater, ensuring the
+American people would think the matter was looked into, and there was
+nothing to report. By the time I entered the picture, that playbook had
+done its work so well that raising the subject in a serious forum could
+still end a career.
+
+This has been the biggest and most successful disinformation
+campaign in the history of the U.S. Government, and the entire human
+race has been wronged by it.
+
+As for which defense contractors were, and still are, involved? The
+primary companies included Dr. Ryder’s Lockheed Martin, along with
+TRW, Battelle Memorial Institute, EG&G, Northrop Grumman,
+Raytheon, and The Aerospace Corporation, all long-standing pillars of
+the U.S. military-industrial complex and deeply embedded in classified
+national security programs.
+
+The original prime contractor was TRW, headquartered in Cleveland
+and Lyndhurst, Ohio, not far from Wright-Patterson Air Force Base. This
+was ground zero. TRW led the reverse engineering and exploitation
+effort for years, quietly buried under Air Force managed contracts. In
+2002, TRW was acquired by Northrop Grumman, which inherited its
+responsibilities.
+
+TRW had two primary subcontractors: Battelle and EG&G.
+
+Battelle is a research and development (R&D) powerhouse
+headquartered in Columbus, Ohio, with a long history of government
+partnerships in areas like national security, advanced materials, and
+biomedical research. They are strategically structured as a nonprofit.
+Battelle contributed deep scientific and engineering expertise to the
+program and played a critical role in analyzing recovered materials,
+even in helping to develop containment and study protocols.
+
+EG&G, originally Edgerton, Germeshausen and Grier, was another
+key player. Known for its work in high-speed photography, nuclear
+physics, and classified defense programs, EG&G supported not just
+technical aspects but also testing and infrastructure, particularly in
+relation to our most secure test and training ranges.
+
+Beyond the classified contracts themselves, every company involved
+in the Legacy Program had another incentive: technical advantage. The
+engineering insights, materials science breakthroughs, and
+unconventional physics they encountered had the potential to influence
+their broader commercial portfolios. That’s how the classified world
+works: Work done in one compartment often seeds innovation in
+another, even if the connection is never spoken out loud. So while they
+were paid for their role in the program with taxpayers’ money, they also
+stood to gain something far more valuable: knowledge that could give
+their proprietary technologies an edge in the commercial market.
+
+Ryder described how the hardware—crafts of non-human origin—in
+their possession came from a variety of incidents, some as high-profile
+as Roswell. Because he opened that door, I asked what he knew about
+Roswell. He said that there was indeed a crash in Roswell, New Mexico,
+in 1947. The craft broke into two pieces, and everything was recovered
+—the craft and non-human bodies—and sent to the Foreign Technology
+Division at Wright-Patterson Air Force Base in Ohio. Everything he
+shared matched what both Hal and Eric had told me previously, down
+to the smallest detail.
+
+According to him, Lockheed had twelve recovered craft of non-
+human origin in total at that time. Some came with biological
+occupants. Some were dead on arrival. Others, allegedly, were alive but
+later perished, refusing food or contact. Communication was limited
+and often futile. Some of what had been discovered, Ryder told me, was
+so disturbing that it led individuals involved to resign, suffer mental
+breakdowns, and in some cases, take their own lives. The truth was just
+too difficult for them to process.
+
+He made it clear Lockheed was not the only defense contractor in
+possession of recovered craft of non-human origin.
+
+In a later conversation with Hal and Eric, they confirmed being
+independently aware of everything Ryder had told me. They backed up
+the details about the crafts, the biological occupants, and the
+psychological toll on those involved. It wasn’t that they were holding
+out on me, they wanted me to hear it directly from Ryder first. Later,
+several others I trusted confirmed firsthand knowledge of all of this, but
+were afraid to discuss it further.
+
+Back to Ryder, one question immediately came to mind: If TRW was
+the prime contractor, how did Lockheed Martin become involved?
+
+According to him, in the 1950s, certain recovered materials revealed
+propulsion technologies and aerospace design characteristics so far
+beyond any technology even theorized at the time that those controlling
+the program wanted more brainpower on the effort. That’s when
+Lockheed’s legendary Skunk Works, under Ben Rich, was brought in.
+They had unmatched experience with exotic airframes and cutting-edge
+propulsion.
+
+Lockheed was given exotic materials to work on reverse engineering
+under strict government control, through government-furnished
+equipment clauses and subcontracts routed through the U.S. Air Force.
+
+The program was so strategically compartmentalized that even
+Lockheed’s access was narrow, their role surgical. According to Ryder,
+Lockheed was shown only the precise sliver of the puzzle necessary to
+fulfill their task. The CIA’s Directorate of Science and Technology
+maintained operational control over security and visibility. No single
+contractor ever had the full picture, just their piece. And that was
+exactly Ryder’s issue and why he wanted to meet.
+
+He was frustrated with the circumstances and asking for help. Ironic,
+huh?
+
+From his point of view, the secrecy was slowing Lockheed’s progress.
+The compartmentalization required by the security protocols meant
+even elite teams were operating in silos. As far as he knew, each
+contractor held one shard of a much larger whole, but no one was
+allowed to compare notes. It was like building a car with no
+communication between the engine team, the transmission team, the
+body team, or the electronics team. The secrecy also made it very hard
+to staff projects and get as much brainpower as you’d want thrown at
+each problem. The program’s gatekeepers were so risk averse and
+isolated that even the most qualified individuals were being kept out.
+“We don’t need more money,” he told me. “We need more minds.”
+
+Ryder proposed something radical: move at least one craft of non-
+human origin from his facility to ours. Shift some of the program’s
+security guardianship from CIA to DIA so we could throw AAWSAP’s
+resources at it with them and open it up to more analysis. He valued
+how AAWSAP was an interdisciplinary team of scientists, engineers,
+theorists, materials experts, and air and space technology experts. We
+all had a particular set of skills and were outside-the-box thinkers who
+challenged assumptions. We had the right clearances, credentials, and
+courage. Ryder thought he had secretly rallied enough support to move
+the plan forward.
+
+I couldn’t believe it. Was I being played? Hal and Eric didn’t think
+so, but I couldn’t help but wonder if this was too good to be true. Was
+this all a move to have me show AAWSAP’s cards and reveal what we
+knew and didn’t know about the Legacy Program? Was Lockheed on the
+outs with the Legacy Program, or had it been boxed out by another
+contractor, and this was their backup plan? Or was this all genuinely as
+he said it was?
+
+To me, it was almost unthinkable: With the advanced technology of
+non-human origin, the potential was staggering—free energy,
+antigravity, propulsion systems that could change the trajectory of our
+species, making teleportation and interstellar travel possible, moving us
+past fossil fuels and saving the planet for future generations. It was all
+there, sealed off from the world, but the program’s breakthroughs had
+become prisoners of its secrecy.
+
+Ryder’s request boiled down to a simple but seismic point, “Help us
+bring this program into the light, or risk leaving history’s most profound
+scientific opportunities locked in secrecy.”
+
+The prospect of bringing this all into the light only amplified the
+importance of the mission. If even the most basic facts were confirmed
+for the public, that unidentified craft of non-human origin do exist and
+are being studied and reverse engineered, it would transform the
+scientific landscape overnight. Academia would have a green light to
+treat the subject as a legitimate field of study, drawing in physicists,
+engineers, and interdisciplinary teams who could explore the
+technology without fear of ridicule. We’d done this before with nuclear
+technology, aerospace advances, and even space exploration, creating
+parallel tracks of classified and unclassified research that feed one
+another without exposing sensitive details. A similar model here could
+open doors for peer-reviewed research, university-led studies, and
+private-sector innovation, all while keeping the technology protected
+from potential adversaries. The current system choked off that potential
+before it could even start, and it was not in the best interest of the
+American people or humanity at large for things to go on this way.
+
+Ryder described the craft they would give us first as broadly saucer-
+like, but not in the classic sense portrayed by popular culture. Rather
+than a flat disc, it was taller through the midsection, giving it a profile
+more reminiscent of a bell or an acorn. The shape immediately stood
+out because it appeared purposeful, engineered around principles we
+did not understand rather than conventional aerodynamics.
+
+What fascinated me most was his description of the interior. After
+gaining access, those involved expected to find something recognizable:
+controls, instrumentation, wiring, power systems, seats, or some
+indication of how the vehicle functioned. Instead, they found none of it.
+The interior surfaces were smooth and seamless, interrupted only by
+angled structures that ran around portions of the perimeter. They
+resembled a dashboard in the most abstract sense, yet contained no
+switches, displays, controls, or interfaces. There were no seats, no
+workstations, and no obvious accommodations for occupants. Most
+puzzling of all, there appeared to be no identifiable power source, nor
+any obvious location where one might be installed.
+
+Then came the detail that both intrigued and unsettled me. Ryder
+explained that once inside, the craft seemed larger than its external
+dimensions should have allowed. Did this reflect an architectural
+illusion, a misunderstanding of the geometry, or something more
+exotic? What he emphasized was the sense of disorientation. People
+reportedly did not like remaining inside for extended periods. The
+environment felt wrong somehow, as if the space itself produced a
+subtle effect on those within it. There was a persistent impression that
+some form of energy was present even though no source could be
+identified.
+
+The craft did not appear assembled in the way human vehicles are
+assembled. There were no visible fasteners, welds, seams, wiring runs,
+access panels, or subsystems. The entire structure was assumed to be
+fabricated as a single integrated object. Today, people might compare
+that concept to three-dimensional printing, but on a scale and level of
+sophistication far beyond anything we are aware of. Our speculation
+was that it may have been produced in an environment unconstrained
+by gravity, perhaps even in space itself.
+
+The absence of controls generated even more debate. How does a
+vehicle operate without instrumentation, displays, windows, or
+apparent mechanisms for human interaction? The question forced us to
+consider possibilities outside conventional engineering. Over the years,
+in classified programs, we have learned that the human mind has some
+untapped abilities that the public is unaware of. No one knows that
+better than Hal Puthoff, who founded and ran the government’s
+previously classified remote viewing program, Star Gate, which proved
+humans can make their mind’s eye travel to remote places. With that in
+mind, we could not ignore the possibility that the craft itself was
+designed to interface directly with its operator’s consciousness. If true,
+the vehicle would not require traditional controls because the occupants
+themselves would use their minds to be the control system.
+
+That possibility led to an even more provocative question. Perhaps
+the craft was not inactive at all. Perhaps it was dormant. Perhaps
+whatever capabilities were embedded within it remained inaccessible
+because the necessary operator was absent. It might be a sophisticated
+system waiting for the correct consciousness, biological signature, or
+interaction to awaken functions that remained hidden from us. Without
+that key, we may have been studying little more than the shell of
+something we were never meant to operate.
+
+As a next step, Jim and I knew we’d have to create a new special
+access program (SAP), one that we controlled. There were two key
+reasons for this. First, if the material was going to be moved, it had to
+remain under the same stringent level of control and protection as the
+Legacy Program. Nothing about the security posture could weaken. But
+second, and more importantly, we needed to be the ones deciding who
+got access. By establishing a new SAP under our purview, we could
+ensure the right scientific minds and other diverse experts were brought
+in, not just those who had long-standing relationships with the Legacy
+Program. It would still be airtight, but it would be ours, a structure we
+could trust. We also saw this as a way to protect other sensitive
+materials, reports, imagery, and video that might otherwise be
+vulnerable to being swept away by the Legacy Program, like what had
+been done at the DIA office years back.
+
+Despite the significance of all I learned during this period, there was
+one more learning that stayed with me and stood out above all. A
+Legacy Program insider shared a chilling story about a medical doctor
+who had attempted to communicate with a dying non-human being at a
+crash site. The interaction, he said, was telepathic. And as the being’s
+life slipped away, it left the doctor with a single, haunting message:
+“You humans have no idea how much potential you have.”
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch9"9. The Hidden Hand Pushes Back</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+In a congressional SCIF, we briefed Senator Reid on what we had
+learned from Ryder, including our intent to store at least one recovered
+craft of non-human origin at a facility within the Senator’s home state
+of Nevada. We explained that by formally establishing this as a
+recognized and properly compartmented program, we were effectively
+bringing a long-obscured effort into the light, one that would finally be
+subject to standard congressional oversight. In doing so, we were
+directly challenging the status quo of the Legacy Program, which
+seemed to operate without accountability or compliance with
+established oversight mechanisms. Simply put, they operated above the
+law.
+
+During that meeting, Senator Reid confided that, years earlier, he
+had been “accidentally” read into the Legacy Program and immediately
+read out of it, but he learned it existed and that experience had left a
+lasting impression and helped shape his continued interest in the topic.
+He knew the program had recovered craft of non-human origin and
+gave us his word that he would gladly support our agenda. I had always
+sensed there was an undercurrent of knowledge and understanding in
+his questions and posture, and this explained it.
+
+It felt like our effort was beginning to get historic traction.
+Everything was coming together perfectly.
+
+We weren’t naïve about the reach and influence of the Legacy
+Program. Establishing a new SAP wouldn’t fully insulate us from that
+shadow network and wouldn’t stop them from what they were doing,
+but it would be the first crack in their armor in eighty years, and we’d
+chip away from there.
+
+In early June 2009, Jim and I drafted a letter that Senator Harry
+Reid signed and sent to the Deputy Secretary of Defense (DEPSECDEF).
+The intent was to formally request the establishment of a SAP, one that
+would allow us to securely manage and analyze the recovered craft that
+Ryder would transfer to us.
+
+All SAPs need a security manager. A security manager’s role is to
+oversee and enforce security processes that protect sensitive classified
+information, but they do not own or control the programs themselves.
+Their responsibility is to ensure compliance with security protocols,
+coordinate with program managers, and mitigate risks.
+
+We had many serious security concerns, including foreign
+intelligence. If a foreign adversary became aware of our efforts, not only
+would the collected materials become high-value targets, but the
+individuals involved, scientists, analysts, and others, would also be at
+risk. Our lives would be in danger.
+
+We proposed placing the new SAP under the Office of the Under
+Secretary of Defense for Intelligence (OUSD(I)), which already managed
+several SAPs across the DoD. The alignment made strategic sense, given
+the program’s potential to span multiple services.
+
+This moment also marked the first use of the name Advanced
+Aerospace Threat Identification Program (AATIP), essentially a
+nickname I devised as a protective cover for our real effort, AAWSAP.
+The strategic use of the AATIP label allowed Jim and me to shield
+sensitive activities and data during the process of requesting SAP
+protection. We used this nickname in our letter to Senator Harry Reid in
+2009, but everyone involved, including Senator Reid, knew the real
+program name was AAWSAP.
+
+By that point, Jim and I, along with BAASS personnel, had already
+begun collecting a significant body of classified materials, ranging from
+sensor and radar data, military eyewitness accounts, and case files on
+anomalous craft interactions to studies on propulsion, materials science,
+and human physiological effects. If the SAP were approved, these files
+would be consolidated under a new security protection, ensuring tighter
+control.
+
+As part of the proposal, we submitted a bigot list, a tightly
+controlled roster of personnel with pre-approved access. It included all
+principal members of AAWSAP, our designated security manager in
+OUSD(I), and a select few others.
+
+While the SAP request moved through the required Pentagon offices
+for approval, we began taking preparatory steps as if it would be
+approved. In coordination with Ryder, we turned our attention to the
+next crucial phase: the transfer of materials from the CIA’s control into
+our new compartment. And thanks to Ryder, we knew exactly whose
+door to knock on.
+
+At the heart of the CIA’s Directorate of Science and Technology sat a
+single individual, one who, with decades of service at the agency, acted
+as the top gatekeeper of the Legacy Program. This wasn’t a committee
+decision. There was no board, no oversight, no interagency process. One
+man held the keys to the most extraordinary technological discovery in
+human history. And access to it required his personal approval.
+
+So, we knocked on his door for a face-to-face discussion. Politely.
+Professionally. And with Ryder’s support and a legally structured SAP
+framework in motion.
+
+But none of that mattered. He didn’t even pretend to consider it. It
+was dead on arrival. The answer was no—flat, immediate, and final. No
+discussion. No explanation. No accountability. He essentially slammed
+his door in our faces.
+
+I was furious!
+
+The U.S. Congress wasn’t read-in. The President wasn’t briefed. The
+DoD didn’t control it. But one unelected bureaucrat had the power to
+singlehandedly block our access to technology of non-human origin that
+Americans’ tax dollars paid to secure and study. Technology with the
+potential to fundamentally reshape our understanding of physics,
+engineering, and more. Unfortunately, there was no going over his
+head. He unilaterally controlled this program.
+
+That wasn’t just a bureaucratic inconvenience. That was a deliberate
+chokehold on progress. Put yourself in my shoes. I was on the front
+lines, investigating ongoing UAP incidents that raised serious national
+security concerns, and I had a million questions. Meanwhile, buried in
+secrecy, the Legacy Program was hoarding the answers and refused to
+even work with me. Imagine investigating the terrorist threat before
+9/11 and discovering there’s a group called Al-Qaeda that wants to
+attack the U.S., and then learning there’s a group inside the government
+that had decades of detailed intelligence on Al-Qaeda, but when you go
+to them for help and insight, to sync up in the best interest of national
+security, they slam the door in your face. And then 9/11 happens.
+
+Soon after the door was slammed in my face, the DoD policy
+organization we put the SAP request through, OUSD(I), stepped in and
+caused further problems. It felt blatantly orchestrated, like someone had
+instructed them to cause issues. This, to my knowledge, was their first
+direct involvement in the topic, and they wasted no time using classic
+and corrupt bureaucratic tactics to kill the request. Technically, the
+request was postponed, not denied. The need for a SAP was recognized
+and deemed to be necessary, but it never got to the Special Access
+Program Oversight Committee.
+
+I learned the leadership of the Legacy Program orchestrated these
+hurdles behind the scenes.
+
+We had come so far, made so much progress, but the hidden hand
+was too powerful. We had poked the bear, and it pushed back hard. But
+despite the setback, it marked a victory. We were no longer just chasing
+shadows. We had identified and confronted the gatekeeper of all
+gatekeepers. We had smoked him out of the shadows. This was a major
+turning point. We knew it, and he knew it.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch10">10. It Looked Like a Tic Tac!</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+After processing our setbacks, Jim and I had several long discussions
+and decided to turn our focus to the future, to what we could observe,
+collect, and analyze with our own tools. If the Legacy Program wouldn’t
+open its doors and share the answers they had, then we’d build our own
+pathway to answers.
+
+In 2009, I learned about an extraordinary event that had taken place
+five years earlier. It came to me from Douglas Kurth, who was a former
+Marine Corps squadron commander. He handed me a short summary
+describing a 2004 UAP incident he had learned about involving a Navy
+Carrier Strike Group (CSG) off the coast of Southern California. His
+unclassified account was enough to raise red flags for me and prompt
+immediate action. Using the few names Kurth provided, I started
+making calls to anyone and everyone involved, from aircrew to the
+leadership all the way up the chain.
+
+Each interview opened new doors, and we got a clearer picture of
+the event as the list of firsthand witnesses quickly grew. The first pilot
+involved that I called was then Lieutenant Junior Grade Alex Dietrich.
+“Hi, my name is Jay Stratton, and I’m calling from the Office of Naval
+Intelligence to talk to you about the incident from November 2004 off
+the coast of San Diego.” There was silence for a moment, then I heard
+the emotion in her voice as she said, “Finally.” There had been no
+official investigation up to that point, just silence. That changed with
+me.
+
+In November 2004, the Nimitz Carrier Strike Group, which included
+the nuclear-powered aircraft carrier USS Nimitz, was operating off the
+coast of San Diego, California. They were conducting workups, a series
+of training exercises in preparation for an upcoming deployment to the
+Arabian Sea. Accompanying Nimitz was USS Princeton, a Ticonderoga-
+class guided-missile cruiser equipped with one of the world’s most
+advanced radar systems at the time: the SPY-1 multi-array radar.
+
+For nearly two weeks, Princeton’s radar operators had been tracking
+UAP in the airspace surrounding the CSG. Chief Kevin Day, the ship’s
+senior air traffic controller, told me the radar would suddenly “burst to
+life” with ten to twelve simultaneous unknown contacts. Over that two-
+week period, he logged a total of approximately one hundred such UAP.
+
+At times, the radar returns appeared to show what he described as
+“raining targets,” objects descending rapidly from the upper limits of
+radar coverage (around 80,000 feet, where you enter space) down to
+sea level in seconds. In simpler terms, these UAP were dropping from
+space into the ocean. Other times, the objects hovered motionless at
+altitudes around 28,000 feet.
+
+This is very peculiar for several reasons. At that altitude, the
+atmosphere is thin, and large objects such as these UAP require forward
+velocity, or speed, to remain aloft. And if they were balloons, they
+wouldn’t be able to hold a fixed position, they would drift with the
+prevailing winds aloft. Yet these objects stayed perfectly stationary, as if
+locked in place, despite the air currents at that altitude. It was as if the
+environment didn’t impact them at all.
+
+There are also very few aircraft that could feasibly be on the radar at
+80,000 feet, well above the normal envelope of aircraft, even military
+aircraft. There are only a couple notable exceptions, which include the
+U-2 Dragon Lady and the SR-71 Black Bird.
+
+What’s more perplexing was that the objects would drop from
+80,000 to 50 feet in a fraction of a second. In fact, that drop was much
+faster than the speed of gravity itself. If that was not remarkable
+enough, they reported that the objects would hover above the ocean
+before shooting back up to 80,000 feet in less than a second and then
+disappear entirely. Simply put, humanity doesn’t have anything that can
+do that. These objects’ propulsive performance characteristics imply a
+propulsion system power generation/output of 1,100 billion watts. This
+is more than one hundred times the daily electrical utility power
+generation in the U.S. And these UAP were doing that for hours on
+some days, back and forth between space and sea level.
+
+Either this was a technology that defied our understanding of
+physics, or the radar was malfunctioning. Based on all this strange
+activity, they took the radar down for inspection and determined there
+was nothing wrong with it. So these were real-deal UAP.
+
+After two weeks, no one had gotten eyes on the objects. The CSG
+had relied solely on sensor systems to track these things, but that was
+all about to change. On the morning of November 14, 2004, the air
+traffic controllers aboard Princeton spotted what looked like a fleet of
+UAP, approximately fourteen of them, in the vicinity of Whiskey Area, a
+training area designated for military maneuvers. Having one
+unidentified object on the radar was rare, but fourteen of them? To say
+they were concerned is an understatement! That day the CSG had F/
+A-18s out conducting Red Team/Blue Team combat scenarios in that
+area. The Red Team played the adversary while the Blue Team played
+the role of the good guys.
+
+One of the F/A-18s was piloted by Kurth, the first to spot something
+unusual. Below him, the ocean surface appeared as if something
+beneath were roiling the water. It resembled the wake or bubbling
+you’d expect if a vessel had just sunk. Low on fuel and unable to
+investigate further, Kurth returned to Nimitz and reported the strange
+disturbance to the air traffic controllers aboard Princeton.
+
+Soon after, two F/A-18F Super Hornets launched and headed out to
+the Whiskey Area for training exercises. Each aircraft seats a pilot,
+known as the front seater, and a Weapons Systems Officer (WSO),
+known as the back seater. In all, two aircrew for every aircraft.
+
+The flight lead of the first of the two aircraft, call sign FASTEAGLE
+01, was Commander David Fravor. Commander Fravor was a highly
+respected U.S. Navy F/A-18 pilot and the commanding officer of Strike
+Fighter Squadron 41 (VFA-41), known as the Black Aces. A TOPGUN
+graduate and former instructor, Fravor had more than 3,500 flight
+hours, an extraordinarily high number for a Navy fighter pilot. Most
+naval aviators will never come close to that total. The average fighter
+pilot might accumulate roughly 150 to 200 flight hours per year.
+Sustaining a career long enough, and operationally intense enough, to
+surpass 3,000 hours in tactical jets puts a pilot into a very small, elite
+group. Fravor wasn’t just experienced; he was the kind of outlier whose
+judgment carried real weight.
+
+In his back seat was Lieutenant Joshua “Noodle” Appezzato, an
+accomplished WSO known for his sharp situational awareness and calm
+demeanor under pressure. Together, they formed a seasoned aircrew,
+well-versed in intercept procedures and trusted to handle complex
+airborne engagements.
+
+Flying in formation with Fravor’s jet was another U.S. Navy F/A-18F
+Super Hornet, call sign FASTEAGLE 02, piloted by Lieutenant Junior
+Grade Alex Dietrich. Fresh out of the Fleet Replacement Squadron, this
+was her first operational deployment. In her back seat was her WSO,
+Lieutenant Commander Jim Slaight, a seasoned operator whose
+experience complemented Dietrich’s precision flying.
+
+An E-2C Hawkeye, an airborne air traffic control, an eye in the sky,
+was already mid-flight in the Whiskey Area. Personnel aboard Princeton
+radioed to notify the radar operator aboard the Hawkeye that a strange
+bogie, the same type of unidentified object they had seen over the
+previous days, was being tracked in the Whiskey Area. After fine-tuning
+his radar system, the Hawkeye’s mission commander noticed it too. It
+wasn’t easy to track; the Hawkeye controller told me he had to work his
+system manually to see it. The bogie was now being tracked
+approximately 50 feet above the surface of the ocean, too high for a
+ship, especially because the seas were unusually calm that morning.
+
+After engaging in a couple of simulated dogfights, Fravor heard the
+air traffic controller say, “We’re suspending training. We have real-
+world tasking for you.” FASTEAGLE 01 called “Knock It Off,” meaning
+training is over, and they transitioned to an unexpected real-world
+tasking. Keep in mind, they weren’t carrying live weapons, only training
+missiles, inert rounds with a seeker but no propulsion or warhead. They
+were defenseless, a key point of frustration relayed to me later by
+Dietrich. If they had needed to protect themselves, they couldn’t have.
+Still, they were vectored to check out the UAP.
+
+This was a clear, calm day, and Fravor and Dietrich were flying at
+approximately 20,000 feet altitude when they spotted something
+unusual in the ocean below. As they approached the area, in an
+otherwise still patch of the Pacific, the water churned and roiled
+violently, as if something large had just submerged. The disturbance
+was so pronounced that both pilots noticed it simultaneously. Dietrich
+initially assumed it might be a small drug-smuggling submarine, which
+would be unusual given the location, or perhaps a sinking vessel in need
+of rescue. But as she looked closer, she reconsidered. The swirling,
+foamy white water didn’t match any standard surface activity. A sudden
+sense of dread set in. Had they somehow stumbled onto the aftermath
+of a commercial airliner crash? Were there survivors in the water? The
+excitement of a possible intercept gave way to the sobering thought that
+they might now be responding to a disaster.
+
+At this moment, all four aircrew noticed something even stranger. A
+bizarre object darted back and forth over the whitecaps, about 50 feet
+above the water. Comparing its size to their own jets, they estimated it
+was about 46 feet and shaped like an elongated oval, or cigar. The
+pilots would later recall the object’s gleaming whiteness, as if its
+exterior were covered with a smooth white shell. That description
+would later inspire the UAP’s nickname, the Tic Tac.
+
+More unnerving was how the Tic Tac performed unlike anything
+anyone had ever seen. Most aircraft move in a way where you can
+easily tell which part is the front (leading edge) and which is the back
+(trailing edge), but this aircraft didn’t have that distinction. In other
+words, the pilots could not tell which part of this strange aircraft was
+forward or rear. According to Fravor, the Tic Tac flew in an impossible
+manner, “like a Ping-Pong ball that had gone awry or a computer cursor
+jumping around on a screen.”
+
+The pilots asked themselves the obvious questions. Why was the Tic
+Tac circling the patch of foaming seawater? Had it just been launched,
+torpedo-style, from a submarine hidden below the surface? The
+disturbance didn’t match that theory; the roiling water wasn’t elongated
+like a submarine’s wake but shaped more like a cross. And the Tic Tac
+certainly didn’t behave like a torpedo or missile; it bounced around
+above the surface in an almost playful way. Was it causing the water to
+churn, or was it reacting to something unseen beneath the whitecaps?
+Why was it there?
+
+To find out, I spoke to crewmembers from USS Louisville, a Los
+Angeles–class submarine operating in the area at the time. They
+reported no uncorrelated or unidentified sonar contacts, nothing in the
+water near the Tic Tac. Whatever was happening above that patch of
+ocean, the mystery didn’t extend below the surface.
+
+Fravor instructed Dietrich to maintain her altitude and provide high
+cover while he descended to inspect the object. FASTEAGLE 01 dropped
+its nose and descended in a lazy clockwise spiral toward the object.
+Dietrich became seized with an uneasy feeling, knowing they were
+unarmed. If this object turned out to be a new adversarial weapon, their
+only choice would be to ram it with their aircraft.
+
+As Fravor closed in, the Tic Tac instantly trained itself on Fravor’s
+fast-approaching aircraft, gaining altitude as if intending to meet Fravor
+and Appezzato somewhere in the middle. It knew he was there! He
+pitched his nose and tightened his circle, only to have the Tic Tac
+mirror his maneuver in a way that never permitted him to get any
+closer. Putting his nose into the fight, Fravor aggressively pitched his
+Super Hornet directly at the Tic Tac. When the Tic Tac began its ascent,
+Fravor noticed the whitecaps below dissipated. Heat shimmered around
+the craft, like a mirage above a sunbaked desert road. Later, I concluded
+that the Tic Tac was so hot—emitting so much energy—it was boiling
+the water beneath it, agitating the surface enough to create the illusion,
+when viewed from altitude, that something large was moving below.
+
+Fravor and Appezzato approached the Tic Tac, and poof!—it
+disappeared over the horizon in a split second. Never before had these
+aviators encountered anything like this type of performance. Fravor said
+his heart leapt in his chest. Whatever this technology was, it was faster
+and more capable than anything we (or any humans) had in our
+inventory by an order of several magnitudes.
+
+But they were safe, for now.
+
+A few moments later, Princeton contacted both Hornets. “You’re not
+gonna believe this, sir,” the operator told Fravor. “Whatever that thing
+is, it’s at your CAP!”
+
+Fravor said, “What the fuck?”—thinking to himself, that’s 60 miles
+away in the blink of an eye!
+
+How was such a thing possible?
+
+The combat air patrol (CAP) serves as a strategic position where
+aircraft go to loiter at a designated altitude. The location of the CAP
+point is carefully chosen based on several factors, including the
+expected direction of incoming threats, the range of the patrolling
+aircraft, and the coverage area required to effectively protect the CSG.
+It’s known only to the aircrew and the ship. Was it pure coincidence
+that the Tic Tac ended up exactly at the CAP? The same place our pilots
+would have gone next? I sure don’t think so. Was it a second UAP or the
+same one? We don’t know, but it was there.
+
+Low on fuel, or bingo, as we say in military aviation, Fravor headed
+back to Nimitz. How did the Tic Tac know the CAP point? And how did
+it travel there so quickly? One detailed analysis, based on the time and
+distance involved, calculated that the Tic Tac would have had to travel
+at least 42,000 miles per hour to reach the CAP point that fast. For
+context, that’s more than Mach 55, a velocity far beyond any known
+atmospheric vehicle, including hypersonic weapons. By comparison, our
+fastest jet aircraft, the SR-71 Blackbird, tops out at just more than Mach
+3.
+
+In modern air combat, even the most advanced fighter jets push
+pilots to their physical limits. A sustained dogfight can subject the
+human body to about 7.5 Gs, 7.5 times the force of gravity. That means
+a 150-pound pilot suddenly weighs more than 1,000 pounds inside the
+cockpit, enough to make it physically painful just to stay conscious.
+How would it feel accelerating from 0 to 200 miles per hour in 2.5
+seconds? Now imagine going from a dead stop to thousands of miles per
+hour in less than a single second. The forces involved would shred the
+human body from the inside out, and yet, that is exactly the kind of
+maneuver the Tic Tac performed.
+
+Based on calculations from its sudden acceleration and sharp
+directional changes, the forces involved reached more than 12,000 Gs,
+an environment so extreme it wouldn’t just kill a pilot, it would liquefy
+them. Even if the craft were unmanned, no drone, airframe, or material
+we know of could withstand those stresses. By all logic, the Tic Tac
+should have disintegrated. But it didn’t.
+
+While some early estimates speculated even higher speeds, this
+figure represents the most credible analysis based on radar returns, pilot
+timing, and geographic separation. We weren’t throwing out wild
+guesses; we ran the math ourselves. And the result pointed to a craft
+performing well outside the bounds of known aerospace engineering
+and physics.
+
+Equally baffling was what the Tic Tac did not do. Modern aircraft
+leave contrails in the upper atmosphere, missiles blaze with exhaust,
+and anything breaking the sound barrier produces a thunderous sonic
+boom. The Tic Tac, by contrast, moved in silence. No sound, no vapor
+trails, no sonic shock waves, and often no radar cross section detectable
+by the Navy’s most advanced systems. It was as if it slipped through the
+sky without disturbing the air around it.
+
+Once back on Nimitz, the aircrew who saw the Tic Tac stopped in
+the paraloft, a kind of locker room aboard carriers where pilots suit up
+and brief their teammates who are about to take off. One of the WSOs,
+Lieutenant Chad Underwood, was told by Fravor, “We saw something
+out there, and I want you to go investigate it.” Knowing Underwood’s
+plane had an Advanced Targeting Forward-Looking Infrared (ATFLIR)
+camera aboard, Fravor said, “Put your tapes on.” The ATFLIR pod is an
+infrared and optical sensor system mounted on U.S. Navy fighter jets. It
+provides pilots with real-time imagery for target identification,
+surveillance, and tracking, day or night, in all weather conditions.
+
+Neither Fravor nor Dietrich had an ATFLIR; they recorded their
+radar, but had no images. Once airborne, Princeton air traffic controllers
+vectored Underwood to the UAP. Seeing it on radar, and then with the
+naked eye, Underwood attempted to gain a lock on the Tic Tac. He
+found that difficult, though, even as he cycled through various modes
+on his aircraft radar. UAP have been known to jam radar, which could
+be considered an act of war. At the time, Underwood did not detect any
+of the cues that indicated intentional jamming. He said, “The radar just
+couldn’t hack it.” He had his ATFLIR set to be looking where the radar
+was looking.
+
+In video captured by Underwood, he toggles through each of the
+camera’s different modes to see which will give him the best image.
+He’s zooming in and out, trying to gain a lock on the Tic Tac. In the
+video, you can see two small protrusions resembling pitot tubes, which
+measure airspeed, appear to protrude from the bottom of the Tic Tac’s
+fuselage.
+
+According to multiple sources, from radar tracks to the pilots’ visual
+confirmation, the object flew at extraordinary speeds and executed
+maneuvers with instantaneous acceleration. Unlike any known aircraft,
+which require time, distance, and energy to accelerate or change
+direction, this object shifted velocity and altitude without the typical
+inertia or aerodynamic limitations. For comparison, even our most
+advanced fighter jets, like the F-22 or F-35, take several seconds and
+considerable distance to reach top speed or make a high-G turn. The
+UAP did it instantly. This is very concerning for several reasons. The
+WSO was unable to hold a solid lock. If he were trying to shoot it down,
+he couldn’t be confident the missile would track.
+
+The Tic Tac had no wings, thus no observable lift, no air intake, no
+exhaust plume, no cockpit, and no distinguishable control surfaces.
+
+It displayed an interesting heat signature, in that its entire body
+seemed to be the same temperature—very hot.
+
+The craft’s immediate disappearance was also alarming. Multiple
+aircrew reported the UAP disappearing over the horizon in an instant.
+How was that possible? We simply don’t know of any aircraft that can
+go that fast. In terms of aerospace technology, it might as well be
+magic.
+
+This technology could instantaneously deliver a destructive nuclear
+payload anywhere in the world with complete anonymity and impunity.
+
+CSG senior leadership sent folks from the Carrier Intelligence Center
+(CVIC) to collect as much data as possible from Princeton and other
+squadrons, such as the E-2C Hawkeye squadron. CVIC wanted all the
+data in one place for review and analysis. The aircrew were all
+debriefed, and CVIC passed an email-based mission report (MISREP) up
+to Third Fleet intelligence. Frustratingly, because it was considered a
+training MISREP versus an operational MISREP, it was deleted after
+some amount of time per normal processes in those days. Princeton sent
+their Advanced Electronic Guided Intercept System (AEGIS) radar data
+back to Naval Surface Warfare Center Dahlgren via the USPS for
+maintenance analysis, but it never made it to Dahlgren, it was “lost in
+the mail.” Personally, I find that hard to believe. It’s certainly possible
+that the tapes were intercepted by the Legacy Program. Unfortunately,
+copies were not retained by the ship; they don’t retain copies, and this
+event was no different.
+
+Fravor was thoughtful in the moment and remembered to save his
+radar tapes. At the time, those were stored on data cards, used for
+training debriefs before being recycled and reused. Fravor wrapped his
+tapes in a piece of paper labeled Hold for Skipper and stashed them in
+the back of his desk drawer at the squadron’s home base in NAS
+Lemoore. Typically, aircrew don’t retain data from their flights, but that
+day was different. Underwood’s ATFLIR footage was preserved as well.
+When I learned that in 2009, I sent one of my team members to check if
+they were still there. But by then, multiple squadron commanders had
+rotated through, and the tapes were gone, likely thrown back into
+circulation by someone who had no idea what they were holding. Lost
+to history. Of course, they also might have been taken . . . We may
+never know.
+
+After the incident, the hidden hand pulled from their familiar but
+effective playbook to undermine the situation and weaponize the stigma
+they created to discourage the entire crew from talking. Movies like
+Independence Day and Men in Black were mysteriously added to the
+ship’s rotation. Even worse, tinfoil hats were left around the ready
+rooms and lockers, strategically placed where Fravor and his crew
+would find them. The ship’s onboard newsletter was filled with cartoons
+of little green men. Even the official flight schedule included a cartoon
+poking fun at the event. Fravor and the other aviators were mercilessly
+ridiculed by their fellow service members aboard Nimitz. So it’s no
+surprise that no one talked about what had happened.
+
+The stigma around UAP was so deeply ingrained that even seasoned
+military aviators, people trained to face life-and-death scenarios, people
+who personally had historic encounters with UAP, were mocked into
+silence. This came at great cost to national security. People we counted
+on to defend us were made to feel foolish for reporting something that
+posed a very real, and still unexplained, national security threat. Fighter
+pilots were trained and trusted to fly our $80 million aircraft—
+sometimes carrying weapons of mass destruction—identify threats,
+differentiate friend from foe, and make life-and-death decisions on the
+fly. They were entrusted with our most lethal weapons, including nukes,
+yet the Legacy Program created a culture that discouraged them from
+reporting UAP that could present a threat. That is ridiculous and
+dangerous.
+
+In the years since, the Tic Tac incident has become widely known,
+discussed across TV, documentaries, and countless news articles, but
+plenty of misinformation has also surfaced.
+
+A common rumor I’ve heard is that the U.S. Air Force came aboard
+Nimitz CSG and seized all the data related to the event. That never
+happened. I confirmed this directly with multiple senior leaders within
+the CSG. What did occur was a standing order for internal personnel to
+collect all available event data and bring it to CVIC for analysis.
+Members of the strike group carried out that task, but the material
+either wasn’t preserved long term, or it was buried in a file cabinet and
+forgotten.
+
+Adding to the confusion was the presence of an unnamed agency
+conducting unrelated sensor tests aboard USS Princeton at the same
+time. Their equipment, which had been gathering environmental data,
+was retrieved around the same time as the UAP incident. This
+coincidence created the impression among some crewmembers that a
+government team had swooped in to scoop up evidence. But those
+technicians likely didn’t even know the UAP event had occurred.
+Another rumor is that the AEGIS radar tapes from Princeton were
+sent to the AEGIS program office at Dahlgren, Virginia, and then
+mysteriously seized by so-called men in black. I’ve had multiple
+personnel look into this claim over the years, and there is simply no
+evidence that the data ever made it to Dahlgren.
+
+Then there’s the claim that there’s a longer or higher-resolution
+version of the ATFLIR video. I wish that were true, but it’s not. The
+version we have, the one the public has seen, is the original. Chad
+Underwood, the WSO who captured it, exported the video directly from
+the mission planning system to a local computer. That’s the version that
+spread across the CSG and, by 2007, found its way online.
+
+The Tic Tac wasn’t a one-off. What Fravor and his fellow aviators
+saw off the coast of California matched a shape and flight profile that
+has been reported for generations—cylinders, lozenges, or eggs—
+appearing in skies over every corner of the world.
+
+In August 1947, a civilian pilot on the East Coast radioed Air Force
+Command about a smooth, cigar-shaped object, blunt at both ends,
+pacing his aircraft. Six years later, in December 1953, two Swedish
+airline pilots spotted a silver or white “flying lozenge” that glided past
+them with an almost mechanical indifference, “more robot than
+airplane,” as the report described it.
+
+In 1973, an Army Reserve helicopter crew over Ohio encountered a
+massive, cylindrical craft, well over 100 feet long, that silently hovered
+before climbing away with impossible speed. Four years later, in a
+schoolyard in Broad Haven, Wales, over a dozen children rushed inside
+to report a silver, cigar-shaped craft lurking behind the trees. Their
+drawings, made separately, matched one another in uncanny detail.
+
+Some accounts reach even further back. In 1897, the small Texas
+town of Aurora claimed an “airship” had crashed into a windmill, the
+wreckage revealing a long, metallic hull unlike anything they’d seen.
+Even official investigations logged similar craft. In April 1964, the
+FBI collected testimony from a man in Socorro, New Mexico, who
+claimed a flying “butane tank” the length of a telephone pole narrowly
+missed his father’s farmhouse before hitting the ground. He was deemed
+“sober and frightened.” We didn’t just stumble onto a new phenomenon
+in 2004.
+
+We brushed up against an old one, one that has been with us far
+longer than we’ve been ready to admit. Across decades and continents,
+UAP that look just like the Tic Tac UAP have been defying the known
+laws of aerodynamics. Even more interesting, the Tic Tac–shaped UAP
+was not the only reoccurring UAP shape reported.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch11">11. A Global Pattern</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+With the infrastructure in place and the contractor teams fully engaged,
+we had reports coming in from the field, analysts diving into case data,
+and a growing library of scientific assessments, historical cases, and
+recent cases. We also had case data from other nations.
+
+The video that first set me down this path was of a black, triangle-
+shaped craft, and reports of those types of craft showed up again and
+again. Each report had the same kinds of details about how these craft
+appeared and flew.
+
+In Belgium, during 1989–90, hundreds of witnesses, including
+trained observers, watched silent, low-altitude triangular crafts glide
+over cities and fields. Multiple radar sites tracked the objects. Belgian
+F-16s were scrambled. Pilots locked on but couldn’t match the turns—
+instantaneous direction changes no airframe, much less a human, could
+survive.
+
+Around the same time, in New York’s Hudson Valley, massive black
+triangle crafts with pulsing lights were spotted. They hovered silently,
+then vanished in the blink of an eye. On September 1, 2015, a triangle-
+shaped, silent UAP was seen over the Pantex Plant, a prominent U.S.
+nuclear weapons facility near Amarillo, Texas. The sighting forced the
+plant into a lockdown until the UAP left. This event was investigated
+and confirmed by FBI.
+
+These advanced, deliberate, structured craft were operating with
+impunity. No sonic booms. No heat signatures. No visible control
+surfaces.
+
+The craft didn’t just move with advanced stealth capabilities; this
+was invisibility. They erased their own signatures and were effectively
+invisible to radar, actively avoiding detection. Sometimes radar would
+briefly register a contact, then lose it seconds later, as if it had blinked
+out of existence. Infrared sensors couldn’t hold a lock. There was no
+engine noise. No telemetry to track. It was as if the craft weren’t just
+maneuvering through space but manipulating how we perceived space.
+They left no trail, no emissions, no evidence, except for the
+confused, often shaken witnesses who saw them with their own eyes. In
+defense terms, this was signature management at a level we couldn’t
+even conceptualize.
+
+Some of the historical UAP events in other countries were highly
+visible to the public and well-documented.
+
+Take Brazil’s 1986 mass sighting, for example. More than twenty
+UAP were simultaneously tracked by radar and seen visually near São
+José dos Campos. Multiple Brazilian Air Force interceptors were
+launched. Some pilots achieved momentary radar lock—only to watch
+the objects vanish, dart away at impossible speeds, or mimic their
+maneuvers. The minister of the air force held a press conference and
+ordered a formal investigation. It wasn’t just acknowledged by the
+Brazilian government; it was taken seriously.
+
+But Brazil’s Colares incident in 1977 was even more disturbing.
+Dozens of civilians suffered severe injuries, including but not limited to
+burns and puncture wounds—caused by UAP the locals nicknamed
+chupa-chupa, or “suck-suck.” The lights seemed to target individuals
+with focused beams, often causing paralysis or unconsciousness.
+
+Military teams were deployed to investigate. Medical personnel
+documented symptoms consistent with radiation exposure. Hundreds of
+pages of reports were eventually declassified by the Brazilian
+government, including photographs, interviews, and medical logs. It
+was a multiday encounter with real, measurable effects on the human
+body. Some witnesses never fully recovered.
+
+The Soviet Union had its own terrifying UAP encounters. In one
+case, a UAP hovered over a nuclear weapons facility and triggered a
+complete shutdown of command-and-control systems. Not jammed. Not
+spoofed. Just off. As if someone had reached into the Soviet nuclear
+network and flipped a switch. Afterward, personnel reported nausea,
+confusion, and symptoms consistent with radiation exposure. Like the
+Colares incident, some never fully recovered.
+
+In another Russian incident, a squadron of MiGs attempted to
+intercept UAP violating national airspace. One pilot lost control mid-
+approach; his instruments froze, his flight controls went dead. Once the
+objects departed at impossible speeds, everything returned to normal,
+and he was able to land safely.
+
+In 1980, at Kirtland Air Force Base in New Mexico, a restricted
+weapons storage area experienced a breach. A glowing object hovered
+over the facility. Security personnel saw it with their own eyes. Cameras
+captured it. Radars tracked it. Witnesses described a glowing orb that
+maneuvered with precision and hovered silently over some of our most
+sensitive military infrastructure. A formal investigation followed,
+involving AFOSI. But the findings were quickly buried, classified and
+sealed away. Years later, declassified documents confirmed the event
+occurred. The question of what exactly violated Kirtland’s airspace has
+never been answered.
+
+Time and time again, all around the world and spanning decades, we
+found data on UAP encounters with multi-sensor confirmation, military
+response, and failure to engage due to UAP interference. We also saw
+the same shapes over and over again: triangles, pyramids, Tic Tacs,
+orbs, saucers. Disturbingly, the encounters were often followed by
+human effects: burns, disorientation, neurological damage. The
+symptoms often mirrored radiation exposure or intense electromagnetic
+field interference. Some pilots never flew again. Some witnesses never
+regained full cognition. This wasn’t just psychological trauma. It was
+physical, measurable, repeatable, undeniable.
+
+These objects don’t respect national borders or care if you’re flying
+an F/A-18, a Mirage, or a MiG. It’s my educated opinion that NHI view
+us all as the same: humans. They come and go at will in restricted
+airspace, even nuclear sites, and vanish without consequence. We like
+to believe our skies are secure, protected by billion-dollar defense
+systems. But these encounters shatter that illusion. UAP dominate.
+And that domination is total. Not just over our airspace, but our
+oceans, our assumptions, our physics, and more.
+
+To capture and analyze the patterns, BAASS built a comprehensive
+data warehouse consisting of nine interconnected databases. It held
+videos, photographs, witness interviews, audio recordings, sketches,
+scientific reports, technical analyses, and more. In total, it contained
+more than two hundred thousand historical UAP reports, including data
+from Bigelow’s NIDS, the complete archive of Project Blue Book, foreign
+government case files, and a specialized pilot database cataloging
+civilian and military encounters. Most of these records remain
+classified, and I cannot go into further detail, but the scale and depth of
+the archive were unlike anything assembled before or since.
+
+We received new reports through our close relationships, but we
+were operating in such deep shadow that only a handful of people in
+government, and even fewer in the military, knew we existed. We tried
+to change that by working with the FAA to add a phone number and
+email address to the Federal Aviation Regulations/Aeronautical
+Information Manual so pilots could report UAP directly to us, but we
+never received a single call. The reality was clear: A UAP program
+buried in secrecy and constantly blocked by a bigger and more hidden
+UAP program will struggle to obtain timely, actionable intelligence.
+Without consistent, real-time alerts, we couldn’t activate the full range
+of capabilities at our disposal, but we did our best with what we had.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch12">12. Project Physics</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+To get a clearer sense of how far out these UAP technologies were from
+our own technologies in black projects, we launched what we called
+Project Physics. Under the leadership of Dr. Hal Puthoff, we set out to
+map the outer edges of what was possible in aerospace science and
+engineering. AAWSAP had identified twelve critical areas of
+performance:
+
+  • Lift
+  • Propulsion
+  • Control
+  • Power generation
+  • Spatial and temporal translation
+  • Materials
+  • Configuration and structure
+  • Signature reduction
+  • Human interface
+  • Human effects
+  • Armament (including radio frequency and directed energy weapons)
+  • Any data that supported the others
+
+Hal assembled some of the sharpest minds in each of these fields and
+tasked them with a simple but far-reaching question: How far could
+human technology advance between 2008 and 2050? The result was
+thirty-eight technical papers, known as Defense Intelligence Reference
+Documents, or DIRDs, each authored by a subject-matter expert. They
+didn’t just speculate; they built models, analyzed emerging research,
+and established a credible baseline for what was scientifically
+achievable within that timeframe. I provide a list of the DIRDs in
+Appendix B.
+
+That baseline was invaluable. It gave us a way to hold what we were
+seeing in UAP encounters up against the present known limits of human
+capability. It gave us a yardstick to measure the impossible.
+
+The DIRDs validated that many of the capabilities we were seeing
+UAP display were actually mathematically possible with our laws of
+physics, but it would take us much longer than fifty years to develop
+this technology. Concepts like metric engineering for space-time
+manipulation, negative energy densities, ultra-high performance
+metamaterials, advanced signature management, and energy-efficient
+lift systems were all shown to be theoretically viable.
+
+The DIRDs forced us to confront the unsettling and simple truth:
+Whatever we were dealing with was not just ahead of us
+technologically . . . it was outside the envelope of anything humanity
+could achieve by 2050.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch13">13. UAP and Nukes</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+While working on AAWSAP, Robert Bigelow was storing radiological
+material in his aerospace facility in Las Vegas, Nevada, in order to test
+his space habitats he was building for NASA. While that material was
+on-site, an orb was captured on camera inside the plant. He’d never had
+orb activity there before. Was it drawn to the material? We can’t prove
+it, but it certainly seemed that way, and in a program where patterns
+matter, it was impossible to ignore.
+
+From the earliest days of atomic testing to today’s modern arsenal,
+that pattern has been remarkably consistent: UAP show up with
+unsettling regularity in and around nuclear sites and sites involved with
+the nuclear process. And this happens all over the world. Missile silos
+suddenly go offline. Power systems fail without explanation. Glowing
+orbs or craft hover over nuclear plants as if they were inspecting, taking
+inventory.
+
+This connection stretches back further than most people realize. The
+Manhattan Project was the ultimate convergence of science, secrecy,
+and national security, a program that forever changed the course of
+history. It was the foundation of the nuclear age and the location of
+some of the earliest documented UAP encounters in the U.S., including
+orbs inside their facilities.
+
+Not only did the Manhattan Project intersect with UAP history, but
+it also intertwined with my own family history as well. At my wedding
+reception, my grandmother Mildred looked at my new wife’s
+grandmother Cathy, and said, “I know you!” I stood there, baffled. I
+then learned something that stopped me in my tracks: Both Mildred and
+Cathy had worked on the Manhattan Project at Oak Ridge National
+Laboratory during World War II. I’d grown up thinking my grandmother
+had spent her life as a secretary for various companies, but turns out
+her job was in the security office to monitor potential leaks and identify
+espionage threats. Cathy had been one of the Calutron Girls, operating
+massive machines that enriched uranium for the first atomic bombs.
+They knew each other back then but had fallen out of touch and didn’t
+know their grandkids ended up together until my wedding many
+decades later.
+
+Some years after this, I discovered that Manhattan Project security
+personnel were among the first in government tasked with officially
+documenting UAP sightings. That revelation hit me like a brick. Had my
+grandmother been part of those early reports? I’ll never know; she
+passed away in 2000, long before I investigated UAP for the
+government.
+
+Cathy, however, lived long enough for me to discuss it with her. She
+never forgot her security oath and was reluctant to say much, even
+sixty-five years later. But eventually, she told me a story that gave me
+chills: While working in the “factory” at Oak Ridge, she and other
+workers—including my grandmother Mildred—saw strange balls of
+light: orbs, hovering around the facility. I never told her about the work
+I was doing for the U.S. Government, nor did I even indicate to her that
+I was familiar with the orb phenomenon, but I soaked up all the details
+of her story, and it all sounded extremely familiar.
+
+Were these incursions a warning? A show of force? Or were they
+simply observing the moment humanity crossed the nuclear threshold?
+We don’t know. But the pattern has continued ever since, and the
+frequency of UAP activity at nuclear sites has increased in-line with
+humanity’s harnessing of nuclear energy. This is an ongoing issue.
+
+Looking back, I can’t help but feel that my family history at Oak
+Ridge planted a seed. Decades after Mildred and Cathy had watched
+orbs over one of the most secure facilities on Earth, I was sitting in a
+SCIF reviewing AAWSAP case files that reported eerily similar events
+with modern sensors and new testimony.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch14">14. How They Operate</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+For decades, we assumed there must be different exotic technologies
+responsible for each of the technological capabilities we have observed
+UAP displaying. After much research and analysis, though, Hal and Eric
+realized one breakthrough technology was responsible for everything.
+With enough energy you could create a warp bubble around a craft that
+would have a different property of space-time inside the bubble than
+outside of it. This energy field would completely separate the craft from
+the environment. By manipulating the bubble’s properties, you could
+change the craft’s direction of motion, such that you have a pulling
+force in front and a pushing force behind.
+
+For those in the craft, it would be like riding space-time in the same
+way that a surfer rides a wave in the ocean. Inside the craft you would
+feel like you were just cruising along, and your body wouldn’t be
+experiencing any negative effects. From outside the bubble, someone
+observing the craft would see what looks like hypersonic (or even faster
+than light) velocity and instantaneous acceleration. That’s because time
+is moving differently for people inside the bubble versus people outside
+the bubble.
+
+The bubble acts as a barrier between two space-time environments
+and eliminates most of the known signatures that our technologies can
+observe. This is why radar has difficulty tracking UAP, because the
+signal from the radar just moves around the bubble as if nothing were
+there and never reflects back to the radar. These same reasons explain
+why it’s been so hard for people to get clear photos of UAP. It’s literally
+taking a photo through a space-time barrier. It would be like trying to
+take a photo of a fish that’s deep in the ocean from above the water.
+You’re never going to see it clearly, if at all, through the barrier of a
+different environment.
+
+This technology also explains why UAP can go seamlessly from
+space to air to water, which we have seen on both video and in
+reporting. Simply put, the environment the bubble is going through
+doesn’t matter to the craft in the bubble. Earth’s gravitational field no
+longer has any effect on the UAP, so it doesn’t need things like wings
+and engines to fly. The immense amount of energy that comes from this
+bubble would also cause biological effects to anyone that got too close,
+while protecting the occupants inside.
+
+Suddenly, everything we had been observing UAP do made perfect
+sense.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch15">15. The Observatory</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+Skinwalker Ranch was never the center of our program, but it played a
+role that nothing else in the portfolio could. Whatever intelligence was
+behind these craft, it wasn’t limiting its activity to restricted airspace or
+nuclear missile sites. The same patterns we were documenting in the
+national security arena were also appearing in isolated pockets of the
+country where the phenomena behaved differently, more erratic, more
+interactive. Skinwalker was one of those pockets.
+
+For us, the ranch functioned like a natural laboratory, an
+“observatory” where events unfolded without the structure of military
+operations or the noise of human activity. Bigelow’s team was
+registering anomalies with consistency. If we were going to understand
+the technology we were seeing in military encounters, we couldn’t
+ignore a location where the phenomena operated openly and
+repeatedly.
+
+I had been buried in classified data, pilot testimony, sensor logs, and
+scientific assessments for years. But Skinwalker offered something the
+rest of the portfolio couldn’t: the possibility of witnessing the
+phenomena directly.
+
+As I prepared for my first trip, I didn’t pack much equipment. The
+BAASS team had deployed an array of sensors and were steadily
+collecting data, so there was no need for us to bring more than what we
+could carry by hand. I had been told video cameras were useless—
+whatever is there doesn’t show up when cameras are running. I did take
+a small point-and-shoot digital camera that would fit in my pocket, but
+other than that, the only other gear I took was a green laser pointer, an
+iPod, a cell phone, and a high-power flashlight. There was a pair of
+generation-1 night vision goggles (NVGs) and radios there we could use.
+Two teammates joined me, a naval aviator named J.L. Bourne and a
+Marine Corps aviator we will call David Wilson. We loaded up in D.C.
+and flew out to Vernal, Utah, where the closest airport to the ranch was.
+
+Robert Bigelow and Dr. Colm Kelleher picked us up, and the thirty-
+minute drive to the ranch took us through remote stretches of Utah’s
+Uintah Basin, past open rangeland and low, weatherworn mesas. Fences
+ran in long, wavering lines beside the road, broken by the occasional
+cattle guard. A feeling of isolation had sunk in by the time we
+approached the ranch’s front gate.
+
+Once past the gate, we drove up the dirt road to an area they called
+Homestead One, where we met the caretakers, Jean and Richard Dietz.
+They had lived on the property before Robert bought it and stayed on as
+trusted caretakers. They were the steady, no-nonsense types and knew
+the land better than anyone. These hardworking, grounded people took
+their jobs seriously and had earned Robert’s complete confidence. They
+never sought attention, but they faced the ranch’s strangeness with a
+quiet resilience that made them invaluable to the team.
+
+We sat at a picnic table outside the homestead and talked for a
+while. They told us a few stories about things they had seen in their
+home and around the ranch over the years, lights that moved against
+the wind, dark shapes in the tree line, and the occasional orb that
+drifted silently across the property before vanishing as if it had never
+existed. Nothing dramatic or embellished, just the matter-of-fact
+observations of people who had lived with the ranch’s strangeness long
+before our program ever existed. It was clear these weren’t campfire
+tales; they were routine to them, part of the daily reality of tending a
+place where the unusual wasn’t unusual at all.
+
+One story stood out above the rest. One summer afternoon, Richard
+had been riding his horse along the property line when, without
+warning, a glowing orb appeared directly in front of them. The horse
+panicked, reared violently, and threw him to the ground. He hit hard.
+Jean found him unconscious and barely breathing, and he was rushed to
+the small hospital in Vernal. Doctors told her he was essentially brain-
+dead and unlikely to recover. But a few weeks later, against every
+medical expectation, Richard woke up.
+
+Sitting at that picnic table, he told the story with the calm certainty
+of someone simply reporting what he experienced. “They fixed me,” he
+said. I asked him what he meant. He hesitated, then added quietly, “I
+saw . . . little people working on me. Helping me.” He didn’t embellish
+it or try to explain it. He just stated it as fact.
+
+Jean led us on a slow tour of the ranch, pointing out the places
+where past events had unfolded and giving us a sense of the terrain. A
+single dirt road cut east to west beneath the large mesa to the north,
+with a gate at each end. The ranch was quiet, empty, unremarkable at
+first glance. But as we drove it, I felt the weight of the stories I’d read
+and the data I’d seen. Every bend in the road felt like it could be the
+place where something might happen. I found myself scanning the tree
+line, the ridge, the sky, half expecting the ranch to reveal one of its
+secrets at any moment.
+
+Once night had fully set in, Bourne, Wilson, and I slipped a few
+pieces of gear into our pockets, grabbed the NVGs, and set off on foot
+down the road, curious what we might encounter. The full moon lit the
+landscape so well we could see clearly with the naked eye, and through
+the NVGs it was almost like walking in daylight.
+
+We started down the dirt road with the tall mesa on our right side,
+joking quietly as we walked. At one point Wilson said, “Well, if
+something grabs me, leave my body where it falls,” and Bourne shot
+back, “Copy that, less weight to carry on the way out.” It was nervous
+humor, the kind you use when you’re not sure what you’re walking
+into.
+
+About ten minutes in, we rounded a turn toward what they called
+Homestead Two, an old ranch house that hadn’t been occupied for
+decades. It was considered an epicenter of activity, with reports of
+strange lights, sudden equipment failures, anomalous radio frequency
+and energy readings, and sightings of unusual creatures.
+
+We reached a spot in the road where the air changed abruptly, a
+wall of cold, at least 20 degrees lower than the surrounding night. You
+could step in and out of it, even pass an arm through, and it felt like
+plunging your hand into a freezer.
+
+Bourne stuck his hand in and pulled it back. “Okay . . . that’s not
+normal.”
+
+“Nope,” I said, “and I don’t like how there’s no source for it.”
+
+We made a mental note and kept moving.
+
+It wasn’t long before another sensation set in: fear. Not the quick jolt
+of being startled, but a deep, unprovoked sense of dread. It hit like a
+wave, heavy and directionless.
+
+I finally said aloud, “Do you guys feel that?”
+
+“Yeah,” Wilson answered immediately. “Been feeling it for a
+minute.”
+
+“Same here,” Bourne said, scanning the tree line. “It’s coming from
+nowhere.”
+
+We stopped in the moonlight, trying to make sense of what we were
+feeling. There was nothing visible, no sound, nothing to justify the
+sensation. The dread felt wrong, artificial, imposed.
+
+We kept moving, but each step toward Homestead Two intensified
+the fear. Ahead of us, the moon cast a long shadow from a tree across
+the road, a stark line dividing the ground.
+
+When we got close to that shadow, the fear spiked sharply.
+
+“Hold up,” I said. “That line . . . that feels like a boundary.”
+
+“Yeah,” Bourne said quietly. “I’m not crossing that.”
+
+At that point, Bourne lifted the NVGs and swept the area. None of us
+expected to see anything.
+
+Then he froze.
+
+“What do you see?” I asked.
+
+“Look—window, second floor,” he said, his voice barely above a
+whisper.
+
+Homestead Two was about 300 yards ahead. Through the NVGs, we
+could see that a tall, dark, silhouetted figure stood framed in the upper
+window. The house was an old, collapsing shell; the second floor was
+nothing more than splintered beams. No flooring. No human, or
+anything with weight, could stand there.
+
+But something was.
+
+We tried to press on, just to close the distance enough to confirm
+what we were seeing, but with every yard, the fear thickened. Five
+more yards was all we could manage before the unspoken became
+unanimous: This was far enough.
+
+“Check your ego at the gate,” I muttered to myself. “Live to fight
+another day.”
+
+We turned back toward Homestead One, walking faster than before,
+each of us checking behind us every few steps.
+
+When we returned to Homestead One, we told Bigelow and Colm
+what we’d experienced. They didn’t react with surprise or skepticism; in
+fact, their response was unsettling in its calmness. They listened
+carefully, asked a few pointed questions, and exchanged a quick look
+that told me our experience wasn’t unprecedented. Colm said quietly,
+“Yeah . . . that lines up with some of the patterns we’ve seen out here.”
+Bigelow leaned forward and asked Bourne to describe the figure again.
+His tone gave me the impression he had seen what we had and knew it
+was real.
+
+Keeping the scientific method in mind, especially the importance of
+repeatability, we decided to wait a couple of hours and try again. This
+time, nothing happened. We walked all the way to the end of the road,
+well past Homestead Two, turned around, and made it back without
+incident.
+
+The next day, I explored the ranch by myself. It was a clear day,
+only a few puffy clouds scattered across the sky, and I was about half a
+mile into my walk when I saw something I will never forget. A craft
+appeared in the sky, zipping west to east, silent and fast. So fast that I
+couldn’t get my camera out of my pocket in time.
+
+It appeared to be a perfect delta shape, a 20-degree isosceles
+triangle–shaped craft, flying faster than any conventional aircraft I
+knew. No contrail. No visible propulsion. Just sharp geometry slicing
+across the blue.
+
+I had no way of knowing exactly how far away it was, which made
+estimating its size difficult. If it was very large and farther away, that
+could explain the absence of sound. But if it was closer, and I believe it
+was, it was roughly the size of an F-117. I’ve been around F-117s for
+years, and I can say without hesitation it was not an F-117, nor any
+other aircraft in our inventory or that of a foreign country at the time.
+And it sure didn’t sound like one.
+
+I don’t have data to back it up, but I know what I saw. This was the
+kind of observation you couldn’t get from a report. It was why analysts
+sometimes needed to leave the desk and step into the field, because the
+field had a way of reminding you that the unknown doesn’t just hide in
+the dark. Sometimes, it crosses the sky at noon.
+
+Later on in the trip, I also witnessed orbs at night. These were not up
+close or hovering in front of me; they were in the distance, but clearly
+within the property. I did everything I could to rule out other light
+sources. These were in locations where there was no possibility of
+headlights, and no people on foot with flashlights. The orbs were small,
+self-contained spheres of light, typically white, blue, or orange, that
+seemed to generate their own illumination and move with purpose.
+
+The orbs at Skinwalker Ranch were not just passive, floating lights
+that drifted through the darkness; they were enigmatic and moved in a
+way that suggested they were intelligent, weaving through the property
+as though they were conducting surveillance. Notably, they also evoked
+an unsettling combination of curiosity and dread.
+
+After I saw the orbs, Colm told me about a disturbing event that
+dated back to the time when Terry Sherman owned the ranch. Bigelow
+bought the ranch from Sherman in the mid-1990s. He had owned the
+ranch for only a couple years before the phenomena drove him away. It
+was a particularly haunting encounter with these orbs, and it revealed
+their potentially malevolent nature.
+
+Sherman noticed a vivid blue orb darting across the yard, almost
+playfully taunting the property’s three dogs. The dogs, protective and
+unyielding, barked furiously and gave chase, pursuing the orb into the
+nearby wooded area. What followed were yelps that echoed in the
+night, then silence.
+
+When daylight arrived, Sherman ventured to the spot where the
+dogs had disappeared, only to find something that would remain etched
+in his memory forever: three dark, greasy patches on the ground. The
+dogs were gone, as if they had been vaporized, leaving behind only
+these strange, charred remnants.
+
+As a dog lover, I was especially upset by this story. The event was
+also more than an eerie anecdote; it was a stark warning that the
+phenomena at Skinwalker Ranch were not merely benign mysteries.
+They were capable of violence, of erasing life in a moment with an
+inexplicable, almost indifferent force.
+
+Around this same time, Dr. Kit Green evaluated a patient who
+reported a close encounter with a blue orb, one that passed directly
+through her body. This was the first time I had heard of such a thing. At
+the time, she was in perfect health. Within weeks, though, her condition
+deteriorated, and months later she was diagnosed with terminal cancer.
+Dr. Green assessed this was due to exposure to ionizing radiation from
+the orb. Ionizing radiation can damage cells and DNA, leading to burns,
+illness, or long-term health problems including cancer.
+
+The incident quickly became a focal point for AAWSAP’s
+investigation into the potential physiological effects of UAP.
+
+Before my visit to the ranch was over, I saw other unexplained aerial
+lights, bright flashes and streaks that appeared in clear skies with no
+aircraft, satellite, or atmospheric explanation. Whether these displays
+were connected to the craft I had seen earlier, or part of an entirely
+different aspect of the phenomena, I couldn’t say.
+
+What I never saw, however, were the creatures so often reported by
+others at the ranch: no oversized wolves, no animals behaving in ways
+that defied biology. Everything I personally witnessed, except for the
+shadow figure in the homestead, had, at least on the surface, a potential
+technological explanation. The orbs, the aerial lights, the silent craft,
+these felt more like advanced systems than supernatural activity. That
+didn’t make them any less extraordinary, but it placed them in a
+different category in my mind, one that aligned more closely with my
+background. If this was technology, it was far beyond anything I was
+aware of.
+
+And yet, even if what I was seeing could be explained as technology,
+the deeper questions remained: Who controlled it, and what were their
+intentions?
+
+At the ranch, the phenomena never behaved like a simple
+demonstration of capability. They were unpredictable, sometimes overt,
+sometimes elusive, sometimes interactive in ways that felt intentional.
+The patterns, if there were any, weren’t obvious. They didn’t move like
+a test program or a training exercise, with defined objectives and
+repeatable outcomes. Instead, they felt dynamic, as if they could choose
+when and how to reveal themselves, and to whom. That lack of clear
+intent was both fascinating and unsettling. Understanding the physics is
+one thing; understanding the intent is everything.
+
+After Jim’s initial trip to Skinwalker Ranch, he confided that the
+ranch had shown him exactly what he needed to see. That line stuck
+with me. As a true nuts-and-bolts guy, trained in aerospace engineering,
+I couldn’t help but feel the same was true for me. The ranch doesn’t
+stage a single performance for everyone; it tailors itself. It felt like the
+place was showing me what I was built to understand.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch16">The Hitchhiker Effect</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch17">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch18">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch19">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch20">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch21">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch22">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch23">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch24">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch25">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch26">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch27">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch28">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch29">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch30">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch31">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch32">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch33">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch34">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch35">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch36">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch37">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch38">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch39">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch40">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch41">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch42">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch43">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch44">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch45">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch46">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch47">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch48">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch49">5
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch50">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch51">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch52">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch53">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch54">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch55">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch56">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch57">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch58">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch59">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch60">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch61">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch62">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch63">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch64">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch65">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch66">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch67">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch68">
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ack">Acknowledgments</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+
+
+
+
