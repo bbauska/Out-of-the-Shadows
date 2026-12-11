@@ -3135,42 +3135,848 @@ place was showing me what I was built to understand.
 <h2 id="ch16">The Hitchhiker Effect</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+I thought what happened at the ranch would stay at the ranch.
+Unfortunately, I was wrong.
+
+It began subtly once I was home: odd noises, doors found open when
+no one had opened them, even the locked front door occasionally
+standing wide open. Footsteps moved through empty rooms and up and
+down the wooden stairs. Knocks echoed through the halls in the middle
+of the night. Objects rattled without cause. It was all in-line with the
+kind of activity documented at the ranch, but no one, including Jim,
+had mentioned anything following them home.
+
+At first, Michele and I tried to explain it away; maybe the wind
+caught a door, maybe the house was settling, but the activity escalated.
+Michele would freeze in fear, certain someone was in the house, only to
+find it empty. The kids noticed, too, asking questions she couldn’t
+answer. The feeling of being watched settled over the house like a
+weight. Sleep became difficult. Every creak, every unexplained sound,
+carried the same unnerving question: Who, or what, is in here with us?
+
+Michele had always been understanding and accepting of the fact
+that I couldn’t talk about my work. Our relationship had grown
+accustomed to that. There were no casual dinner table updates about
+work, no “How was your day?” questions when I got home. Secrecy had
+been part of our lives for so long that it was normal. As a result, my
+family knew nothing about the ranch or even that I had gone there.
+
+I had no reason to believe anything that happened hundreds of miles
+away in Utah could impact my family. But now I was faced with the
+reality of the situation and a dilemma: My family was no longer on the
+sidelines, and worse—they might be danger. Whether I had
+unknowingly brought something back from the ranch, or it had
+followed me on its own, my work had stepped into our home.
+
+That night, I had to tell Michele something I never expected to say:
+For the last five years, I’d been investigating UAP and non-human
+intelligent life for the U.S. Government. Her expression was a mix of
+disbelief and the dawning realization of why I was telling her.
+Something none of us understood, or had experienced, was unfolding
+inside our home.
+
+I felt horrible that I had brought this into our lives. Yet, at the same
+time, I also felt relieved on some level. For the first time in our
+relationship, I could talk to Michele about what I was dealing with,
+because we were dealing with it together now. I remember thinking:
+Our vows were for the good times and the bad, but this was uncharted
+territory. She didn’t sign up for this.
+
+Michele was naturally very concerned, but she was also
+understanding and perhaps also a little relieved that the veil of secrecy
+between us had been dropped somewhat. Our relationship was entering
+a new chapter, and into the unknown we went . . .
+
+The only people I trusted to tell were Jim, Colm, and Bigelow. They
+would understand, and more importantly, they wouldn’t dismiss me as
+losing my mind. When I finished describing what had been happening
+at home, Colm didn’t answer right away. He just let the silence hang.
+Finally, I said it out loud: “I think I brought a hitchhiker home from the
+ranch.”
+
+It was that comment that led to the name we now use to describe
+what my family has been living through since—the Hitchhiker Effect, a
+phenomenon where whatever is tied to a hot spot doesn’t stay there, but
+follows you, crosses your threshold, and makes itself part of your life.
+And the worst part? You don’t get to decide when it leaves.
+
+I would later learn that my family was far from the first to
+experience this, and sadly we won’t be the last. Others who spent time
+on the ranch went on to have issues as well. BAASS security guards had
+gone home to find their lives upended by strange phenomena; some
+refused to ever return to the property. Others who visited the ranch
+reported similar events: objects moving on their own, bizarre animal
+behavior, disembodied voices, orbs, and unexplained electrical failures.
+Colm kept a ledger of these cases for anyone willing to report them,
+looking for common threads and patterns.
+
+If I had known then what I know now, I would have approached that
+first trip, and what followed, very differently. To this day, I debate
+whether I would have gone at all.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch17">The Predator</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+About ten months later, I made my second trip to the ranch. It felt
+different from the first. It was personal now.
+
+You don’t willingly walk back into a fire after it’s already scorched
+your family. But I believed the damage was done. Whatever had
+followed me home was already there, and I had no evidence that
+avoiding the ranch would make it leave. Staying away would just mean
+giving up without learning more, and I hoped I might be able to find a
+solution. According to the BAASS personnel who were on the ground
+day in and day out, over the last six months, the activity was escalating:
+more orbs, more power outages, more strange creatures reported near
+the homesteads, and more incidents where trained observers felt an
+overwhelming sense of dread or disorientation. That was reason enough
+to go back.
+
+This time it was just me, J.L. Bourne, and Wilson. A BAASS security
+guard picked us up from the Vernal airport, and we traveled light, just
+the essentials, same as last time.
+
+That first day, I walked on the same path I had been walking when I
+saw the triangular craft over the mesa on my last trip. Something
+caught my eye, stopping me dead in my tracks. At first I thought it was
+just sunlight breaking through the dense vegetation around me, but it
+was something else.
+
+There, standing in the tree line, was a figure, tall, easily 7 to 8 feet,
+its outline shimmering in the sunlight like heat rising off asphalt. The
+closest comparison I can give is the cloaking effect from the original
+Predator movie from the 1980s, but this wasn’t a Hollywood movie. This
+was real, and this thing had mass, presence. Across its chest was an
+orange shimmer, not a glow exactly, more like the faint, shifting
+reflection of something mechanical, but fractured and fluid.
+
+It stood there for a moment, just watching. Then it turned, and its
+body seemed to distort, bending light around itself as it melted back
+into the trees. I pushed forward, trying to follow, but the vegetation was
+too thick. There were no footprints, no broken branches, nothing to
+suggest anything had been there at all.
+
+I stood there, inside the tree line, my mind racing through
+possibilities—camouflage, optical distortion, a trick of the light, did I
+really see that? I didn’t tell the team because this defied all logic, all my
+training, and every baseline of how I understood the world to work.
+Throughout my career, when you can’t immediately explain something,
+you catalog it, look for supporting evidence, and revisit it later. This
+was different, there was no evidence to catalog, nothing to analyze, just
+a fleeting image burned into my memory. Until I could make sense of it,
+I decided to keep it to myself.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch18">Faith Over Facts</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+The initial $22 million in funding for AAWSAP was set to expire in
+September 2010. By early 2010, we were already discussing 2011
+funding with Senator Reid, but he had serious concerns. The program’s
+exposure, at least within certain circles of the DoD and IC, had drawn
+unwanted attention to him personally. Reid worried that if he was
+responsible for securing us more funding in 2011, the Legacy Program
+would retaliate and run a campaign to destroy his reputation. At the
+time, he feared orchestrated press stories that would label him The
+Crazy Senator Chasing UFOs. It seemed clear that someone had
+blatantly painted the picture of what would happen at a minimum for
+him. In a tight reelection race, that narrative could be weaponized to
+damage him politically and potentially cost him his seat, leaving him
+completely unable to help us.
+
+It wasn’t that Reid doubted what we were doing; he fully believed in
+the mission. He felt horrible, like he was disappointing us, but he
+wasn’t. We wouldn’t have gotten where we were without him and
+assured him we understood we had to play the long game. He would
+continue to help us from the shadows.
+
+We started working on alternative funding sources, but every option
+was an uphill fight. Every time we got a lead, the Legacy Program
+would covertly play a card, pull a string, do their thing . . . and the lead
+would come to an end.
+
+The Legacy Program didn’t just frustrate our work; it poisoned the
+well inside both DIA and the DoD. Rumors and half truths began to
+circulate in classified hallways, distorting what we were doing into
+something unrecognizable. Instead of being seen as an advanced
+aerospace intelligence program, we were whispered about as chasing
+ghosts and anything that sounded ridiculous. They were spinning our
+work at Skinwalker Ranch to paint us as unhinged, to delegitimize
+everything we were doing by turning one site in our portfolio into the
+punchline of their campaign. The perception was quickly corrupted, and
+in Washington, perception can become reality faster than facts can
+catch up. If you think fake news spreads quickly on social media in the
+present day, it spreads even more quickly in Washington, D.C.
+
+The stigma surrounding the topic was already a constant obstacle,
+but now it was amplified by many inside the Pentagon and DIA who
+didn’t understand that our work was grounded in hard data, credible
+reporting, and structured analysis. To them, UAP still meant tinfoil hats
+and tabloids, a sentiment worsened by the Legacy Program’s efforts.
+To make matters worse, the leadership landscape at DIA had shifted.
+Lieutenant General Ronald Burgess had taken over as Director, but
+unlike his predecessor, he wasn’t closely tracking our effort. Without
+that top cover and an active champion in office, AAWSAP became far
+more vulnerable to bureaucratic attack.
+
+In addition, the front office had a new gatekeeper, , a former CIA
+officer serving as Deputy Director at DIA. His opposition to our work
+was not subtle. He made it clear that, for personal and religious reasons,
+he could not support any program related to UAP. In his worldview,
+these phenomena were not technological unknowns to be studied, but
+something darker, “demonic” in nature.
+
+After we gave him a classified briefing on the work of AAWSAP, he
+leaned forward in his chair, lowered his voice, and said, almost
+conspiratorially, “You’re messing in Satan’s world. You’re poking
+demons. You should stop.” For a moment I wondered if I’d misheard
+him. He kept going, talking about spiritual warfare, evil forces, and why
+we shouldn’t be studying these things at all. His tone wasn’t joking or
+metaphorical. He believed every word.
+
+I felt my brain stall. I had just briefed him on an advanced aerospace
+vehicle operating in some of our most restricted airspace and tracked on
+multiple sensors with telemetry, radar returns, and eyewitness
+correlation, and here he was, telling me not to look into this national
+security concern because he thought it was demonic. This was a senior
+DoD official rejecting empirical data in favor of theology. My mind was
+blown. I couldn’t believe the words coming out of his mouth.
+
+I finally said, keeping my voice steady, “Sir . . . with respect, these
+systems recorded something real. Whatever this is, pretending it’s not
+there is not a strategy.” He just shook his head. “Some doors shouldn’t
+be opened.” It would’ve been bad enough if that were the end of it. It
+wasn’t. A few days later, I saw it in writing: an official response
+declaring that we were “chasing demons,” and that DIA would refuse
+any additional congressional funding for our work. It wasn’t just his
+personal belief anymore; it was policy, and it was a direct threat to the
+national security of the U.S.
+
+I left the building that day in disbelief. “We’re screwed if this is what
+we’re up against.” That moment crystallized something for me: The
+Legacy Program wasn’t the only obstacle. Some of the people positioned
+to help, fund, and protect the work were trapped in their own belief
+systems, seeing demons where the data showed aerospace vehicles.
+
+The barrier wasn’t just bureaucratic.
+
+It was also ideological. And interestingly, ideology was what drove
+the worldview of those who ran the Legacy Program. They truly
+believed they were doing what was best for our country and preserving
+our way of life.
+
+It didn’t matter to any of these people that our mission was to assess
+advanced aerospace threats. It didn’t matter that our work had already
+produced intelligence products of real value. It didn’t matter that we
+sounded the alarm bells and said we needed to urgently pursue the
+answers to our questions to ensure the safety of our nation. In that
+moment, extreme religious conviction—not scientific or national
+security assessment—became the deciding factor. It was like a
+firefighter refusing to use their tools to put out a blaze because they
+believed the fire was divine punishment. It was insane. No one who
+makes national security decisions based on personal religious beliefs
+should be in a position of power in the U.S.
+
+As September approached, the reality became impossible to ignore:
+AAWSAP’s funding was going to lapse, and the program we had built,
+piece by piece, fight by fight, was about to disappear. I remember
+staring at the calendar in my office, counting down days that I couldn’t
+stop. There was no last-minute rescue coming. No reprieve. Just a slow,
+grinding realization that the momentum we had created was about to
+scatter into dust.
+
+When the last of the funding ran out, AAWSAP didn’t so much come
+to an end as dissolve into the shadows. Our contractor team of more
+than seventy analysts, physicists, engineers, and field investigators,
+people who had poured themselves into this work, who had endured
+ridicule and long hours and the weight of the issue, were handed pink
+slips. Some were angry, most were stunned, but the overwhelming
+reaction was heartbreak. They knew they weren’t just losing a job; they
+were watching a once-in-a-generation opportunity slip away.
+
+For me, it was a gut punch. I had spent years fighting to legitimize
+this effort inside a system that never wanted it to exist, and here I was,
+forced to watch the lights go out. It felt like attending a funeral for
+something that had barely been allowed to live. And deep down, I knew
+exactly what it meant: The truth wasn’t being lost, it was being buried.
+
+Around this time, Jim Ryder retired and told us he was fighting
+cancer. I wondered, though I had no way to prove it, if his health issues
+were brought on by exposure to the same materials he had once wanted
+to move over to us—or by something more sinister. After AAWSAP
+came to an end, I unfortunately never had another chance to speak to
+Ryder before he passed.
+
+All of AAWSAP’s classified reports, the data, the analysis, were
+boxed up. I suspected much of it would never see daylight again. But
+there were also unclassified records of immeasurable value to us. These
+files represented countless hours of work and the collective efforts of
+many minds.
+
+I believe those records are somewhere within DIA’s labyrinthine
+system. Yet Freedom of Information Act requests still come back with
+the same response: No records found. In the absence of records, DIA and
+DoD leadership continue to seed false narratives about what AAWSAP
+was, recasting it as some kind of ghost-hunting sideshow instead of the
+rigorous, science-based UAP program it was. With carefully placed
+voices inside the Pentagon and in the media, they continue to shape
+perception, distort history, and make sure the truth is buried under
+ridicule and misdirection.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch19">In Search of a New Home</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+Over the next year, from 2011 into 2012, we fought on, meeting with
+numerous government agencies in search of a new home and funding
+for AAWSAP’s next chapter. The closest we came was with the
+Department of Homeland Security (DHS).
+
+Jim and the BAASS principals provided detailed briefings,
+culminating in a high-level presentation to Dr. Tara O’Toole, the Under
+Secretary for Science and Technology at DHS. From the very first
+engagement in early 2011, the tone was positive. By December, we
+were exchanging data, building the framework for what could become a
+permanent DHS program.
+
+The working title was Kona Blue, a proposed SAP inside DHS’s
+Science and Technology Directorate. The mission was ambitious: create
+the first interagency, multi-mission enterprise for detecting, analyzing,
+and responding to anomalous aerospace phenomena with direct
+relevance to both homeland and national security.
+
+Kona Blue was designed to:
+
+• Detect, track, and analyze advanced anomalous aerospace objects
+through sensor networks, advanced analytics, and rapid-reporting
+pipelines.
+• Build technology baselines so we could distinguish explainable
+activity from capabilities that exceeded known physics or
+engineering.
+• Investigate UAP’s biological effects on humans.
+• Integrate multi-domain collection: air, space, maritime, and
+ground, ensuring no one data channel dominated the picture.
+• Establish a centralized, protected repository for historical and
+ongoing data, insulated from stigma and compartmentalized to
+protect sources and methods.
+• Leverage DHS’s statutory reach to coordinate with state, local,
+tribal, and territorial authorities, something DoD could never do
+with the same agility.
+• Conduct secure, in-house scientific and technical investigation,
+threat analysis, assessment of materials and data of exotic origin,
+engineering, and purpose. This is specifically referring to
+exploitation and reverse engineering of UAP.
+
+In short, this was about creating a national capability, a rapid
+decision–support system for senior leaders that could answer “Is this a
+threat?” in hours or days, not years. An effort that would advance our
+understanding of UAP and hopefully help us to figure out how to use
+that technology to improve the security of our nation and our lives in
+general.
+
+By mid-2011, we had the right people leaning in. DHS Deputy
+Secretary Jane Holl Lute and Dr. O’Toole were on board. The DHS
+General Counsel had reviewed the proposal and offered no objections. It
+looked like we might actually pull it off.
+
+The final step was approval from Under Secretary for Intelligence
+and Analysis Caryn Wagner. It should have been a formality. Wagner
+didn’t object to the science, the budget, or the operational utility, but
+she told the team she objected to the perception. The stigma. The fear
+of how it would look if DHS was associated with UAP. It also seemed
+clear that someone had weaponized the stigma and gotten in her ear.
+
+Her “no” killed the effort instantly. A year of planning, months of
+momentum, and the promise of a permanent home for our work, all
+gone. Once again, the best interests of the American public were not
+being served.
+
+Senator Reid approached Senator Joe Lieberman, then Chair of the
+Senate’s Committee on Homeland Security and Governmental Affairs,
+for help. Lieberman could have provided the authorization DHS needed
+to formally stand-up Kona Blue. But Wagner’s vocal pushback was
+enough to deter Lieberman, and we are sure he also got pushback from
+the Legacy Program.
+
+The sudden wall we hit had all the hallmarks of the quiet, deliberate
+hand of the Legacy Program stepping in behind the scenes to make sure
+no competing effort could learn the truth. Their ideology is simple—
+suppress the truth at all costs. If Kona Blue had launched, it might have
+grown into something that challenged their monopoly on the most
+sensitive information about UAP and non-human intelligent life.
+
+Meanwhile, at home, something else was ramping up, quietly,
+unpredictably, and in ways we couldn’t explain. The Hitchhiker Effect
+wasn’t just lingering; it was evolving.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch20">Intrusion</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+One night at 3:00 a.m., my youngest son, Jonny, who was thirteen at
+the time, was awakened by “balls of light” swarming his room. He said
+he heard them “screaming,” which was a shock because at this point in
+his life he was legally deaf, requiring hearing devices that he removed
+at nighttime. These “balls of light” were in a variety of sizes from
+softballs to golf balls, some blue, some red, and the smallest ones white,
+and they swirled around him in the darkness. He said he got incredibly
+angry, and as his anger built, some of the blue lights started “vibrating,”
+turning from blue to red and darting toward him, hitting him in the
+face, chest, and abdomen. He screamed, “Holy fuck!” and threw his
+arms in the air, as if it would scare them away. Moments later, the
+lights left his room through the closed window facing the front of the
+house.
+
+After Michele and I heard him yell, we quickly ran to check on him.
+We were shocked to find his face swollen and bruised, looking like
+Rocky Balboa after a brutal match, eyes puffed and dark. The bruising
+stretched from his chest down to his stomach, an alarming patchwork of
+purple and blue, like someone had taken a bat to his chest. He was
+burning with fever, drenched in sweat, and his breathing was shallow.
+Once he explained what happened, I knew this wasn’t good. My mind
+went immediately to the accounts I already knew well: the dogs on
+Skinwalker Ranch vaporized by a blue orb, the terminally ill patient
+who had an orb pass through her body, and the many other cases I can’t
+talk about. Jonny had no idea what orbs were. My wife could tell from
+looking at me how concerned I was, and that I knew much more about
+this than I could ever say.
+
+Words can’t express the fear and helplessness I felt standing there,
+staring down at my shocked and damaged thirteen-year-old son who
+had come perilously close to the orbs.
+
+Michele and I rushed Jonny to the emergency room, hearts pounding
+with the urgency of parents desperate to save their child. Yet the words
+we needed were lost to us. How could I possibly explain to the
+emergency room doctor what I did for a living or what had just
+happened? How could I even begin to describe the orbs and the terror
+they brought? I knew how it looked showing up with a beat-up kid and
+not clearly explaining what happened. If you’re a parent, I trust you can
+put yourself in my shoes and imagine the mix of emotions I felt in this
+moment. I was angry, I was scared I would lose my son, I was
+vulnerable, I was resentful, but I couldn’t show it. I had to stay strong
+and confident for my family and to navigate the situation at hand.
+
+In that sterile room filled with the hum of medical equipment and
+anxious whispers, my wife and I scrambled to explain something that
+defied logic, let alone medical terminology. To this day, neither of us
+can recall what story we managed to tell, only that we did enough to
+get Jonny tested and treated and avoid the cops being called.
+
+Thankfully, our pediatrician, who knew our family well and trusted
+that we would never harm our child, showed up and stepped in with the
+unwavering support we so desperately needed.
+
+The doctors diagnosed what they thought was a severe case of
+anaphylactic shock, urging us to follow up with his pediatrician for
+further tests. His pediatrician ran additional tests, scrutinized every
+detail, and did everything in his power to ensure that Jonny would be
+okay. There was relief in knowing that, despite the trauma, there was
+no permanent damage, at least, none that they could find. When they
+released him from the hospital, we were relieved but still in shock.
+
+It was a long car ride home for the three of us. Jonny and I had a
+conversation there is no fatherly playbook for. He didn’t resent me, but
+he resented what my work brought into his life. At this point, whatever
+line existed between my work and my son’s life had been crossed. He
+didn’t dramatize what had happened, but he didn’t minimize it either.
+He was clear that the experiences were frightening, threatening, and not
+something he ever asked to be part of. He wanted it to stop, not
+eventually, not conditionally, but completely. There was frustration in
+his voice, and beneath it, anger, not theatrical, but contained. He didn’t
+blame me outright, but the implication was impossible to miss: My
+work had consequences that unfairly reached him. He wasn’t interested
+in explanations, justifications, or arguments. He didn’t care whether the
+work was important, historic, or necessary. What mattered to him was
+that the phenomenon had entered his life and made it unsafe. His
+position was simple and unwavering: Whatever this was, it wasn’t
+worth what it had taken from him.
+
+For the first time, the cost of my work wasn’t theoretical or
+professional, it was personal, immediate, and irreversible. I realized in
+that moment that leadership doesn’t just mean owning outcomes, it
+means carrying responsibility for harms you never intended and can’t
+undo. I also realized in that moment, this is what it felt like to be in the
+shoes of the Legacy Program leadership.
+
+My conversation with Jonny forced a reckoning: Some lines, once
+crossed, can’t be uncrossed, and some debts don’t have clean
+resolutions.
+
+That night, while we lay restless in bed, Michele and I had a long
+talk about whether we should move, or if I should retire and stop my
+investigations. But those options were challenging financially, and more
+importantly, we weren’t convinced moving or retiring would change
+anything. By then, it was clear the phenomena didn’t respect property
+lines or ZIP codes, and the activity had only increased whenever I had
+distanced myself from the work. We didn’t think uprooting our lives
+would accomplish anything. Staying the course at least left us with the
+hope of finding answers to our questions and maybe one day figuring
+out how to put an end to the activity at our house.
+
+What happened next was something we never expected. Jonny had
+been living with Alport Syndrome, a rare kidney disease that required
+regular trips to the children’s hospital for kidney function tests. Before
+that day, those tests always showed signs of the disease and regular
+deterioration of his condition. Yet after the encounter with the orbs, his
+kidney function came back to normal. The phenomena that had hurt
+him had also healed him in some inexplicable way. Or maybe their
+intent from the start was to heal him, and what we perceived as harm
+was just the unintended side effects of what they had done to help.
+
+The orbs and their intentions were clearly something far beyond our
+understanding.
+
+I called Dr. Kit Green to tell him what happened. That’s when I
+learned that he had been working with Dr. Garry Nolan, a distinguished
+immunologist and professor at Stanford University School of Medicine.
+Trained under the genetics pioneer Leonard Herzenberg and Nobel
+laureate David Baltimore, Nolan had authored more than three hundred
+research papers, secured around fifty patents, and cofounded multiple
+successful biotech companies.
+
+Dr. Nolan had been secretly working with the DoD and elements of
+the CIA to study the effects of ionizing radiation on humans,
+particularly in individuals who had reported close encounters with UAP
+or worked in environments where UAP materials were present. Their
+focus was on whether exposure to these sources could leave measurable
+biological signatures, the kind that might provide hard evidence of
+interaction.
+
+Kit and Garry were on a plane the next day to come to our house.
+They told me they rarely had the opportunity to collect samples so soon
+after an event. Jonny became their most important patient as they set
+up a makeshift laboratory on our kitchen table, drew Jonny’s blood, and
+meticulously worked through their collection protocols.
+
+Kit and Garry took DNA samples from each of us as part of a larger
+catalog they were building, looking for patterns or genetic markers that
+might be shared among individuals who had close encounters or
+unusual exposures. It was a surreal moment and looked like a crime
+scene in a science fiction film, but it was real life and playing out in our
+own kitchen.
+
+Another veil was lifted for Michele as she took it all in. I remember
+looking at her, locking eyes with her, as they did their work around us,
+and Kit shared what context he could. It was as if I could feel her
+processing the paradigm shift unfolding before us. Nothing would ever
+be the same. My family and I had officially become part of our
+government’s investigation.
+
+Kit shared that this was far from the first time someone investigating
+UAP and non-human intelligent life had become part of the
+investigation. I think he thought it would give us comfort, knowing we
+weren’t the only ones to have experienced this, but the secrecy around
+that information only added to the feeling of isolation and frustration of
+having all questions and no answers.
+
+As the shock of Jonny’s encounter began to settle, a sense of unease
+set in, and the dread of what comes next became a constant shadow in
+our lives.
+
+Not much later, I was away on a work trip; the boys were in bed
+sleeping, and Michele was getting ready to head up to our bedroom. At
+about 10:30 p.m., she made her rounds, checking to make sure all the
+doors and windows were closed and locked multiple times, as she did
+when I was away, starting with the kitchen, then the living room, the
+front door, then downstairs in the basement. Going back upstairs, she
+checked the front door again, because, given the circumstances, you
+can’t be too careful. She also felt the need to return to the kitchen, as if
+she were being drawn to the back sliding glass doors. As she ensured
+the lock was secure, she was filled with the uneasy sense that someone
+was watching her. She looked up and felt an overwhelming urge to look
+across the yard to the tree line. A bright light, like a spotlight, was
+casting enough illumination to reveal what looked like someone
+standing in the grass near the trees, mid-step, as if they had paused
+while walking.
+
+This someone raised his right arm, placing his hand on the tree, then
+turned to look directly at Michele over his right shoulder. It was then
+that she saw it wasn’t a someone, but a something. It appeared to be a
+wolf about 7 feet tall, walking upright on its hind legs, and the “hand”
+on the tree was a large paw with claws raised to the same level as its
+head. As Michele and this creature stared at each other, making eye
+contact for what she said felt like minutes, it pulled its lips back, baring
+its teeth, and dug its claws into the bark of the tree. Michele was
+transfixed, unable to look away but telling herself that she needed to
+move, get away from the door so it could no longer see her.
+
+She remained frozen, though, feeling like the creature wanted her to
+see that it was looking at her. She could see its black fur, its golden
+eyes. Minutes seemed to pass, but it was likely only seconds before a
+small white orb, brighter than the light that was illuminating the area,
+appeared in the trees behind the wolf. It continued staring at Michele
+while the light elongated and widened. Bright white, it held a churning
+fog inside of it. When the expanding light appeared to be a little larger
+than the wolf, the creature turned toward it, scratched its claws down
+the tree, then moved toward the light. The wolf looked back at Michele
+and then stepped into the light. It turned directly toward her one last
+time, staring into her eyes, while the white light shrank and
+disappeared. The creature had vanished along with the light.
+
+Michele stood there in the kitchen for a few minutes, staring out into
+the now-darkened woods. She questioned herself, “Was I
+hallucinating?” “What in the hell did I just see?” She walked back to
+our bedroom and sat on the bed, trying to work out what she had seen.
+Nothing made sense because 7-foot-tall bipedal wolves don’t exist, and
+they certainly don’t walk through some kind of portal in someone’s
+backyard. She decided that she wasn’t going to tell anyone about this,
+not even me. In her view, I was busy dealing with national security
+issues and keeping our country safe, already worried about the activity
+at the house and Jonny. She thought I really didn’t need the added
+worry that my wife may be going crazy. She also felt that if she told me,
+and I told others, I could be considered nuts, lose my clearance, and my
+ability to provide for our family.
+
+A few days later, she came home only to be met at the door by our
+boys, who were frantic, upset, and holding their hunting rifles. They
+both witnessed what they described as a large wolflike creature in the
+backyard. They first saw it looking at them through the downstairs
+sliding glass door before it took off running on two legs. Frightened for
+their lives, they ran and grabbed their hunting rifles. By the time they
+returned, the creature was gone.
+
+When I got home that day, Michele told me everything—what she
+had seen and what the boys had seen. It was at that point we agreed to
+discuss each and every event, regardless of how strange it was, and that
+I would keep a log of these events.
+
+Michele’s encounter with the wolflike creature was the kind of
+experience that makes you question what you truly understand about
+the universe and reality. When she told me what she had seen, I
+explained that there was another possibility we had to consider. Maybe
+what she perceived wasn’t the true form of whatever was present, but
+an image projected into her consciousness. The idea that an advanced
+technology could influence perception, shaping what the mind
+interprets in real time, is not as far-fetched as it sounds.
+
+There have been numerous reports from experiencers who claimed
+NHI presented as animals, which made them more likely to engage.
+
+Our dog, Ze’eva, was in our backyard every day and part of our
+family. Most important, Ze’eva is a Hebrew name, and for thousands of
+years it’s meant “female wolf.”
+
+I don’t believe in coincidences.
+
+Did NHI recognize the emotional connection our family had with
+Ze’eva and present themselves as a wolf because they thought it would
+be a familiar form? Did they get it wrong by presenting a wolf standing
+on its hind legs versus all four? Or was there some other intent to this?
+
+As I unpacked this for Michele, I remembered that Ze’eva’s name tag
+had gone missing multiple times, only to appear later in obvious places
+we had already looked or places it would be impossible for her to
+physically get to. We had so much activity like this, it all blurred
+together, until now.
+
+Interestingly, I also remembered seeing reports of hieroglyphics on
+crashed UAP, including on the Roswell wreckage, that resembled
+Hebrew writing.
+
+Regardless, Michele and the boys saw what they saw.
+
+As disturbing as that incident was, it paled in comparison with what
+happened next, a moment that would forever redefine the boundaries of
+fear for Michele. A few months later, I was away for work, and while a
+hurricane raged outside, something far more ominous found its way
+into the stillness of our home.
+
+The winds from the hurricane knocked out the power to the house as
+the rain poured down. Lying in bed, Michele felt like someone was
+watching her while she was trying to sleep. She clocked the room
+nervously and saw a shadow figure, blacker than black, standing there.
+Frozen in fear, she stared at it, feeling it watching her in the silence,
+then, suddenly, it rushed at her. She screamed as it disappeared into her
+body, as if passing through her. She felt no pain or energy as it passed
+through. Although the event was over quickly, and she wasn’t hurt, she
+said her heart was pounding so hard she thought it would burst.
+
+As terrifying as Michele’s shadow figure encounter had been, it
+didn’t end there. The strange events escalated, each one more troubling
+and baffling than the last.
+
+Three months later, Michele and Jonny walked down the hallway
+toward the kitchen and noticed flashing blue, red, and white lights
+shining in the living room window at the front of the house. They
+assumed some police cars had showed up for some reason, so they
+headed over to the window to get a better view. To their surprise, there
+were no police cars. Instead, they saw about twenty brightly lit orbs
+floating slowly and independently about 10 feet from the ground in our
+driveway. Michele reported that there were two, possibly three white
+orbs, and the remainder of the twenty were red and blue. The white
+orbs were small, about softball-size, and had a brilliant center, like a
+star within. The blue and red orbs were different sizes, ranging from
+softball-size to beach ball–size. Both the blue and red orbs showed clear
+structure, with bright cores and sharply defined outer edges. All the
+orbs were flying independently of one another and appeared to be
+moving randomly. Michele described the activity as “milling around.”
+
+After watching the orbs for less than twenty seconds, Jonny
+registered what he was seeing and yelled: “Holy shit, those are orbs!”
+Immediately, all twenty orbs halted their milling around and beelined
+one after the other to the tree line across the street, disappearing out of
+sight.
+
+They moved as if in direct response to Jonny’s outburst. We had
+never seen so many orbs at once, in a variety of colors and sizes, and
+the way they seemed to instantly react to him was unlike anything we’d
+experienced before.
+
+Their sudden coordinated disappearance, their ability to react to
+human interaction, all suggested an unsettling level of awareness and
+responsiveness. These orbs had shown the ability to pass through solid
+walls and windows, and the last thing we wanted was for any of us to
+encounter them again. We were left with so many questions about the
+nature and intent of these orbs. Were they mere observers, or did they
+play a more active role in their encounters with humans? They certainly
+seemed to be under intelligent control, but was it directly or indirectly?
+If they were controlled, then by whom and from where? Was this a form
+of intelligent life? Was it a transportation vehicle for non-human
+intelligent life?
+
+I have seen security camera footage of a bright orb that comes down
+from the sky on a landing trajectory toward the ground. The ball of
+light fades away as it hits the ground, as if the energy source was turned
+off, and a cloaked but noticeable bipedal creature walks off from the
+object.
+
+These orbs aren’t just anomalies; they are something real with
+capability, intent, and presence.
+
+Despite seeing plenty of video evidence of UAP, whenever we tried
+to take photographs or video it always came out blank: video files with
+no image, photos that were nothing but solid black, or recordings that
+mysteriously corrupted the moment we attempted to review them. It
+became clear early on that whatever this was, it simply did not permit
+our investigations to document it. The equipment worked perfectly
+under normal circumstances, but the moment the phenomena was
+involved, it was as if the technology went blind. After enough failed
+attempts, we stopped asking “Why didn’t you record it?” and started
+realizing the far more unsettling reality: Whatever we were dealing with
+wasn’t just observing us . . . it was in control.
+
+Upon my return from the work trip I was on when the latest orb
+incident happened, I remember thanking our neighbors across the street
+for keeping an eye on my family while I was gone. They were both state
+troopers, a lieutenant and a captain. I always appreciated them being
+there, especially when I was deployed or out of town for work. The
+captain said, “You have a lot of interesting things happening over
+there.” Based on the way he said it and the look on his face, one of both
+confusion and concern, I knew not to dig any further. It was clear to me
+that he had undoubtedly observed a variety of activity but didn’t want
+to talk about it in detail. “Sure do,” I said. “Sure do.”
+
+The unease in our home lingered like an unwelcome guest. Every
+time we thought the strangeness was behind us, another event shattered
+the fragile sense of normalcy we were trying to reclaim.
+
+A month later, Michele was woken from a deep sleep by the sound
+of Jonny loudly screaming, “Mom! Mom! MOM MOM MOM MOM!!!
+There’s a man in my room!” Scrambling out of bed, Michele ran into
+Jonny’s room. She switched on the light, but there was no one there.
+Jonny told her that he had woken up and seen the black silhouette of a
+large man leaning over his bed toward him.
+
+Interestingly, my older son, Chris, and I were asleep and never woke
+up while Jonny was screaming. It was especially surprising that I never
+woke up, because I had been sleeping lightly ever since the activity
+ramped up.
+
+After the incident, Michele said there were no unusual sounds,
+smells, or sensations in Jonny’s room. She remarked, however, that our
+cat was extremely noisy and unsettled for the remainder of the night
+and woke Michele up about six times that night.
+
+It was as though the phenomena had a mischievous streak, subtle
+but persistent, designed to remind us that it was still there, watching
+and interacting in its own mysterious way. Some of the events weren’t
+traumatic, but others carried an unsettling playfulness, like a trickster
+spirit weaving in and out of our lives.
+
+One of the more curious incidents involved the old manual
+thermostat in our home. For months, the slider would mysteriously
+move all the way to the left or right, altering the temperature
+drastically. We knew our boys weren’t behind it. So what, or who, was
+doing this?
+
+Even more intriguing, when I mentioned the odd behavior of the
+thermostat to Colm Kelleher, he paused before sharing something that
+made my hair stand on end. The exact same thing was happening in the
+home of Robert Bigelow, more than 2,000 miles away. The connection
+was as unsettling as it was fascinating, further cementing the sense that
+we were caught in a web that stretched far beyond what we could see,
+explain, or likely even theorize.
+
+One Chanukah, Jonny had received some money from Grandma,
+which he later wanted to add to the bank savings account we had set up
+for him. Excited, he went to retrieve his stash from his hiding place,
+only to find it missing. Panic set in as he searched every nook and
+cranny. When he finally accepted defeat, he stormed into the living
+room to let us know it had disappeared without a trace. Moments later,
+when he trudged back to his bedroom, there it was—sitting right on his
+bed, in plain sight. Aside from us, the house had been empty, yet the
+missing money had seemingly reappeared on its own, as if mocking his
+earlier frenzy.
+
+Another instance carried a similar eerie touch. As I mentioned,
+Jonny wore hearing aids, and he would always place them on the
+nightstand when he slept. One morning, he awoke to find that one was
+missing. He scoured his room, thinking perhaps the cat had batted it
+onto the floor during the night, but it was nowhere to be found.
+Frustrated and exhausted from searching, he paused, took a breath,
+closed his eyes, and silently asked “them,” whoever or whatever was
+behind these strange occurrences, to return it. When he opened his eyes,
+there it was, sitting exactly where he had left it on the nightstand.
+
+These incidents, spanning from the strange and unsettling to the
+bizarrely playful, formed a tapestry of experiences that defined our
+lives. They were not just isolated events but constant reminders that we
+were engaged with forces beyond our understanding.
+
+Looking back, this increased activity started while Jim and I were
+trying to create the new program at DHS. It was a frustrating period in
+which many officials would simply throw up their hands and walk away
+rather than fight the bureaucracy. I can’t help but wonder if these
+events were somehow orchestrated to keep me on track, as if the
+phenomena understood that stoking my curiosity was the surest way to
+ensure I wouldn’t let the inquiry die. It felt less like random hauntings
+and more like a deliberate nudge to keep me in the game, or perhaps a
+warning meant to push me away.
+
+As I mentioned earlier, it also made me think of dynamics I was
+familiar with, like what happens when a Russian intelligence officer
+comes to the U.S. and gets tagged as a spy. From that moment on, U.S.
+intelligence would be tasked with watching them, keeping tabs, maybe
+even interfering with their life, possibly worse. That’s the nature of spy
+versus spy. Should I expect this to be any different? I was probing into
+NHI’s territory; I couldn’t be surprised that they’d probe back.
+
+I can’t claim to understand the motivations of NHI, and those
+intentions may be incomprehensible to us. Intentions may also vary
+from one form of NHI to another. As a friend says, alien intentions
+are . . . alien. But I can say, based on my experiences, and my access to
+some of the most sensitive information that’s ever existed, the non-
+human intelligent life interacting with the human population is taking
+specific, thoughtful, deliberate action, seemingly in-line with a plan or
+policy that is in motion.
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch21">Pax River</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
 
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch17">
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
-
-
-
-
-
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch18">
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
-
-
-
-
-
-
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch19">
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
-
-
-
-
-
-
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch20">
+<h2 id="ch22">Mysterious Trek</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -3178,7 +3984,7 @@ place was showing me what I was built to understand.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch21">
+<h2 id="ch23">When One Door Closes</h2
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -3186,7 +3992,7 @@ place was showing me what I was built to understand.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch22">
+<h2 id="ch24">Look at That Thing, There's a Whole Fleet of Them!</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -3194,7 +4000,7 @@ place was showing me what I was built to understand.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch23">
+<h2 id="ch25">Interloper</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -3202,7 +4008,7 @@ place was showing me what I was built to understand.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch24">
+<h2 id="ch26">Uninvited Visitors</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -3210,7 +4016,7 @@ place was showing me what I was built to understand.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch25">
+<h2 id="ch27">A CIA Official and a Rock Star?</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -3218,7 +4024,7 @@ place was showing me what I was built to understand.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch26">
+<h2 id="ch28">UAP in the Headlines</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -3226,7 +4032,14 @@ place was showing me what I was built to understand.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch27">
+<h2 id="ch29">When the Call Came, I Answered</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch30">The Framework</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -3234,30 +4047,7 @@ place was showing me what I was built to understand.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch28">
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
-
-
-
-
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch29">
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
-
-
-
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch30">
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
-
-
-
-
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch31">
+<h2 id="ch31">The Floodgates Open</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
