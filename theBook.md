@@ -28,75 +28,78 @@ path wasn’t easy. I wish you could have seen this day.</i></cite>
 <h3 id="forward">Forward</h3>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h3>Awakening</h3>
-<ol style="list-style-type: none; padding-left: 1.0;">
+<ol style="list-style-type: "1"; padding-left: 1.0;">
   <li>Meritorious Unit Citation</li>
-  <li>2. Just a Small-Town Boy</li>
-  <li>3. Anomalous Reports and the Hidden Hand</li>
-  <li>4. Baghdad Station</li>
-  <li>5. Skinwalker Ranch</li>
-  <li>6. Stephenville, Texas</li>
-  <li>7. New Program</li>
-  <li>8. The Legacy Program</li>
-  <li>9. The Hidden Hand Pushes Back</li>
-  <li>10. It Looked Like a Tic Tac!</li>
-  <li>11. A Global Pattern</li>
-  <li>12. Project Physics</li>
-  <li>13. UAP and Nukes</li>
-  <li>14. How They Operate</li>
-  <li>15. The Observatory</li>
-  <li>16. The Hitchhiker Effect</li>
-  <li>17. The Predator</li>
-  <li>18. Faith Over Facts</li>
-  <li>19. In Search of a New Home</li>
-  <li>20. Intrusion</li>
-  <li>21. Pax River</li>
-  <li>22. Mysterious Trek</li>
-  <li>23. When One Door Closes</li>
-  <li>24. Look at That Thing, There’s a Whole Fleet of Them!</li>
-  <li>25. Interloper</li>
-  <li>26. Uninvited Visitors</li>
-  <li>27. A CIA Official and a Rock Star?</li>
-  <li>28. UAP in the Headlines</li>
-  <li>29. When the Call Came, I Answered</li>
-  <li>30. The Framework</li>
-  <li>31. The Floodgates Open</li>
-  <li>32. Pressure from Above</li>
-  <li>33. More Building of the Foundation</li>
-  <li>34. Setting the Trap</li>
-  <li>35. Failed Power Play</li>
-  <li>36. Contact</li>
-  <li>37. Profiling the Unknown</li>
-  <li>38. Congress Leans Further In</li>
-  <li>39. An Alarming Escalation!</li>
-  <li>40. Behind Closed Doors</li>
-  <li>41. Through the Glass</li>
-  <li>42. Into the Wild Blue</li>
-  <li>43. Unified Commands</li>
-  <li>44. Fly the Friendly Skies</li>
-  <li>45. Disinformation Rules the Day</li>
-  <li>46. Rocket City Redneck</li>
-  <li>47. Broken Arrow</li>
-  <li>48. Do No Harm</li>
-  <li>49. What NASA Knows, and What They Don’t Say</li>
-  <li>50. Eyes Only</li>
-  <li>51. The White House</li>
-  <li>52. Pandemic</li>
-  <li>53. Oak Ridge</li>
-  <li>54. First Report</li>
-  <li>55. Good Ol’ Boy</li>
-  <li>56. The Economic Impact of Disclosure</li>
-  <li>57. It’s Official</li>
-  <li>58. Gatekeepers</li>
-  <li>59. Consequences</li>
-  <li>60. The Final Countdown</li>
-  <li>61. Dismantling the Future</li>
-  <li>62. Congress Takes Action</li>
-  <li>63. The UAP Disclosure Act</li>
-  <li>64. Reveals Under Oath</li>
-  <li>65. The Empire Strikes Back</li>
-  <li>66. Impact and Escalations</li>
-  <li>67. The Way Forward</li>
-  <li>68. Why Me?</li>
+  <li>Just a Small-Town Boy</li>
+  <li>Anomalous Reports and the Hidden Hand</li>
+  <li>Baghdad Station</li>
+  <li>Skinwalker Ranch</li>
+  <li>Stephenville, Texas</li>
+  <li>New Program</li>
+  <li>The Legacy Program</li>
+  <li>The Hidden Hand Pushes Back</li>
+  <li>It Looked Like a Tic Tac!</li>
+  <li>A Global Pattern</li>
+  <li>Project Physics</li>
+  <li>UAP and Nukes</li>
+  <li>How They Operate</li>
+  <li>The Observatory</li>
+  <li>The Hitchhiker Effect</li>
+  <li>The Predator</li>
+  <li>Faith Over Facts</li>
+  <li>In Search of a New Home</li>
+<!-- number 20 below -->
+  <li>Intrusion</li>
+  <li>Pax River</li>
+  <li>Mysterious Trek</li>
+  <li>When One Door Closes</li>
+  <li>Look at That Thing, There’s a Whole Fleet of Them!</li>
+  <li>Interloper</li>
+  <li>Uninvited Visitors</li>
+  <li>A CIA Official and a Rock Star?</li>
+  <li>UAP in the Headlines</li>
+  <li>When the Call Came, I Answered</li>
+  <li>The Framework</li>
+  <li>The Floodgates Open</li>
+  <li>Pressure from Above</li>
+  <li>More Building of the Foundation</li>
+  <li>Setting the Trap</li>
+  <li>Failed Power Play</li>
+  <li>Contact</li>
+  <li>Profiling the Unknown</li>
+  <li>Congress Leans Further In</li>
+  <li>An Alarming Escalation!</li>
+<!-- number 40 -->
+  <li>Behind Closed Doors</li>
+  <li>Through the Glass</li>
+  <li>Into the Wild Blue</li>
+  <li>Unified Commands</li>
+  <li>Fly the Friendly Skies</li>
+  <li>Disinformation Rules the Day</li>
+  <li>Rocket City Redneck</li>
+  <li>Broken Arrow</li>
+  <li>Do No Harm</li>
+  <li>What NASA Knows, and What They Don’t Say</li>
+  <li>Eyes Only</li>
+  <li>The White House</li>
+  <li>Pandemic</li>
+  <li>Oak Ridge</li>
+  <li>First Report</li>
+  <li>Good Ol’ Boy</li>
+  <li>The Economic Impact of Disclosure</li>
+  <li>It’s Official</li>
+  <li>Gatekeepers</li>
+  <li>Consequences</li>
+<!-- number 60 below -->
+  <li>The Final Countdown</li>
+  <li>Dismantling the Future</li>
+  <li>Congress Takes Action</li>
+  <li>The UAP Disclosure Act</li>
+  <li>Reveals Under Oath</li>
+  <li>The Empire Strikes Back</li>
+  <li>Impact and Escalations</li>
+  <li>The Way Forward</li>
+  <li>Why Me?</li>
 </ol>
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
