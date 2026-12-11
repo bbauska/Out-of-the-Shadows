@@ -1,5 +1,5 @@
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<!-- README.md of Out-of-the-Shadows for shadows.bauska.org -->
+<!-- theBook.md of Out-of-the-Shadows for shadows.bauska.org -->
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <!-- from the book -->
 <h2>OUT OF THE SHADOWS</h2>
@@ -28,7 +28,7 @@ path wasn’t easy. I wish you could have seen this day.</i></cite>
 <h3 id="forward">Forward</h3>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h3>Awakening</h3>
-<ol type="1">
+<ol style="list-style-type: none; padding-left: 1.0;">
   <li>1. Meritorious Unit Citation</li>
   <li>2. Just a Small-Town Boy</li>
   <li>3. Anomalous Reports and the Hidden Hand</li>
