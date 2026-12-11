@@ -4,6 +4,7 @@
 <h1>Out of the Shadows</h1>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <cite>by Jay Stratton</cite>
+<span>68 chapters</span>
 
 This is audible. William Maro and Harper Audio present. Out of the shadows, revealing the truth about 
 non-human intelligent life. Written and read by Jay Stratton, Forward written and read my Dr. Hal Puthoff. 
