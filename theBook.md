@@ -2,103 +2,102 @@
 <!-- README.md of Out-of-the-Shadows for shadows.bauska.org -->
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <!-- from the book -->
-<h2>OUT OF THE SHADOWS<br>
-<i>REVEALING THE TRUTH ABOUT<br>
-NON-HUMAN INTELLIGENT LIFE</i></h2>
+<h2>OUT OF THE SHADOWS</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h3><i>REVEALING THE TRUTH ABOUT<br>
+NON-HUMAN INTELLIGENT LIFE</i></h3>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <cite>JAY STRATTON</cite>
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h3>Dedication</h3>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<cite>This book is dedicated my wife, Michele, and my sons, Chris and Jonny, who
+<cite><i>This book is dedicated my wife, Michele, and my sons, Chris and Jonny, who
 courageously lived this journey with me.<br/>
 And in loving memory of my mother, who taught me to persevere when the
-path wasn’t easy. I wish you could have seen this day.</cite>
-
+path wasn’t easy. I wish you could have seen this day.</i></cite>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-Contents
+<h2 id="Contents">Contents</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
-Cover 
-Title Page
-Note to Readers
-Dedication
-
+<ol type="i">
+  <li>Cover</li>
+  <li>Title Page</li>
+  <li>Note to Readers</li>
+  <li>Dedication</li>
+</ol>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-Forward
+<h3 id="forward">Forward</h3>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
-Awakening
-
-1. Meritorious Unit Citation
-2. Just a Small-Town Boy
-3. Anomalous Reports and the Hidden Hand
-4. Baghdad Station
-5. Skinwalker Ranch
-6. Stephenville, Texas
-7. New Program
-8. The Legacy Program
-9. The Hidden Hand Pushes Back
-10. It Looked Like a Tic Tac!
-11. A Global Pattern
-12. Project Physics
-13. UAP and Nukes
-14. How They Operate
-15. The Observatory
-16. The Hitchhiker Effect
-17. The Predator
-18. Faith Over Facts
-19. In Search of a New Home
-20. Intrusion
-21. Pax River
-22. Mysterious Trek
-23. When One Door Closes
-24. Look at That Thing, There’s a Whole Fleet of Them!
-25. Interloper
-26. Uninvited Visitors
-27. A CIA Official and a Rock Star?
-28. UAP in the Headlines
-29. When the Call Came, I Answered
-30. The Framework
-31. The Floodgates Open
-32. Pressure from Above
-33. More Building of the Foundation
-34. Setting the Trap
-35. Failed Power Play
-36. Contact
-37. Profiling the Unknown
-38. Congress Leans Further In
-39. An Alarming Escalation!
-40. Behind Closed Doors
-41. Through the Glass
-42. Into the Wild Blue
-43. Unified Commands
-44. Fly the Friendly Skies
-45. Disinformation Rules the Day
-46. Rocket City Redneck
-47. Broken Arrow
-48. Do No Harm
-49. What NASA Knows, and What They Don’t Say
-50. Eyes Only
-51. The White House
-52. Pandemic
-53. Oak Ridge
-54. First Report
-55. Good Ol’ Boy
-56. The Economic Impact of Disclosure
-57. It’s Official
-58. Gatekeepers
-59. Consequences
-60. The Final Countdown
-61. Dismantling the Future
-62. Congress Takes Action
-63. The UAP Disclosure Act
-64. Reveals Under Oath
-65. The Empire Strikes Back
-66. Impact and Escalations
-67. The Way Forward
-68. Why Me?
+<h3>Awakening</h3>
+<ol type="1">
+  <li>1. Meritorious Unit Citation</li>
+  <li>2. Just a Small-Town Boy</li>
+  <li>3. Anomalous Reports and the Hidden Hand</li>
+  <li>4. Baghdad Station</li>
+  <li>5. Skinwalker Ranch</li>
+  <li>6. Stephenville, Texas</li>
+  <li>7. New Program</li>
+  <li>8. The Legacy Program</li>
+  <li>9. The Hidden Hand Pushes Back</li>
+  <li>10. It Looked Like a Tic Tac!</li>
+  <li>11. A Global Pattern</li>
+  <li>12. Project Physics</li>
+  <li>13. UAP and Nukes</li>
+  <li>14. How They Operate</li>
+  <li>15. The Observatory</li>
+  <li>16. The Hitchhiker Effect</li>
+  <li>17. The Predator</li>
+  <li>18. Faith Over Facts</li>
+  <li>19. In Search of a New Home</li>
+  <li>20. Intrusion</li>
+  <li>21. Pax River</li>
+  <li>22. Mysterious Trek</li>
+  <li>23. When One Door Closes</li>
+  <li>24. Look at That Thing, There’s a Whole Fleet of Them!</li>
+  <li>25. Interloper</li>
+  <li>26. Uninvited Visitors</li>
+  <li>27. A CIA Official and a Rock Star?</li>
+  <li>28. UAP in the Headlines</li>
+  <li>29. When the Call Came, I Answered</li>
+  <li>30. The Framework</li>
+  <li>31. The Floodgates Open</li>
+  <li>32. Pressure from Above</li>
+  <li>33. More Building of the Foundation</li>
+  <li>34. Setting the Trap</li>
+  <li>35. Failed Power Play</li>
+  <li>36. Contact</li>
+  <li>37. Profiling the Unknown</li>
+  <li>38. Congress Leans Further In</li>
+  <li>39. An Alarming Escalation!</li>
+  <li>40. Behind Closed Doors</li>
+  <li>41. Through the Glass</li>
+  <li>42. Into the Wild Blue</li>
+  <li>43. Unified Commands</li>
+  <li>44. Fly the Friendly Skies</li>
+  <li>45. Disinformation Rules the Day</li>
+  <li>46. Rocket City Redneck</li>
+  <li>47. Broken Arrow</li>
+  <li>48. Do No Harm</li>
+  <li>49. What NASA Knows, and What They Don’t Say</li>
+  <li>50. Eyes Only</li>
+  <li>51. The White House</li>
+  <li>52. Pandemic</li>
+  <li>53. Oak Ridge</li>
+  <li>54. First Report</li>
+  <li>55. Good Ol’ Boy</li>
+  <li>56. The Economic Impact of Disclosure</li>
+  <li>57. It’s Official</li>
+  <li>58. Gatekeepers</li>
+  <li>59. Consequences</li>
+  <li>60. The Final Countdown</li>
+  <li>61. Dismantling the Future</li>
+  <li>62. Congress Takes Action</li>
+  <li>63. The UAP Disclosure Act</li>
+  <li>64. Reveals Under Oath</li>
+  <li>65. The Empire Strikes Back</li>
+  <li>66. Impact and Escalations</li>
+  <li>67. The Way Forward</li>
+  <li>68. Why Me?</li>
+</ol>
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Acknowledgments
@@ -114,7 +113,8 @@ Copyright
 About the Publisher
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-Foreward
+<h2 id="Forward">Foreward</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 For over fifty years, I have worked as a senior scientist in classified
 programs for the intelligence community and the Department of War,
 including multiple classified programs regarding unidentified
@@ -179,7 +179,7 @@ Aerospace Weapon System Applications Program (AAWSAP)
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2>Awakening</h2>
+<h2 id="Awakening">Awakening</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 It’s 4:00 a.m., March 12, 2014, in rural Southern Maryland. My eyes
 snap open. Time to get up for work. My wife, Michele, is still sound
@@ -3971,91 +3971,1562 @@ policy that is in motion.
 <h2 id="ch21">Pax River</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+In April of 2012, Jim and I had a long conversation, unpacking the
+previous year’s failed effort and what the future could look like. Having
+already put years into the fight, he wasn’t sure if at this stage in his
+career, so close to retirement, he could commit to another long uphill
+battle, so he wanted me to take point on finding a new home for the
+program.
 
+I had been thinking a lot about the lessons from AAWSAP and Kona
+Blue, and one stood out: If we ever got our hands on recovered UAP
+materials, I didn’t want them disappearing into the vaults of a defense
+contractor, out of government reach. The next iteration of the program
+had to be built so exploitation and reverse engineering could happen in
+a secure government-run facility, under our direct control. No
+middlemen, no loss of custody, no unanswered questions about where
+the technology ended up or how it was used.
 
+At the time, my team at ONI and I were working closely with
+NAVAIR, which meant frequent trips to their headquarters at NAS
+Patuxent River, aka Pax River. I learned about three massive hangars
+that had been built at the base. It was a classic case of politics at work:
+The facilities were state of the art and funded with taxpayer money, but
+no purpose had been assigned to them yet.
+
+When I got a tour, I immediately saw the potential. These weren’t
+just big, empty buildings; they were designed with security in mind,
+able to transition from an unclassified space to a fully accredited Special
+Access Program Facility. In my mind, I could already see them housing
+exactly the kind of sensitive exploitation and reverse engineering
+operations we had been talking about for years.
+
+I ended up using one of these hangars for a time. Through ONI, I put
+a completely unrelated, highly classified asset in there, something I still
+can’t detail publicly, but the experience proved the facilities were more
+than up to the task.
+
+I called Jim and recommended that we ask Senator Reid to help
+arrange a meeting with Maryland’s Congressman Steny Hoyer so I could
+pitch him my vision: transforming one of those empty hangars into an
+advanced technology development center, something like Lockheed’s
+Skunk Works. If I could secure new funding, the program could be run
+directly out of ONI, giving me control of the effort and full access to the
+Navy’s extensive capabilities.
+
+NAVAIR alone had a deep bench of scientists, engineers, and
+technical specialists who could be brought in as needed. The hangars
+would give us a secure, adaptable facility for an end-to-end effort
+encompassing UAP reporting, collection, analysis, reverse engineering,
+and exploitation under direct government control. The Navy
+infrastructure would give us the manpower, expertise, and logistical
+support we’d need.
+
+If I secured the funding needed, I’d create a competitive process to
+find the best contractors to work the program. I already had NAVAIR
+committed to assigning a senior program manager to oversee the
+contractors.
+
+My role would be to lead the UAP mission itself, setting priorities,
+directing the analytical and technical focus, and ensuring that reporting,
+collection, analysis, and exploitation were fully integrated under a
+single, disciplined framework. I had a clear plan ready to be executed.
+Senator Reid arranged the meeting with Congressman Hoyer for May
+2012, and Jim and I went in together. We began by explaining who we
+were, our backgrounds in government, and the scope and
+accomplishments of our DIA program. Hoyer asked a lot of questions,
+and it quickly became clear this was all new to him; he’d never heard of
+our work before. But the more he heard, the more engaged he became.
+
+That’s when I laid out my vision: a Navy-led Skunk Works at Pax River,
+anchored in one of the new hangars he had championed. I told him this
+could be far more than just another military program; it could be the
+crown jewel of his district. If we succeeded, the breakthroughs made
+there could not only strengthen America’s defense technology base but
+also push the boundaries of science in ways that could benefit all of
+humanity.
+
+The program’s cover as a Navy R&D initiative would protect it from
+unwanted political attention while giving us the operational freedom to
+pursue classified exploitation work.
+Hoyer didn’t commit on the spot, but just a few days later we
+learned he was on board. Language authorizing $10 million for the first
+year of the effort would be inserted into the upcoming National Defense
+Authorization Act (NDAA), which determines how the DoD allocates its
+budget in the following year.
+
+That was the easy part. Getting the language into the bill was only
+the first battle. I hit my first snag almost immediately. When I sat down
+with our financial team at ONI, I was blindsided—they couldn’t accept
+the funds. A rule buried deep in the budget process made it impossible.
+The problem wasn’t the amount; it was the type. The money had been
+authorized in the legislation as R&D funding, and ONI wasn’t structured
+to receive that category of money.
+
+The next logical move was to route it through NAVAIR. But there
+was a catch: They would apply their own internal “tax” on the transfer.
+Simply put, they’d take some of the funding off the top. Out of the $10
+million authorized, I’d be left with roughly $8 million for actual
+execution. That was a nonstarter, as it wouldn’t be enough.
+
+So I went back to the whiteboard. I needed to find an organization
+that could legally accept R&D funds, keep every dollar intact, and then
+immediately transfer it into an account I controlled for execution.
+OUSD(I), the Office of the Under Secretary of Defense for Intelligence,
+fit the bill. In addition to overseeing military intelligence policy, they
+handled funding for some foreign material exploitation programs, which
+meant they already had the right authorities and mechanisms in place.
+
+I reached out to my contacts inside OUSD(I) and arranged a closed-
+door meeting. At the meeting, I explained that Congress had already
+committed to authorizing $10 million in R&D funds for a program
+designed to push the boundaries of science and exploitation, but
+internal accounting rules meant ONI couldn’t touch it. The fix was
+simple: OUSD(I) could receive the money, keep it whole, and
+immediately transfer it into my account at ONI. They didn’t need to
+manage the program, take on oversight responsibilities, or get involved
+in daily operations, just move the money through the right channels. It
+was a low-risk administrative assist that would enable groundbreaking
+work without costing them political capital or bandwidth. It was in the
+best interest of the American people.
+
+They understood exactly what I was trying to do and why it was
+important. OUSD(I) had been in this position before with other sensitive
+projects, and the process was already in place. By the end of the
+discussion, I had a handshake agreement.
+
+A few days later, they provided me with the account number tied to
+the funding line, which I passed to Senator Reid’s staff. This was the key
+detail that would be written into the NDAA, ensuring that when the bill
+became law, the money would be routed directly to the right place. It
+was as close to a perfect setup as you could get in Washington.
+Unfortunately, the timing didn’t break our way. President Obama
+didn’t sign the NDAA before the end of 2012; it didn’t become law until
+January 2013. In the weeks we were waiting for the money, a
+reorganization at OUSD(I) shifted control of our funding to an entirely
+different office.
+
+I went straight to them, laid out the agreement I had made with
+their predecessors, and explained that this was a targeted, pre-arranged
+transfer for a specific, high-priority effort. They didn’t care. Senator
+Reid and Congressman Hoyer both tried to put pressure on the new
+leadership to honor the original agreement, but their efforts hit a wall
+as well.
+
+To make matters worse, I learned that the office within OUSD(I) that
+had derailed our critical work and was now holding our money hostage
+was the exact same office that had blocked AAWSAP from pursuing a
+SAP for the transfer of recovered UAP material from Lockheed Martin.
+And by the same office, I mean the same person. Around this time, I
+learned through confidential sources that this individual had deep ties
+with the Legacy Program and was proactively guarding its turf.
+
+Not long after the Pax River collapse, I learned that the same person
+at OUSD(I) effectively killed another significant investigation jointly run
+by Army CI and the FBI into UAP incursions at one of our large,
+classified test ranges. I was briefed on the details, details I cannot
+legally disclose, but the situation was this: What began as a
+conventional CI investigation of aerial activity, assumed to be
+traditional foreign intelligence collection, started to turn up evidence of
+well beyond next-generation technologies and unexplainable
+phenomena consistent with UAP.
+
+OUSD(I) has oversight authority over Army CI. Once they learned
+the investigation involved UAP, everything went sideways. Instead of
+supporting the effort, they fanned the flames of the cultural stigma
+around the topic, making it clear that anyone who kept digging into the
+UAP investigation would put their career at risk. The result was
+predictable: The Army backed out, leaving the FBI to continue alone.
+
+The FBI pressed on for a time, but without Army support, and facing
+their own budget pressures, they, too, had to walk away. They were
+furious, both at the lost opportunity and at the realization that the
+threat wasn’t just from UAP, but from elements within our own
+government actively working against serious inquiry. Meanwhile, the
+UAP activity over that sensitive range didn’t stop.
+Once again, the Legacy Program was pulling strings from the
+shadows and prevented all efforts to do deal with UAP. Meanwhile,
+UAP activity in our most sensitive airspace was an ongoing issue.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch22">Mysterious Trek</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+As the Pax River program unraveled, the disturbances at home
+escalated. Once again, it was hard not to wonder whether there was a
+message in all of it. Was some unseen force prodding me to keep
+pursuing answers others wanted buried, or trying just as hard to scare
+me away from the path I was on?
 
+Jonny’s kidney disease eventually returned, and the orbs—whatever
+they were—emitted enough ionizing radiation to cause him real
+biological harm. Kit informed us that he’d treated people who’d
+ultimately died from their exposure, so this forced us into a constant
+state of vigilance.
 
+Our dog, Ze’eva, was our early warning system, a sensor, always
+alert, always ready. Until the day she wasn’t. She typically reacted to
+any change in the environment and would certainly detect an orb
+before we did. She would burst into violent growling and barking,
+alerting us to scan the area.
+
+Ze’eva was more than just a pet. She was family. An American
+Kennel Club–registered German shepherd, we got her as a nine-week-
+old puppy, and from the very beginning, we trained her to be vigilant,
+to warn us when something unusual was near.
+
+One morning, Michele gave Ze’eva her usual bath outside in the
+backyard. The routine was practiced and precise. Michele would use a
+small plastic kiddie pool to wash Ze’eva while she was secured on her
+chain, which prevented her from running into the dirt and undoing the
+bath before she could dry. Ze’eva, with her beautiful double coat of long
+fur, soaked up water like a sponge. Drying her completely was a process
+that took hours.
+
+Once the bath was done, Michele toweled her off as much as Ze’eva
+would allow—she had her limits when it came to post-bath pampering
+—and then brought her inside. As always, Ze’eva was left on her chain,
+with the heavy sliding door pulled tight against the chain to ensure she
+stayed put while she dried off without tracking mud or water all over
+the house.
+
+With Ze’eva settled, Michele went upstairs to take a quick shower
+herself. Twenty-five minutes later, she came downstairs. The house was
+quiet, too quiet. She walked to the patio door and froze. Ze’eva was
+gone.
+
+The heavy sliding glass door was still shut. There was no sign that it
+had been forced open, no way that Ze’eva could have let herself out.
+Her chain was lying neatly on the outside patio, coiled perfectly like it
+came in the box.
+
+Panic set in. Michele stepped outside, calling for Ze’eva, searching
+the yard. Nothing. No barking, no movement, no sign of our dog
+anywhere. She scoured every inch of the property, her mind racing.
+Ze’eva wasn’t the kind of dog to wander off, let alone vanish without a
+trace.
+
+Michele’s attention moved back to the chain—carefully placed as if
+to say, “We were here, we were in your house, and you didn’t even
+notice.”
+
+Michele’s panic turned to anger. Someone, or something, had come
+into our home, taken our dog, and left without a sound. But who? And
+why? Even more unsettling was the thought that Ze’eva hadn’t barked.
+This was a dog who could sense a stranger from down the street, who
+went ballistic if the mail carrier so much as approached the mailbox
+fifty yards from the house. Whoever, or whatever, had taken her had
+done so without triggering her fierce protective instincts.
+Michele stepped back inside, trying to gather her thoughts, trying to
+make sense of what had just happened. Then, after a few minutes, she
+tried one last time, this time stepping out onto the front porch and
+calling Ze’eva’s name.
+
+And just like that, Ze’eva came bounding up the driveway from the
+woods across the street, tail wagging, as if nothing had happened.
+Michele hugged her, relieved, but something was off. Ze’eva was
+completely dry. Not a trace of water remained on her thick coat, even
+though she had just been soaking wet. And the scent of her shampoo—
+usually very strong after a bath—was gone, whereas it usually lingered
+for days. Stranger still, the scruff of fur under her mouth—normally a
+deep black—had turned gray, as though she had aged years in the span
+of minutes.
+
+Ze’eva showed no signs of distress. She wasn’t scared, wasn’t shaken.
+She acted as if nothing were out of the ordinary, as if she’d simply gone
+on a quick adventure and returned. But we knew better. Where had she
+gone? How had she gotten there? And what had happened to her while
+she was away?
+
+We joked afterward that our dog was a time traveler, but the truth
+was far from funny. Whatever had taken her, or wherever she had gone,
+had left its mark, literally and figuratively.
+I can’t say for sure what happened that day. But one thing is certain:
+The unknown is far closer than we’d like to believe. And sometimes, it
+reaches out and touches the ones we hold most dear.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch23">When One Door Closes</h2
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+Despite the struggles I was dealing with, in 2013, I received a
+promotion and was elevated to the Director of Air Warfare with ONI.
 
+My focus was pulled to more conventional issues facing the nation—the
+rise of the Islamic State in Iraq and Syria (ISIS), Russian aggression in
+Ukraine, and rising tensions in the South China Sea. Over the next two
+years, my team at ONI was kept busy providing countless threat
+briefings across the Pentagon and to other senior decision-makers.
+I stayed in touch with former members of the AAWSAP team, and
+we shared intelligence on the UAP situation when we could, but
+everyone had moved on to new roles because we hadn’t been able to
+secure funding.
 
+My friends Dr. Hal Puthoff and Dr. Eric Davis continued their
+physics research in Austin, Texas. Dr. Kit Green continued his medical
+practice in Michigan. Dr. Colm Kelleher transferred to Bigelow
+Aerospace and continued working for Robert Bigelow. Jim took a new
+position at DIA but was planning to retire within the next year or so.
+The UAP issue wasn’t going away, and I knew in my gut we’d one
+day get another opportunity to regroup and put our focus on UAP. I
+hoped my career path would only help me address the matter more
+when the time was right.
+
+In early 2015 I was selected to move to ONI headquarters at the
+Pentagon. The role was demanding, leading a team of senior
+intelligence officers covering foreign air, surface, subsurface, and cyber
+capabilities. Our mission was to produce integrated threat assessments
+for senior Navy leadership, the Joint Staff, the Secretary of Defense
+(SECDEF), and the White House. It also came with responsibility for the
+Navy’s most sensitive special programs.
+
+Just as I was settling into my new role, reports began coming in
+from naval aviators stationed off the East Coast. They were
+encountering UAP that defied explanation. These encounters were
+consistent, documented, and demanded attention. Thankfully, I was
+now in a position to give the situation the attention it deserved. The
+next chapter of my work investigating UAP was about to begin.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch24">Look at That Thing, There's a Whole Fleet of Them!</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+On the morning of December 13, 2014, a tight formation of two Navy
+F/A-18 Hornets streaked through the clear blue sky, their engines
+roaring in harmony. The calm ocean sprawled beneath them. The pilots
+—part of USS Roosevelt CSG—were locked in a training exercise
+designed to mimic the high stakes of aerial combat. The tension was
+palpable.
 
+“Check your six and prepare for the merge,” called out the lead
+pilot, Rear Admiral John “Maverick” Hartley, as his eyes scanned the
+horizon.
 
+“Roger that, Maverick,” replied Lieutenant Sam “Wizard” Lopez. The
+two aircraft angled toward the designated point in the airspace where
+their “adversary,” call sign JESTER, was to appear.
+
+Moments later, a contact materialized on Maverick’s radar, miles out
+but closing in fast. “Contact twelve o’clock,” Maverick announced,
+adjusting his approach as the radar signature drew nearer. “Looks like
+JESTER’s coming in hot today.”
+
+The distance closed rapidly, a game of high-speed chicken against a
+seasoned adversary. But something was off. As the distance narrowed,
+Maverick’s instincts screamed a warning. “Wizard, do you see—”
+“Wait, that’s not JESTER!” Wizard interrupted, his tone rising in
+alarm.
+
+In a flash, the unidentified object, sleek, metallic, and not
+resembling any known aircraft, sliced through the thin air between the
+two Hornets. Maverick’s and Wizard’s planes rocked violently in the
+turbulent wake of the mysterious craft.
+
+“What the hell was that?” Maverick blurted out, banking sharply to
+follow the intruder’s path. The UAP accelerated with astonishing speed,
+its movements defying the physics of conventional aircraft.
+
+“Did you see that?” Maverick called out to Jester, seeking
+confirmation.
+
+There was a pause on the radio, a few seconds that felt much longer.
+
+Then, a different voice, calm yet confused, responded, “MAVERICK, this
+is JESTER. I’m five minutes out. Repeat, I have not reached the merge
+yet.”
+
+Wizard chimed in, his voice tense, “I don’t know what that was,
+Maverick. Nothing we have flies like that.”
+
+Maverick’s mind raced, the encounter shattering any routine the
+training mission might have had.
+
+“GIANTKILLER, this is MAVERICK01. We have an unknown contact,
+repeat, unknown contact. It executed a high-speed pass between
+MAVERICK flight. Requesting guidance.”
+
+As GIANTKILLER, the air traffic controller, scrambled to make sense
+of the pilots’ reports, Maverick and Wizard circled the area, eyes peeled
+for another glimpse of the enigmatic visitor. But as quickly as it had
+appeared, the UAP had vanished, leaving behind a wake of questions
+and a sky too empty for comfort.
+
+“We will talk more on the ground, in the meantime, keep your eyes
+open, Wizard. Whatever that was, it’s not supposed to be out here,”
+Maverick concluded, his voice a mix of awe and apprehension.
+“Roger that, sir,” Wizard replied, both pilots keenly aware that the
+skies they thought they knew had just grown infinitely larger and more
+mysterious.
+
+It was an alarming brush with the unknown, a near miss that
+underscored not just the reality, but the danger of these aerial
+anomalies. This critical incident cemented the urgency for a new formal
+UAP program.
+
+In the spring of 2015, I met with the Deputy Director of Naval
+Intelligence (DDNI) to discuss the situation in person.
+
+I was joined by a senior official I’ll call John Watson to protect his
+identity because he is still working for the government. John remains
+one of my closest and trusted friends. He is a graduate of the U.S. Naval
+Academy, served several assignments as a naval intelligence officer in
+uniform before leaving active duty after about ten years for a civilian
+position alongside me with ONI. At the time, John was working for our
+human intelligence or HUMINT office. He was a trained strategic
+debriefer, which was a perfect skill set for our task ahead. This means
+he was adept in conversation and in turning his conversations into
+reporting that resulted in actionable intelligence for analysts and
+decision-makers.
+
+After debriefing the DDNI on the recent UAP encounter, I looked her
+in the face and said, “This might be the most unusual conversation
+you’ll have during your tenure.” She leaned in curiously as I went on. “I
+have a long history with this topic,” I said, pausing then adding, “Yes,
+the UFO topic.”
+
+I handed over an executive summary, succinct but comprehensive,
+detailing the winding path of my involvement and every thread that
+had woven itself into the tapestry of UAP inquiries up to that point. It
+was a lot to take in; a flood of revelations not typically found on the
+DDNI’s briefing docket. Or maybe it was . . .
+
+At her request, we spent the next week meeting often, dissecting the
+issue piece by piece. I gave her detailed briefings on everything my
+colleagues and I had learned and experienced, stated as plainly as
+possible, no assumptions or hyperbole.
+
+Following our week of meetings was a long holiday weekend where
+the DDNI sat with her father and brother, both seasoned naval aviators.
+Over shared stories and the camaraderie and trust of family, they
+revealed their own encounters to her—strange, inexplicable moments
+that had haunted them from their time in the skies, none of which she
+had ever been aware of.
+
+After that long weekend, the DDNI called me to her office where I
+found there was a new determination in her eyes. “Do everything you
+can to figure this out,” she instructed.
+
+After everything I had been through, I of course hoped that her
+interest and determination to get to the truth would lead to ONI being
+the home for the official UAP investigation I knew we needed.
+
+Per the DDNI’s instruction, Fleet Forces Command, the U.S. Navy’s
+headquarters responsible for organizing, training, and equipping
+Atlantic Fleet naval forces, provided me with a spreadsheet of twenty-
+two separate UAP events experienced by its naval aviators starting in
+2014.
+
+The list included events involving aviators from USS Roosevelt CSG.
+
+During training exercises, the aviators were getting anomalous radar
+tracks on their newly upgraded APG-79 active electronically scanned
+array radars.
+
+These new radar systems provided capability that was decades
+ahead of what they had previously. To make sure it wasn’t a glitch, they
+flew to the target and, with their own eyes and other sensors, validated
+that they were dealing with UAP. These events started in Oceana,
+Virginia, and extended all the way down to Jacksonville, Florida. We
+had naval aviators interacting with UAP off the East Coast of the U.S.,
+within minutes via air to our nation’s capital, and I still found out about
+them only after the fact, when it was too late to activate other sensors
+and capabilities.
+
+To get a handle on these recent events, I needed help, and there was
+still no funding for an official program. So in the summer of 2015, I
+formed a working group to coordinate UAP collection and analysis
+across the IC. Empowered by the DDNI and representing ONI concerns,
+I brought together individuals from various intelligence agencies who
+contributed alongside their primary responsibilities. I also brought in
+DoD personnel to assist with coordination. It was essentially a
+bootstrapped version of AAWSAP on life support, an all-hands-on-deck
+effort, informal, ad hoc, under ONI. I would be driving all collection,
+analysis, and any intelligence assessments that could be provided to
+leadership within the IC and/or DoD. John was my right hand helping
+me keep this train moving.
+
+I referred to this working group as AATIP. Yes, the same nickname I
+had originally created for AAWSAP years earlier. At the time, I sincerely
+hoped we might get the band back together for AAWSAP 2.0, so to
+speak. We needed to get the band back together; this issue was too
+important.
+
+John and I started to dig into reports, including data for the UAP
+videos known as Go-Fast and Gimbal filmed by aviators from VFA-11
+“Red Rippers” off the coast of Jacksonville, Florida.
+
+Go-Fast captures an object skimming just above the ocean surface at
+what appears to be extreme speed.
+
+Gimbal is far more interesting, it shows a UAP, tracked by infrared
+over clouds, stop, rotate in midair, reverse direction without a clear arc,
+and move unlike any known aircraft.
+
+In the footage, a disc-shaped object with a distinct central axis flies
+against strong headwinds before rotating smoothly, just like a camera
+gimbal pivots while keeping its focus locked. No conventional aircraft
+can rotate on its axis like that without banking or changing course. The
+ATFLIR heat signature shows no visible exhaust plume or propulsion
+source, yet the object keeps steady forward momentum as if the rotation
+were intentional.
+
+This event occurred in the middle of the night off the coast of
+Jacksonville, Florida, in January of 2015 during a training exercise with
+the Navy CSG.
+
+The F/A-18 aircrew had just returned from their mission area and
+were waiting to land when the WSO noticed five tracks on his radar
+moving in a line abreast formation. Picture an offensive line in football
+where all the players are on the line of scrimmage side by side. So we
+had five tracks, or targets, moving in a formation toward the carrier.
+
+That’s certainly an air defense concern! The WSO locked his radar on
+the first target and used that to queue his ATFLIR just like Underwood
+did during the Tic Tac event. What he saw on his ATFLIR was
+mesmerizing and detailed in his comments while watching it:
+
+“There’s a whole fleet of them. Look on the ASA.”
+
+“My gosh, they’re all going against the wind, the wind is one
+hundred and twenty knots to the west.”
+
+“Look at that thing, dude!”
+
+“Look at that thing, it’s rotating!”
+
+At this point the five objects were being tracked by radar and the
+ATFLIR, two sensors. It was nighttime, so the aircrew couldn’t get a
+visual; the other reports where aircrew saw UAP visually were during
+the day. The radar feeds information to the aircraft’s situational
+awareness screen, essentially a bird’s-eye view map showing the
+aircraft’s position, the surrounding area, and other targets in the sky. It
+works a lot like the GPS navigation system in your car, but instead of
+just roads, it displays real-time locations of other aircraft, weather, and
+even wind patterns at altitude.
+
+This is the sensor he’s referencing when he says, “they’re all going
+against the wind, the wind is one hundred and twenty knots to the
+west.” That’s equivalent to 138 miles per hour. The ATFLIR, measuring
+the heat emanating from the UAP, showed it was intensely hot at its
+center but cold on the outside. Our analysis found that it was indeed
+hot, very hot, in fact it was hot enough to melt steel! Steel melts at
+around 1,370 degrees Celsius (2,500 degrees Fahrenheit). Don’t forget,
+it was cold on the outside. Advanced insulation techniques and
+materials like aerogels or specialized ceramics, known for their
+exceptional thermal insulation properties, might minimize heat transfer
+but not entirely prevent the exterior from heating up in such extreme
+conditions. What kinds of materials went into making this thing?
+
+As they were tracking the objects, the UAP turned 180 degrees and
+headed back toward the coast of Florida in formation. It has always
+frustrated me that the WSO did not lock on to each UAP separately to
+see what they looked like, which they technically could have done. We
+would have had a lot more data.
+
+Some skeptics in the Pentagon argued the object wasn’t actually
+rotating, that it was just the ATFLIR camera’s gimbal moving. But
+Raytheon’s own engineers, who built the system, confirmed that wasn’t
+the case. You can see it in the video: The clouds in the background stay
+perfectly still while the object turns. Then there’s one more odd detail:
+In the bottom corner, the readout says, “Mode 4 OK.” That’s part of the
+jet’s Identification Friend or Foe system, which should register
+“friendly” only for authorized U.S. or allied aircraft. Yet somehow, the
+UAP triggered it, indicating it was friendly.
+
+Although I had access to a large number of black programs, I knew I
+didn’t have all of them, so I had a process where, whenever we received
+UAP videos from credible military sources, just like in the past, I would
+share them with the security managers who administered our most
+classified projects. Their job was to know everything we had in
+development, so if something on the video was one of ours, they could
+confirm it.
+
+Honestly, I hoped that these security managers would tell me that
+these UAP were ours; however, that was not the case. The UAP baffled
+and concerned the security managers as well.
+
+So once we have ruled out the UAP being military, defense
+contractors, or commercial, we had to face the unsettling reality that
+someone or something had the ability to spoof our Mode 4, appearing
+as a friendly. There was a very interesting, classified discussion that
+happened following this discovery. I wish I could talk about it, because
+it highlights the incompetence at senior levels of the Pentagon.
+
+John and I wasted no time digging into the remaining data from the
+twenty-two encounters I mentioned above. We talked to some of the
+pilots who were still at NAS Oceana, Virginia, those who hadn’t
+deployed with Roosevelt, and heard some very concerning testimony,
+including the near miss I detailed above. One of those witnesses was a
+highly experienced flag officer, a Rear Admiral, who was the
+Commander of all Naval Air Force Atlantic. He was understandably
+upset and angry about it. Hell, I was too!
+
+Because the security managers confirmed to me these weren’t ours, I
+started looking for evidence of any foreign actors in the area. Foreign
+systems operating in and around our training areas would be a direct
+threat to national security, a blatant violation of our sovereignty, and a
+dangerous provocation that could easily escalate into a real-world
+confrontation.
+
+It was during this period that I learned about other recent incursions
+on our most classified test ranges and other sensitive and special-use
+airspace. In each case, data was taken, and witnesses were forced to
+sign NDAs by the consistent hidden hand: the Legacy Program.
+
+But as some doors shut, others opened. Once Roosevelt got back from
+deployment, I started talking to the witnesses, ones who had not yet
+been forced to sign NDAs. I guess some encounters slip through the
+cracks, or maybe I just got to them first. Either way, our eyes were
+opened to the seriousness of the situation.
+
+They were encountering UAP on an almost daily basis!
+
+They had filed safety reports via the Aviation Safety Action Program
+and the hazard reporting system, thinking that if the UAP were ours,
+someone might see the reports and brief them on some highly classified
+systems that were being tested. Again, we don’t test highly classified
+systems in this manner, so obviously they never got that call. I applaud
+them for filing a safety report, that alone was a positive step for the
+future.
+
+The most common reports described spherical objects roughly 6 feet
+in diameter, sometimes transparent, sometimes opaque, with what
+appeared to be a cube suspended in the center. We thought this might
+be a cube inside of a warp bubble, in-line with our previous learnings.
+They had no observable lift, control, or propulsion. Some were very
+similar to the orbs that we saw at Skinwalker Ranch and my home, but
+much larger.
+
+They were typically observed at altitudes between 15,000 and
+20,000 feet. Radar tracks often showed them moving at speeds between
+100 and 300 miles per hour, directly against prevailing winds. In some
+cases, they remained completely stationary, even in hurricane-force
+winds, as if entirely unaffected by the surrounding environment. Such
+performance characteristics categorically ruled out balloons or other
+passive airborne objects.
+
+The majority of UAP displayed distinct heat signatures on ATFLIR,
+hot bodies with no visible exhaust, which is fundamentally inconsistent
+with any known propulsion system.
+
+At times, they were also detected by the AIM-9X Sidewinder air-to-
+air missile, which is designed to lock on to large heat sources like those
+produced by an adversary’s jet engines. The UAP had radar signatures
+and could be easily tracked from miles away. This means that if we
+wanted to, we could actually launch a Sidewinder or radar-guided
+missile at them. They were usually visible to the naked eye, which also
+counts as a sensor.
+
+Again, the breakthrough theory of a warp bubble that separates a
+UAP from the environment made perfect sense.
+
+As for the importance of eyewitness reports of naval aviators, our
+aircrew have a high degree of credibility due to their rigorous training,
+disciplined approach, and the demanding nature of their
+responsibilities, which, again, include making split-second decisions
+that result in life or death. To qualify as military aircrew, individuals
+undergo extensive and challenging training programs that not only test
+their physical capabilities but also their mental acuity, decision-making
+skills, and ability to perform under pressure. This training ensures that
+military aircrew are well-prepared to operate some of the most
+advanced and expensive aircraft in the world, often in demanding and
+hazardous conditions. Given their expertise, I always took their insights
+or testimony very seriously.
+
+One of my biggest concerns was the power source of the UAP. The
+energy required to propel these UAP was beyond anything we had in
+our arsenal. If that kind of capability were weaponized, it would put us
+in grave danger.
+
+On top of that, our naval aviators were sometimes flying within feet
+of these objects, exposing themselves to levels of energy that could
+cause serious biological effects, much like the ionizing radiation from
+orbs, and risking mid-air collisions.
+
+We were facing a technology that could harm our people and
+outmatch our defenses, and we still didn’t know who, or what, was
+controlling it. We needed a plan, and we needed everyone paying
+attention once and for all.
+
+NORAD should have reported these UAP. They have the critical
+responsibility of monitoring potential aerial threats to both the U.S. and
+Canada and protecting the seas adjacent to these nations. NORAD’s
+mission is vital for the defense and security of North America, operating
+24/7 to detect, validate, and warn of any threats from aircraft, missiles,
+or maritime vessels. The fact that these UAP went unreported means
+either NORAD didn’t see them, which is hard to believe given their
+classified capabilities, or NORAD saw them and chose not to report
+them, which is also hard to believe because it would be a complete
+dereliction of duty and a major breach of security protocols, or . . . the
+data was diverted into the Legacy Program.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch25">Interloper</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+By this point, we’d seen enough, enough radar returns that defied
+explanation, enough pilot testimony, enough classified videos and
+reports, enough patterns in the data to know this issue wasn’t going
+away. But studying it from a distance had its limits. We had to get
+closer. That’s when John and I began developing an operational plan, an
+OPLAN, we called Interloper.
 
+The plan was as bold as it was straightforward; it was a fishing
+expedition, and our strategy was built on our educated opinion that
+UAP were drawn to nuclear energy. Our bait would be a nuclear
+submarine. Its reactor running hot would create a huge nuclear
+signature, and it would surface in a preselected area within U.S. waters
+known for past UAP activity. The goal: exploit a decades-old pattern,
+draw a UAP in close enough to monitor, track, and if possible, capture
+or recover. Other assets would be staged for data collection, operating
+under strict rules of engagement to avoid any miscalculation that could
+escalate into conflict.
 
+John and I drafted a set of Alternative Compensatory Control
+Measures (ACCMs) to safeguard this operation, enforcing a stringent
+level of security control. Simply put, I would control who had clearance
+to know about it. If compromised, the ACCMs would provide an airtight
+way to trace the leak back to a very small, select list. For any necessary
+CI or law enforcement investigation, we would be able to isolate exactly
+who had the information.
+
+We briefed the concept and security plan to the DDNI, who
+approved moving forward and directed us to coordinate with the
+Secretary of the Navy’s (SECNAV) office for ACCM approval, the Navy’s
+sole classification authority for such measures.
+
+Unfortunately, at the time, the DoD was trying to reduce the number
+of ACCMs. The SECNAV wasn’t eager to rock the boat and sent us to the
+Joint Staff, the senior military advisory body to the President and the
+SECDEF, which had the authority to manage these programs and was a
+better fit for the covert nature of Interloper. We submitted both the
+OPLAN and ACCMs to the Joint Staff and hoped for the best.
+
+We had no idea how long their review might take, or if they’d
+approve it at all. In the meantime, every new report served as a
+reminder that the clock was ticking. If Interloper got the green light,
+we’d be ready. In government, the urgency of the problem rarely
+matches the speed of the process, and Interloper was now in the hands
+of the machine.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch26">Uninvited Visitors</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+For years at this point, Jonny regularly told us about “balloon heads”
+staring through his bedroom window. I didn’t know exactly what he
+meant until I saw it myself.
 
+This is when the encounter I described in the opening chapter
+occurred. I unmistakably saw a non-human being. First, I saw it looking
+directly at my son and then looking directly at me. The head was
+disproportionately large, with small black eyes, no noticeable nose, and
+a small mouth. Now I understood exactly why Jonny described them as
+balloon heads.
 
+Soon after that incident, we started seeing shadow figures. These
+tall, human-shaped silhouettes easily reached 6 feet or more in height.
+
+They would often stand motionless in doorways, their forms darker than
+the surrounding darkness. At other times, they glowed bright, their
+edges outlined in a cold halo. We saw them move as if they were
+speaking, but no sound came out. But they didn’t need words. Their
+presence was enough.
+
+Sometimes they shook us awake in the dead of night. We actually
+felt them touch us. Sometimes a tap on the shoulder, other times a
+sharp, painful thud against the chest or arms. We’d open our eyes to
+find them leaning over us, inches away, silent and still. Then they’d
+vanish, leaving the air heavy, our hearts pounding.
+
+Jonny seemed to be the focal point of the activity. Once he stood in
+our bedroom doorway, talking to Michele, when he suddenly winced in
+pain. Four scratches appeared on his arm, lightly bleeding. Something
+not visible had swiped at him.
+
+Another time, he was in the kitchen, pulling dinner from the oven.
+The oven door was wide open, his focus on the hot dish in his hands,
+when it slammed upward on its own, trapping his arm inside. He fought
+it, but something fought back. By the time he freed himself, the burns,
+though not hospital worthy, were enough to leave us shaken.
+
+The worst part was the unpredictability. There was no pattern, no
+warning. Whatever was with us could reach into our lives at any
+moment—through walls, windows, even locked doors. Every creak in
+the floorboards, every shifting shadow in the corner of a room, every
+noise outside our windows, carried the same unspoken message: We
+were never alone.
+
+If there was a silver lining, it was that we were in the situation
+together as a family. In an unexpected way, it brought us closer
+together than ever before. Had the activity not happened at my home,
+my experiences dealing with non-human intelligent life would have
+been something I alone was aware of. My family would be completely
+in the dark, just like the public. As difficult as our situation was, we
+were all grateful to know the truth and to navigate it together.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch27">A CIA Official and a Rock Star?</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+In mid-2016, as we waited for the green light on Interloper, Dr. Hal
+Puthoff recommended that our new AATIP team meet with one of his
+friends, Jim Semivan.
 
+Jim had a twenty-five-year career in the CIA’s National Clandestine
+Service and served multiple overseas and domestic tours along with
+senior management positions in CIA headquarters. At the time of his
+retirement, he was a member of the CIA’s Senior Intelligence Service.
+He is also the recipient of the agency’s Career Intelligence Medal.
+Simply put, he’s the real deal.
 
+Jim had a personal experience with non-human intelligent life that
+opened his eyes to the reality of the situation and put him on a path to
+learning all the secrets he could get access to, which was a lot. He
+became very aware of the CIA’s secret history with the topic.
+
+Eventually, Jim learned through his friends at the CIA about AATIP
+and wanted to learn more. He had the appropriate clearance, but did he
+really have a need-to-know? Not really, so we didn’t share any of the
+ongoing events or plans with him, just that we were working to
+understand UAP and were open to help from a variety of sources. Of
+course, we asked ourselves: Why was Jim here? Was he a Legacy
+Program plant?
+
+We learned that Jim was in the early stages of helping his friend
+Tom DeLonge (yes, the rock star from Blink-182) with his UAP
+disclosure efforts.
+
+I started playing guitar in the mid-1980s, and music has always been
+a big part of my personal life, so I was very familiar with who Tom was.
+I was also aware of his interest in the UFO topic because I had heard
+him being interviewed about it on the radio show Coast-to-Coast AM in
+as early as 2011. My long commute in D.C. gave me plenty of time to
+listen to podcasts, audiobooks, and music. Coincidentally, Tom’s music
+was actually on my iPod on my first and subsequent trips to Skinwalker
+Ranch.
+
+Jim and Tom were in the early stages of creating To the Stars
+Academy of Arts & Sciences (TTSA). Their vision was that TTSA would
+form a diverse team, led by Tom, that included former government
+officials and scientists. They’d explore the global mystery of UAP while
+using Tom’s celebrity reach to help socialize the fact that this is a real
+issue and should be taken seriously. Jim wanted us to consider how we
+could help each other achieve our shared goals. Dr. Hal Puthoff and Dr.
+Garry Nolan were getting involved, along with Christopher “Chris”
+Mellon, who I didn’t know at the time.
+
+Chris Mellon, heir of the influential Mellon family, had carved out a
+distinguished career in the realms of national security and defense
+intelligence. Born into a lineage steeped in American history and
+enterprise, Chris has had a career trajectory that’s been anything but
+ordinary. He served in various high-level positions. Notably, he was the
+Deputy Assistant Secretary of Defense for Intelligence during the Bill
+Clinton and George W. Bush administrations, a role that placed him at
+the nexus of military intelligence and defense, overseeing highly
+sensitive national security matters. Chris’s tenure in this position
+underscored his deep expertise in military intelligence operations and
+safeguarding national interests.
+
+When we checked to confirm Chris’s clearances, well, that was easy,
+because we held them at ONI.
+
+As we got to know Chris, those of us involved in AATIP continued to
+investigate UAP and relentlessly tried to push our government to take
+the issue more seriously. But every time we attempted to raise alarm
+bells up the chain of command about UAP incursions over sensitive
+national security sites, we hit a brick wall for the reasons I’ve discussed:
+the Legacy Program and the stigma attached to the subject.
+
+Something needed to change. We couldn’t go on like this. But
+shifting the direction and perception of a giant bureaucracy like the
+Pentagon, and the U.S. Government at large, is no easy task, and that is
+what we needed to achieve.
+
+It was Chris Mellon who first proposed the best way to achieve that
+goal. He knew that only Congress could really push for the high-level
+change we needed, and to get Congress to pay attention, we needed to
+get the media to pay attention. The problem for those of us involved in
+AATIP was that we were active officials, and we weren’t allowed to talk
+to the media.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch28">UAP in the Headlines</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+In early 2017, I moved up to a new position as the Director of
+Intelligence (J-2) with the Joint Warfare Analysis Center (JWAC)
+underneath U.S. Strategic Command (USSTRATCOM). USSTRATCOM is
+one of the U.S. military’s eleven unified combatant commands (CCMDs),
+led by a four-star General or Admiral. Its mission spans nuclear
+deterrence, global strike, missile defense, and other strategic
+capabilities, making it central to America’s most sensitive military
+operations.
 
+This better positioned me to continue pursuing the UAP issue. Plus,
+door-to-door it was about twenty-five minutes from my home, which
+was the best commute I ever had.
 
+This position was great at this stage of my career. I was on the verge
+of moving up to the Senior Executive ranks, and the exposure I got to
+some very classified intelligence collection capabilities and other special
+programs opened my eyes to new topics and areas that I had never
+worked in before.
+
+Once I settled in, John and I continued to push for the approval of
+Interloper, but the timing couldn’t have been worse. President Trump
+had just taken office, and the Joint Staff was in the middle of an
+upheaval—new leadership and a heightened focus on more traditional,
+near-peer threats. If a UAP had borne Russian or Chinese markings, they
+would have been all in. But without an adversary’s flag attached, it
+didn’t fit their threat matrix. They simply didn’t see UAP as a clear and
+present danger worth diverting resources toward. To me, that mindset
+was shortsighted and dangerous. For all they knew, the UAP could be
+the Chinese or Russians!
+
+Enough was enough. It was time to get the media’s attention, as
+Chris Mellon had said, but those of us involved in AATIP still couldn’t
+talk to the media. With all this in mind, we started to brainstorm a plan.
+
+One of my colleagues would go public and make a great deal of noise
+about the reality of the UAP issue in the media, getting the attention of
+all of Congress and their families, while I stayed inside of government
+to catch the incoming interest the media generates and move the ball
+forward. The hope was this would fuel the support I needed from
+Congress to finally get a whole-of-government UAP investigation going.
+
+In October of 2017, my colleague Lue Elizondo, who was involved in
+my AATIP effort, resigned his role at DoD and joined Tom DeLonge’s
+TTSA with Mellon, Semivan, Puthoff, and others. They started engaging
+the media aggressively—doing appearances on mainstream news
+networks and a number of podcasts. As a result, the conversation
+around UAP started to shift from quiet, classified discussions to national
+and then global discourse. Just as planned, as the media paid attention,
+Congress and other officials started to pay attention, and I was there to
+catch all the newfound interest and provide classified briefings.
+
+On December 16, 2017, I got an email from the Deputy Director of
+National Intelligence. The subject line said “Merry Christmas,” and
+there was a link to a New York Times story. It was the story titled
+“Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O.
+Program.”
+
+The article revealed AAWSAP, but it only referred to it by its
+nickname, AATIP, and contained numerous inaccuracies that remain
+uncorrected. The headline should have been “We Are Not Alone,” but I
+learned later that a certain New York Times editor had gone out of their
+way to water down the impact of the piece. Despite the inaccuracies
+and that editor’s interference, the New York Times article was like rocket
+fuel for our plan. News outlets all over the world picked up the story. It
+was everywhere. Countless podcasts and YouTube channels, all over
+social media. The major takeaway was that people within the U.S.
+Government were taking the UAP topic very seriously. Thankfully, my
+name never surfaced. That was better for the work I had to do inside of
+government to move the issues forward. The DDNI was equally pleased
+there was no mention of ONI, keeping us comfortably off the proverbial
+radar.
+
+The New York Times story had cracked the topic wide open, pulling
+the issues we’d been dealing with into the public eye. It led even more
+members of Congress and senior officials to come knock on my door
+and ask for briefings.
+
+A few months later, in the spring of 2018, the DDNI recommended
+me for a Senior Executive Service (SES) position at ONI. That is the
+highest position a civilian intelligence official can reach in the U.S.
+Government and it was a true honor to even be recommended.
+
+The SECNAV must approve all appointments to the SES, and the
+process is like congressional confirmation that political appointees
+endure. After several months, the SECNAV approved me. At that point, I
+officially ended my time as J-2 with JWAC underneath USSTRATCOM,
+packed up my office, and just like the Jeffersons, I was moving on up,
+confident my promotion to SES would put me in an even better position
+to address the UAP issue.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch29">When the Call Came, I Answered</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+In September of 2018, as I settled into my new SES position at ONI,
+congressional interest in UAP was at an all-time high. Senior members
+of Congress like then-Senator Marco Rubio (now our Secretary of State
+and National Security Advisor), Senator Mark Warner, Senator Mike
+Rounds, and Senator Kirsten Gillibrand, who were leaders on the Senate
+Select Committee on Intelligence (SSCI) and Senate Armed Services
+Committee (SASC), were pressing leaders in both the DoD and the IC for
+answers. They were hungry for the truth and putting the time in to
+learn the lay of the land, the players, the history, how we got here,
+what’s at stake, and how deep the extreme secrecy went.
 
+I gave Rubio, Warner, and their colleagues numerous classified
+briefings during this time and am aware of other senior officials who
+did the same.
+
+Notably, Rubio bravely took the lead and pushed forward to uncover
+the truth from the start. At the risk of his career and reputation, he
+prioritized national security and the best interest of the American
+people. He relentlessly pursued the truth at all costs, and he found it.
+His eyes were opened to the fact that humanity is not alone in the
+universe, and the truth has been hidden from the public, Congress, and
+even sitting Presidents for more than eighty years.
+
+I remember one classified UAP briefing I participated in that
+included Rubio and a small group of senior Senators. One of the
+Senators made a dumb and inappropriate UFO joke, intentionally
+undermining the seriousness of the national security concern we were
+discussing. It was unclear whether he was intentionally trying to
+undermine the briefing and discourage others in the room from
+pursuing the truth, or whether he was just a simpleton unable to
+process and accept that we are not the only intelligent life in the
+universe. Regardless, Rubio stopped the briefing and did what most
+leaders would not in a setting like this—he called the Senator out,
+essentially telling the Senator his behavior is a dereliction of his duty to
+the state he was elected to serve and the nation as a whole. At this
+point, Rubio was well aware of how serious and important this matter
+was to the security of the nation, and he made that very clear. The
+Senator humbly apologized; he’d gotten the memo. And Rubio’s words
+forever impacted the others in the room. We’re all lucky to have
+someone like Rubio in these sensitive, small, classified meetings, when
+who we elect to be our leaders matters most. Fortunately, we now have
+Rubio as our Secretary of State and our National Security Advisor. For
+those who don’t know, Henry Kissinger is the only other person in U.S.
+history to hold both positions at once.
+
+The DDNI was closely tracking the paradigm shift in motion and
+eventually called me with orders that would lead to another chapter for
+me and for history.
+
+“Jay,” she said, her tone sharpened by urgency, “Naval Intelligence
+is going to take point on the UAP issue. I’m tasking you to establish a
+joint, interagency, whole-of-government program to get to the bottom
+of this, and to ensure Naval Intelligence leads the way.” Her message
+was clear: UAP incursions into sensitive airspace were too frequent and
+too credible to ignore. Senior elected leadership from both parties were
+now aware. Congress was now pushing for the changes we needed. The
+plan had actually led to the outcome we wanted.
+
+The new program would be much larger than AAWSAP or AATIP
+ever were. This time, it would be the first whole-of-government UAP
+program in U.S. history. That meant bringing together all the national-
+level players who held pieces of the puzzle: the intelligence agencies,
+the military services, CCMDs, scientific organizations, law-enforcement
+partners, and the policy community. Each had unique authorities, data,
+sensors, and expertise, but none of them had ever been aligned toward a
+single mission. My job was to break down those walls, integrate their
+capabilities, and build a unified enterprise that could detect, analyze,
+and understand the UAP issue. It would be an unprecedented and
+coordinated U.S. response where none had ever existed.
+
+It was a pivotal moment. UAP were no longer an issue that could
+remain secret.
+
+Navy leadership was ready to address it head-on, with the full
+weight of Naval Intelligence, the SECDEF, and Congress behind us, and
+I was now a Senior Executive in the position to lead the effort with
+significant authority.
+
+After years of trying to raise the alarm, it was profoundly validating
+to get this call, and to be given the mission I’d fought for. I was
+extremely proud, not just for myself, but for everyone who had played a
+part in bringing about this change.
+
+I called John Watson first. He’d been my right hand during AATIP,
+and I knew what his answer would be before I asked if he wanted in. He
+didn’t disappoint. <b>“Hell yes.”</b>
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch30">The Framework</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+For decades, UAP reports and data had been scattered across different
+agencies and departments, each operating in isolation. There was no
+single entity tasked with connecting the dots. This fragmented approach
+was a glaring weakness. My mission was to bring order to the chaos and
+create a whole-of-government interagency approach, a framework
+capable of addressing UAP and non-human intelligent life in a serious,
+structured way for years to come. We had to produce actionable
+intelligence that could inform decision-makers at the highest levels.
 
+The new program would be called the UAP Task Force (UAPTF), and
+my plan was to build it with representation from the most critical parts
+of the national security enterprise. That meant bringing in experts from
+dozens of agencies.
 
+But first, I had to get the leadership of each agency to play ball. That
+required not just presenting classified evidence but also a carefully
+crafted communication strategy to ensure the Task Force’s work was
+taken seriously.
+
+I knew this wouldn’t happen overnight. The UAPTF would have to
+be built one agency at a time. Keep in mind, each agency had its own
+culture, priorities, and political sensitivities. We had to break down
+decades of compartmentalization, the walls of the silos each of these
+organizations operated in independently. The culture of each
+organization was secrecy, and they historically kept secrets from one
+another and even viewed one another as competition. Information is
+power in the arena these agencies all operated in. The more power an
+agency has, the more funding it receives. We had to foster collaboration
+between these agencies. This was extremely challenging in a system
+where compartmentalization and need-to-know policies were the norm.
+
+One by one, I had to earn their trust and attempt to get them on board
+my Task Force.
+
+I won’t cover every twist and turn, there were too many, but I’ll
+highlight the key moments that mattered most in building the Task
+Force.
+
+My first step was to define the scope. This wasn’t about investigating
+every report of strange lights in the sky; it was about identifying and
+investigating UAP incursions that posed a potential threat to national
+security. We had to be data driven, with clear criteria for what
+constituted a credible report.
+
+The framework required a robust reporting and analysis process.
+UAP reports would come from a variety of sources: pilots, radar
+operators, satellite imagery, and even civilian observers. Each report
+had to be vetted, analyzed, and if warranted, escalated for further
+investigation. This necessitated the development of standardized
+reporting mechanisms and the integration of advanced technologies to
+sift through massive amounts of data efficiently.
+
+I knew from the start that to build the UAPTF correctly, I needed the
+right authorities. The program couldn’t succeed without a legal
+framework broad enough to operate across military, intelligence, and
+civilian domains. My role in Naval Intelligence already gave me access
+to Title 10 authorities, which cover U.S. military operations, usually
+abroad and against foreign threats. I also had Title 50 authorities, which
+govern intelligence collection and covert action, and in rare cases allow
+operations at home. That’s where Title 18 comes in, federal law
+enforcement jurisdiction inside U.S. borders and territorial waters.
+Without all three—military, intelligence, and law enforcement—we’d be
+operating with one hand tied behind our back.
+
+I needed the FBI on the Task Force. Their Title 18 authorities gave
+them reach and investigative powers the military simply didn’t have,
+especially for cases involving civilians. But wanting the bureau involved
+and actually getting them in the room were two very different things.
+The FBI doesn’t hand out partnerships to just anyone, especially on
+something as unconventional and controversial as UAP. Like the other
+agencies, the bureau operates on trust, but trust with the bureau is
+earned slowly, usually over years. No matter how many calls I made or
+meetings I requested, no matter how many other organizations had
+joined my Task Force, I couldn’t seem to get past the first layer of polite
+but immovable resistance.
+
+As I was endeavoring to secure the participation of every agency, the
+antiquated stigma baked into the word UFO kept creating hurdles for
+me. It would immediately get a giggle and undermine my meetings
+from the start. I needed to remove that hurdle. After much deliberation,
+I landed on a solution—the term unidentified aerial phenomena, or UAP.
+
+Technically it wasn’t new; the term had been used sporadically since the
+1960s, even appearing in Project Blue Book reports. But now in 2018, it
+was time to bring it into the mainstream and put the word UFO to bed.
+We had to reframe the conversation. Eventually, the meaning of UAP
+evolved to unidentified anomalous phenomena, which better emphasized
+the unknown nature of what we were encountering and acknowledged
+that UAP are transmedium, operating in space, air, and water, not just
+“flying” in the air.
+
+The shift worked. The term UAP was taken more seriously in my
+meetings, I noticed a significant tone shift, and it better reflected the
+situation we were dealing with. Before long, the term started to get into
+the culture too. It began showing up in media coverage and official
+discussions. A quick Google search today yields millions of results, proof
+that the conversation has fundamentally shifted.
+
+But rebranding alone wasn’t enough. If we were going to drag this
+topic into legitimate national and global discourse, we needed a
+deliberate public engagement strategy, something the U.S. Government
+had never meaningfully applied to UAP. For decades, poor
+communication and dismissive messaging had fueled stigma, mistrust,
+and ridicule. That had to end. If the American people were ever going
+to take this seriously, the government had to speak with clarity,
+consistency, and credibility. So I recruited the best public affairs officer
+(PAO) I knew: Captain Joe Gradisher, retired from the U.S. Navy. Joe
+had already earned a reputation across the Pentagon as the rare PAO
+who could navigate sensitive topics without slipping into bureaucratic
+nonsense. He understood both operational security and the importance
+of honest public messaging. With him on board, we finally had a
+strategic communications effort capable of countering decades of
+misinformation, incorrect media narratives, and ensuring that, when the
+time came, the truth wouldn’t be dismissed as fringe speculation. Joe’s
+involvement was a turning point. It signaled that UAP were a national
+security issue, and we were going to talk about them like one.
+
+It would take time before the FBI came around, but planting these
+seeds, reframing the narrative, building credibility, and breaking stigma
+was the groundwork.
+
+Over the next two years, I quietly built out the infrastructure and
+secured the support and participation of every intelligence agency and
+branch of the military. I selected over fifty organizations to join the
+UAPTF and then selected each organization’s representative on the Task
+Force.
+
+I knew very well that the powers in the Legacy Program would do
+everything possible behind the scenes to create hurdles for me and
+every member of the Task Force. Their powerful hidden hand always
+fought back when I made progress, and the UAPTF was the most
+significant progress I had made yet. I was proceeding with caution and
+my eyes wide open.
+
+I was told candidly through sources connected to the Legacy
+Program that they would protect their secrets at all costs, and that
+really meant at all costs. They were above the law.
+And on top of that, it would be naïve to think the NHI in control of
+UAP doesn’t have a say in the situation and the ability to push back.
+
+The foundation had been meticulously laid by our work at AAWSAP
+years prior, yet the real work, the dangerous, unyielding work of
+uncovering and confronting UAP, NHI, and the Legacy Program, was
+only just beginning.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch31">The Floodgates Open</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
+Early on, I turned my attention to naval aviation for one simple reason:
+They had the most recent encounters, outstanding sensors, and they
+were the only community consistently capturing UAP on multiple
+systems at once. If we wanted real data fast, that’s where it lived.
+
+My first stop was ONI SPEAR, my old office, where I hoped to find a
+couple of F/A-18 Hornet pilots with recent flight experience in the
+Virginia Capes Operating Area (VACAPES), which had a great deal of
+UAP activity. As luck would have it, there were two: a pilot and a WSO,
+both with firsthand experience with UAP in the VACAPES.
+
+I brought them to my office for a meeting. When we sat down at the
+conference table, it had been a couple of years since I last sat across
+from the aircrew who’d lived through the East Coast encounters of 2014
+and 2015. Those earlier events were still etched in my mind, the
+spheres with cubes inside them, the objects hovering motionless in
+hurricane-force winds, the near-midair collision that rattled an entire
+squadron. I remembered the tension in their voices back then, their
+hesitation to speak candidly about what they had seen, the frustration
+of not being believed, and the irritation of being told their sensors were
+malfunctioning when they knew damn well they weren’t.
+
+But this time, the atmosphere was different. For years, getting
+aviators to talk about UAP required pulling teeth, reassuring them their
+careers were safe, or digging around the bureaucracy to find the few
+willing to speak honestly. But now? The times were changing, these
+aviators had no hesitation to speak candidly, and I was proud to know
+that my team and I had helped force that shift.
+
+These aviators recounted brand-new incidents, objects behaving
+with the same physics-defying characteristics we’d seen years earlier. I
+listened and asked questions; every detail, every anomaly, was
+delivered with the urgency of people who had skin in the game. This
+was their airspace. Their safety. Their lives.
+
+And they were all in, ready to help however they could, ready to
+help me break the silence that had lasted far too long.
+
+I tasked them to go down to their old ready rooms at NAS Oceana,
+Virginia, and see what their aviator friends would share. I figured it
+would be some time before I heard from them. Surprisingly, they called
+me the next day.
+
+“Sir, you’re not going to believe this. I was told by the aviators here
+that this stuff is happening every day. They’re all over the place.”
+
+“Every day? Are you serious?”
+
+“Dead serious. In fact, one of the guys here saw a new one just
+today.”
+
+I was floored. They explained that pilots didn’t report the UAP they
+saw because they assumed their reports would be ignored, or they’d be
+ridiculed and made fun of because of the stigma, or worse, they’d have
+their jobs threatened and be told to shut up and forget what they saw. It
+was easier to just not say anything. When I told them about the credible
+reporting process the UAPTF was building and how we were bringing
+legitimacy to the situation, they were grateful and felt it would lead to
+much-needed change.
+
+From that point on, the UAPTF engaged with naval aviation
+constantly.
+
+My next visit was back to NAS Patuxent River, home of the F/A-18
+program office. I had not only worked in F/A-18 flight testing at Pax in
+the past but also had the prior experience of trying to house a new UAP
+program there. At Pax River, I briefed leadership and made two
+requests. First, I wanted back-end access to Boeing’s cloud storage of
+maintenance data so I could pull radar and flight logs directly from my
+desk at ONI. Second, I asked for a stash of those precious data cards to
+provide to squadrons struggling with limited resources. Both requests
+were approved on the spot, setting the stage for a groundbreaking
+collaboration.
+
+But there was a complication. Some flights used capabilities or
+systems that were part of SAPs, meaning the data was highly classified.
+Even with my clearances, I couldn’t access that information remotely
+from ONI, I had to physically travel back to Pax River each time I
+needed it. It was a logistical hurdle, but one we could manage with the
+right systems in place. Plans were already underway to get access to
+those systems at ONI, but until then, I’d make the hour-and-a-half drive
+as often as necessary. Nothing is ever easy when it comes to the
+government and classified information.
+
+The good news was the Navy was stepping up, the data was flowing,
+and we were building momentum. Extremely credible military and
+intelligence officials were coming out of the woodwork to tell me about
+their UAP encounters or knowledge of the Legacy crash retrieval and
+reverse engineering program. I learned of too many encounters to
+remember them all, but some are forever burned into my memory.
+
+I talked with a former U-2 pilot who, at the time of our talk, was a
+senior official in the Pentagon. The U-2, nicknamed the “Dragon Lady,”
+is a high-altitude reconnaissance aircraft designed during the Cold War
+to operate far above the reach of most threats. It cruises at altitudes
+around 70,000 feet, nearly twice as high as a commercial jetliner, and
+at those heights, the airspeed is typically about 495 to 529 miles per
+hour. From that vantage point, the curvature of Earth is visible, and no
+other aircraft share your airspace.
+
+He told me about a flight decades earlier when, while cruising at
+operational altitude, he noticed a perfectly spherical UAP off his left
+side, slightly below his position. It maintained its position relative to his
+aircraft for close to a full minute, matching his general course and
+nearly matching his airspeed, yet hanging just low enough to remain
+clearly visible. At that altitude, for something to keep pace with a U-2
+for that long, it would have to be moving in excess of 450 miles per
+hour in the thin stratosphere, a speed and environment that rules out
+conventional balloons and most known aircraft.
+
+He recalled feeling no immediate threat, only a deep sense of
+puzzlement. It wasn’t behaving aggressively, just keeping station,
+almost as if it were observing. Then, without warning, it was gone.
+Whether it accelerated away or simply slipped out of view, he couldn’t
+say. He never reported it to anyone. Not to his commander, no one. He
+knew the consequences for his career and decided it was better to say
+nothing.
+
+Another downright unsettling eyewitness report came from an air
+traffic controller working at a nuclear base in the U.S. This is someone I
+know very well and trust greatly.
+
+It was the midnight shift at their base, quiet, predictable, the kind of
+night where an air traffic controller keeps one eye on the windows and
+scope and the other on the clock. But then something caught her
+attention. She stood up, curiously walking to the window.
+
+Off in the distance, near the nuclear weapons storage area,
+something large and dark was hanging in the night sky. There was no
+air traffic scheduled, and nothing should have been anywhere near that
+location. She lifted her binoculars for a better look.
+
+“Holy crap. What is that? How did it get there?”
+
+She was looking at a massive, black triangular craft, at least the size
+of a football field, sitting motionless about 500 feet over one of the most
+secure facilities in the country.
+
+She called her supervisor over. He raised his own binoculars, locked
+eyes on the object, and the two of them stood there in disbelief. A
+thousand questions ran through their minds: “What do we do?” “Who
+do we call?” But before they could act, the craft made its move.
+
+It shot straight up, more than 60,000 feet, vanishing from the radar
+simply because the system couldn’t track beyond that altitude. No bank,
+no gradual climb, just a flawless vertical ascent, like a rocket headed for
+orbit. In less than a blink, a ship approximately 120 yards long was
+gone.
+
+About a minute later, it reappeared in the exact same spot, hovering
+roughly 1,000 feet above the surface. It held there for about thirty
+seconds, motionless, before instantly accelerating to over 500 miles per
+hour, streaking west without any sign of a buildup or turn.
+
+They immediately called the radar station that supported the area.
+“Did you see that?” The radar operator hesitated. “Yeah . . . but it
+moved so fast, we thought it had to be a glitch.”
+
+“It wasn’t a glitch,” she told him. “We saw it with our own eyes.”
+There was a pause on the line. “You mean . . . a UFO?”
+
+Less than an hour later, in the middle of the night, a U.S. Air Force
+Colonel in full dress blues walked into the tower cab. The door had
+been locked, but there he was, standing in front of them. No
+introduction. No explanation.
+
+He laid out NDAs on the counter and ordered them to sign. The
+phone call to the radar controllers had been on a recorded line, and he
+took the tapes with him.
+
+Later, the air traffic controllers spoke again with the radar operator.
+He said the same thing had happened on his end, everyone forced to
+sign paperwork, and all radar data that showed evidence of the UAP
+had been taken.
+
+This wasn’t standard Air Force procedure. This was the calling card
+of the Legacy Program. Their standard operating procedure, rapid
+response, physical presence, immediate silencing of witnesses, and
+removal of any and all data. These people weren’t “investigating.” They
+were covering up the truth.
+
+Whatever had been over that nuclear storage area that night, it
+wasn’t just seen by credible eyewitnesses and advanced data collection
+systems. It was instantly classified and deleted from history.
+
+Some of the most striking encounters I learned about occurred at
+Vandenberg Air Force Base on the California coast. The base is a
+cornerstone of America’s missile defense program and one of its most
+critical military installations. It’s home to the infrastructure that
+supports the national missile defense system, the shield meant to
+intercept and destroy incoming ballistic missiles, including nuclear
+weapons.
+
+In the early hours of September 15, 1964, Vandenberg Air Force
+Base was conducting a missile test. Around sixty high-speed cameras
+were positioned to record every millisecond of an Atlas D missile
+launch, not just for the Air Force, but so engineers from Boeing and
+Douglas could study the ignition in exacting detail. This missile carried
+no warhead.
+
+As the cameras rolled and the missile arced through the thin
+atmosphere at nearly 9,000 miles per hour, something unexpected
+entered the frame, a glowing object that emitted a beam of light directly
+at the warhead. The beam appeared to “touch” it, then the object darted
+upward, looping around before firing again from a different angle. It
+repeated this maneuver several times before departing, accelerating
+with velocity still unmatched by any known human technology.
+
+The beams didn’t alter the missile’s trajectory, and the missile was
+never recovered, so there was no opportunity to assess physical damage
+or residue. But based on everything I’ve seen since, one conclusion rises
+above the rest: The object was inspecting the payload. Whether it was
+scanning for nuclear material, assessing yield signatures, or simply
+cataloging the contents, the behavior looked purposeful, like a targeted
+inspection rather than an attack. Given that this was a nuclear test
+range, the most logical assumption is that the UAP was specifically
+interested in whether the payload was nuclear.
+
+Years later, on that same base, Security Forces responsible for
+overseeing the protection of high-security areas, including missile
+launch facilities, had major UAP encounters.
+
+On the morning of October 14, 2023, an Air Force Security Forces
+supervisor reported for duty. Instead of the usual routine, he was met
+with urgency. Personnel told him about a disturbing incident from just
+hours earlier: Three Boeing contractors, working near a launch pad, had
+reported an enormous, red, square-shaped object hovering silently at
+low altitude. No sound. No visible propulsion. Just a massive, unsettling
+presence directly over one of the most secure facilities in the country. It
+was a violation of U.S. nuclear airspace that no one could explain.
+
+Later that night, his patrol team radioed in with a chilling report of
+their own. They had seen a bright light approach from the ocean. At
+first, it looked like an aircraft, but as it drew closer, the light abruptly
+vanished, revealing something impossible: a massive, matte-black craft,
+rectangular in shape and nearly the size of a football field, no lights, no
+windows, and no visible means of propulsion. It was just hovering
+silently above the restricted area. It hung in the air for close to a
+minute, motionless, as though gravity had no claim on it. Then, it took
+off at thousands of miles an hour.
+
+At least five security personnel witnessed the object, all equally
+transfixed by the sight. In the days that followed, the supervisor
+personally spoke to more than a dozen additional witnesses, guards,
+technicians, and staff stationed at different points around the base. Each
+described seeing the same thing: a massive rectangular craft hovering
+over nuclear launch facilities, behaving in ways no known aircraft
+could, and taking off at thousands of miles an hour.
+
+I learned about countless UAP events like this over sensitive military
+sites, almost all of which were followed by a senior officer from AFOSI
+arriving, ordering the witnesses to sign nondisclosure agreements, and
+collecting all evidence. Phone recordings, radar tapes, and written logs
+all disappeared. Witnesses were bluntly told, “As far as you’re
+concerned, this never happened.”
+
+Most never spoke again about what they witnessed. Not to their
+spouses. Not to their friends. Not to colleagues. Just silence, exactly as
+the system intended.
+
+Thankfully, the fact that I was building a serious, whole-of-
+government investigation was enough to drag countless truths out of the
+shadows. Navy leadership and the Task Force members were now being
+briefed about so many encounters with our military, it was
+overwhelming, and the program hadn’t even been officially announced.
+
+More importantly, I was keeping Congress and their senior staff in the
+loop, sharing what we were learning in real time and briefing them
+along with eyewitnesses. For the first time, Congress was beginning to
+learn the reality of the situation.
+
+One briefing that really stands out was when I brought Lieutenant
+Ryan Graves, a naval aviator with firsthand experience encountering
+UAP, to brief the senior professional staff of the Senate Armed Services
+Committee (SASC).
+
+Ryan walked into the room with the confidence of a seasoned
+aviator. I started with a brief introduction. “This is Lieutenant Ryan
+Graves, an F/A-18 pilot who has firsthand experience with UAP. I’ll let
+him tell you his story.”
+
+Ryan nodded, his expression resolute. “Thank you, sir. Over the past
+few years, my squadron and I have encountered objects in our training
+areas, things that don’t behave like any aircraft we’ve ever seen. These
+aren’t blips on a radar. We’re talking real, tangible objects performing
+in ways that are far superior to anything in our inventory. We could not
+defend ourselves if they turned hostile.”
+
+The room leaned in, captivated and terrified. He went on to describe
+the incidents: objects with no visible means of propulsion, performing
+maneuvers that defied our current understanding of the laws of physics.
+
+“What concerns us most,” Ryan continued, “is the frequency of these
+encounters. This isn’t a one-off event, it’s happening regularly. Daily.”
+
+One of the senior staffers asked, “Lieutenant, do you believe these
+objects pose a threat to the national security of the U.S.?”
+Ryan didn’t hesitate. “Yes.” Additionally, he stressed that “if they’re
+in our training airspace, interfering with operations, they’re also a
+safety risk. Whether they’re manned or unmanned, foreign or otherwise,
+we need answers.”
+
+As he finished, the room was silent for a moment. Then, the
+questions came rapid-fire. I could see the gears turning.
+Next, I brought in the naval aviator, an F/A-18 WSO, who had
+captured the Gimbal ATFLIR UAP video. His account was equally
+compelling. “I wasn’t looking for anything unusual that day,” he began,
+“but when you see something like that on your display, moving the way
+it did, you know it’s not normal.”
+
+With each briefing, the rooms grew more crowded. Word was
+spreading, and the Senate and House were leaning in.
+After one session, Graves pulled me aside. “Sir, do you think this
+will make a difference?” I paused, choosing my words carefully. “It
+already is. You’ve got their attention, and that’s the first step. Keep
+telling your story. The truth needs to be heard.” Ryan nodded, a hint of
+relief in his expression. “I just hope it leads to real change.”
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch32">Pressure from Above</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
 
 
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch32">
+<h2 id="ch33">More Building of the Foundation</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4063,7 +5534,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch33">
+<h2 id="ch34">Setting the Trap</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4071,7 +5542,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch34">
+<h2 id="ch35">Failed Power Play</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4079,7 +5550,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch35">
+<h2 id="ch36">Contact</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4087,7 +5558,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch36">
+<h2 id="ch37">Profiling the Unknown</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4095,7 +5566,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch37">
+<h2 id="ch38">Congress Leans Further In</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4103,7 +5574,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch38">
+<h2 id="ch39">An Alarming Escalation!</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4111,7 +5582,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch39">
+<h2 id="ch40">Behind Closed Doors</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4119,7 +5590,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch40">
+<h2 id="ch41">Through the Glass</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4127,7 +5598,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch41">
+<h2 id="ch42">Into the Wild Blue</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4135,7 +5606,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch42">
+<h2 id="ch43">Unified Commands</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4143,7 +5614,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch43">
+<h2 id="ch44">Fly the Friendly Skies</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4151,7 +5622,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch44">
+<h2 id="ch45">Disinformation Rules the Day</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4159,7 +5630,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch45">
+<h2 id="ch46">Rocket City Redneck</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4167,7 +5638,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch46">
+<h2 id="ch47">Broken Arrow</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4175,7 +5646,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch47">
+<h2 id="ch48">Do Not Harm</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4183,7 +5654,14 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch48">
+<h2 id="ch49">What NASA Knows, and What They Don't Say</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch50">Eyes Only</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4191,14 +5669,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch49">5
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
-
-
-
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch50">
+<h2 id="ch51">The White House</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4206,7 +5677,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch51">
+<h2 id="ch52">Pandemic</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4214,7 +5685,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch52">
+<h2 id="ch53">Oak Ridge</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4222,7 +5693,7 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch53">
+<h2 id="ch54">First Report</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
@@ -4230,39 +5701,28 @@ policy that is in motion.
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch54">
+<h2 id="ch55">Good Ol' Boy</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
 
 
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch55">
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
-
-
-
-
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch56">
+<h2 id="ch56">The Economic Impact of Disclosure</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
 
 
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch57">
+<h2 id="ch57">It's Official</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-
 
 
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch58">
+<h2 id="ch58">Gatekeepers</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 
