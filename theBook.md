@@ -29,7 +29,7 @@ path wasn’t easy. I wish you could have seen this day.</i></cite>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h3>Awakening</h3>
 <ol style="list-style-type: none; padding-left: 1.0;">
-  <li>1. Meritorious Unit Citation</li>
+  <li>Meritorious Unit Citation</li>
   <li>2. Just a Small-Town Boy</li>
   <li>3. Anomalous Reports and the Hidden Hand</li>
   <li>4. Baghdad Station</li>
