@@ -5613,25 +5613,30 @@ understand UAP technology and reverse engineer it for application.
 Capabilities Development: turning knowledge into actionable
 countermeasures, such as sensors or technology to better detect and
 track the phenomena.
+
 When I presented this framework to senior staff members of the
 SASC and the SSCI, the response was overwhelmingly positive. In fact,
 this framework became the baseline for the legislative language that
 made its way into the NDAA, which outlined the approved DoD budget
 and would formally direct the DoD to fund and officially establish the
 UAPTF once the NDAA was signed into law.
+
 Around this time, the Defense Advanced Research Projects Agency
 (DARPA), the Air Force Research Laboratory, and even the U.S. Coast
 Guard joined the UAPTF. At this point, I also had three of the four
 military branches, but the Army wasn’t heavily involved yet.
+
 NORAD had yet to join us, but given their mission of aerospace
 warning and control for North America, they were a natural fit for a
 leading role. So why weren’t they involved? Was it stigma?
 Bureaucratic politics? A lack of resources? Risk aversion? Lawyers? The
 Legacy Program? The reality was likely all of the above.
+
 I knew from AAWSAP that NORAD maintained an “uncorrelated
 targets” database, a repository for objects they couldn’t identify. Yet my
 repeated requests to NORAD went unanswered. The silence was
 deafening, and I’d need to find another way in.
+
 I decided to reach out to the Director of Intelligence for U.S.
 Northern Command, a U.S. Air Force two-star General. I laid out the
 problem plainly, including the fact that I was regularly briefing
@@ -5642,6 +5647,7 @@ previously engaged. In any case, the door to NORAD finally cracked
 open. I established a point of contact who could cross-check their
 database against my most recent reports and would continue to do so in
 the future.
+
 Around this time, I had a meeting with senior staffers from the
 SASC, who were owning the UAP issue for that committee’s Senators. In
 that meeting, I provided the exact addresses of facilities holding
@@ -5650,24 +5656,29 @@ relayed to the Senators on the committee. Unfortunately, when these
 senior elected representatives of our government attempted to get
 access, they were denied. This enraged Senate leadership and focused
 them more.
+
 Soon after, I gave my annual briefing to the SASC Subcommittee on
 Seapower about worldwide threats to naval and maritime operations.
 This was a core requirement of my role at ONI. The format was formal
 and structured, essentially a classified hearing that was recorded, on
 cassette tapes, for the congressional record. Notably, Senators Rounds
 and Gillibrand were on the SASC at the time.
+
 I started with my prepared introductory statement, working
 systematically around the globe. It was my job to highlight the most
 pressing threats that could impact our ability to conduct naval
 operations or wage war.
+
 These sessions required precision and composure, especially given
 what came next: open questioning.
+
 For the remainder of the hour, the Senators could ask me about
 anything, from the seabed to space and everything in between. There
 were no notes allowed, just me, standing there, fielding their questions
 from memory. It was equal parts thrilling and daunting. One misstep,
 one poorly articulated response, and it could ripple across the halls of
 power.
+
 Then, one of the Senators leaned forward and asked me: “Do you
 need additional resources for the UAPTF?” Resources meant money.
 Money meant appropriations. The NDAA, which had appropriations for
@@ -5677,15 +5688,16 @@ Senator and their colleagues said they would do all they could to help
 make sure the appropriations for the UAPTF were signed into law.
 Unfortunately, despite the need for—and bipartisan support from
 Congress—funding the UAPTF, the powerful hidden hand struck again.
+
 The language that would have given the Task Force its own funding was
 left out of the final version of the NDAA that the President signed.
 Had I inched too close to making the truth known to Congress and,
 ultimately, to the public?
+
 Regardless, the need for answers, and the growing curiosity from
 both Congress and the public, was enough to keep the Task Force
 motivated to carry the mission forward, even without dedicated
 funding.
-
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
@@ -5699,9 +5711,11 @@ pragmatic, sharp, and, most important, someone who could put national
 security above politics. I’d first met him during my time at JWAC, and I
 knew he had a reputation for cutting through red tape when it
 mattered.
+
 We both knew elements of the Air Force were deeply involved in the
 Legacy Program, but we talked around it and focused on how he could
 help the UAPTF.
+
 During one of our calls, I brought up a question that had been
 nagging at me. The Air Force’s F-22 Raptor’s radar is one of the most
 advanced in the world, capable of picking up even the smallest
@@ -5709,6 +5723,7 @@ anomalies. “So,” I asked, “why aren’t your Raptors seeing the same UAP
 the Navy’s Hornets are seeing?” There was a pause on the line before he
 finally responded, “Jay, they are. But we’ve been calling them
 balloons.”
+
 Balloons! I did my best to keep it cool, to hold back my anger. The
 UAP were 100 percent not balloons. He knew that, and I knew that. I
 knew his admission was intended to help me, and he wasn’t responsible
@@ -5717,26 +5732,33 @@ awareness of the Air Force’s deeply hidden involvement with the Legacy
 Program and its cover-up of the truth, but make no mistake, the
 powerful hidden hand is in complete control of the Air Force’s handling
 of the UAP issue.
+
 In another effort to help, the Deputy did make a couple of invaluable
 introductions. One was to the 84th Radar Evaluation Squadron. I’d
 never heard of them before, but it didn’t take long to realize they were
 the real deal.
+
 Their mission, evaluating and analyzing radar surveillance and air
 defense systems for the U.S., put them in a perfect position to assist
 with UAP analysis. After my first conversation with their team, I knew
 they’d be critical partners, and more importantly, they wanted to help.
 The second introduction was to the 1st Fighter Wing, the legendary
 unit at Langley responsible for maintaining combat-ready F-22 Raptors.
+
 This is the action arm of NORAD. These aircraft, sitting armed on alert,
 could be scrambled at a moment’s notice to intercept unidentified
 aircraft or respond to potential threats. When I finally had the chance to
 brief the Wing Commander, I didn’t waste any time.
+
 “Have your aircraft ever launched to investigate UAP?”
+
 “No,” he said flatly, “never in my experience.”
+
 Is it possible they’d truly never encountered one during an alert . . .
 or was that simply the answer he was expected, or instructed, to give? I
 found it hard to believe that the Navy was seeing UAP every day and
 the Air Force, with more advanced radar systems, wasn’t seeing any.
+
 One of our most intriguing operating theories around this time was
 that the warp bubble around UAP might be generating plasma. If true, it
 could explain some of the anomalies we were observing. But theories
@@ -5750,6 +5772,7 @@ density, velocity, and spatial distribution by analyzing how radio waves
 interacted with ionized particles. On top of that, the P-3 carried an
 array of advanced sensors, including high-resolution electro-optical and
 infrared (EO/IR) cameras.
+
 Now came the hard part: getting the P-3, call sign WARLOCK, close
 enough to a UAP to gather actionable data. Thinking back to my plans
 for Interloper, I arranged for sixteen flight hours, tasking WARLOCK
@@ -5760,15 +5783,19 @@ the East Coast Navy air traffic control center known as Giant Killer and
 every Hornet squadron operating in the area. The instructions were
 simple: If you spot a UAP, contact WARLOCK immediately on the
 provided frequency.
+
 The P-3’s radar was mounted in the bomb bay and had to be
 physically lowered into position to collect data, a maneuver requiring
 precise timing and proximity to the target.
+
 The first day of the mission, my anticipation was electric. This could
 finally be the breakthrough we needed, a chance to capture high-fidelity
 imagery, video, or radar data to bolster our analysis. As WARLOCK took
 off from NAS Patuxent River and made its way to the operational area, I
 held my breath, waiting for any sign of success.
+
 Then, it happened.
+
 Midway through their patrol, the pilot spotted a UAP: a sphere
 approximately 6 feet in diameter hovering at their ten o’clock. The
 object moved with purpose, unbothered by the high winds at 20,000
@@ -5776,6 +5803,7 @@ feet. The crew sprang into action, dropping the radar into position and
 preparing the cameras for a closer look. But just as quickly as it had
 appeared, the UAP darted out of sight, slipping below the P-3’s line of
 vision.
+
 Undeterred, WARLOCK’s crew executed a search pattern, their high-
 definition cameras sweeping the skies. For two agonizing hours, they
 circled the area, scanning and recalibrating, but the UAP was gone. The
@@ -5783,6 +5811,7 @@ P-3, though highly advanced, lacked the air-to-air radar capabilities of a
 fighter, making the search even more challenging. The crew did
 everything right, they reported back with meticulous detail, but the
 elusive target had vanished without a trace.
+
 Over the coming weeks, WARLOCK flew several more missions, but
 there was always some logistical issue that created a hurdle, and I did
 not have the ability to exclusively keep WARLOCK on my mission until
@@ -5795,6 +5824,7 @@ coordination to be effective. Again, nothing is easy when it comes to
 government, especially when the Legacy Program wants to stand in
 your way. What I needed was real-time queuing, a way to rapidly direct
 these capabilities to a specific location the moment a UAP was detected.
+
 To address this, I worked with key partners within the IC, NORAD,
 and the air traffic controllers at Giant Killer. Together, we developed a
 simple but effective system. Whenever an aircrew spotted a UAP,
@@ -5803,6 +5833,7 @@ attention, they would call Giant Killer with the object’s location. Giant
 Killer, in turn, would immediately relay that information to a dedicated
 phone line, triggering our collection systems to focus on the specified
 area.
+
 Weeks later, I visited Giant Killer in person to confirm that the
 process was working as intended. Standing in their operations center, I
 watched as they walked me through their protocols, step-by-step. The
@@ -5810,6 +5841,7 @@ notification was happening, just as we’d planned. For the first time, we
 had a coordinated effort that tied together operational aircrew, air
 traffic control, and some of the most advanced surveillance capabilities
 in the world. It felt like progress, and it was long overdue.
+
 The National Reconnaissance Office (NRO) proved to be an
 invaluable partner to the UAPTF at this time. While I can’t delve into
 the specifics of their contributions due to classification, their public-
@@ -5819,14 +5851,17 @@ satellites, enabling a broad spectrum of intelligence collection methods,
 including imagery intelligence, signals intelligence, and measurement
 and signature intelligence. These capabilities are essential for global
 monitoring.
+
 Reports were coming in faster, cleaner, and with better
 corroboration than ever before. National systems were confirming what
 we were seeing in the skies.
+
 We were finally building processes that worked, connecting
 operators, analysts, and systems in a way that forced the government to
 take the mission seriously. But for all our progress, the UAP were still
 eluding our sensors, slipping through the net as if they knew exactly
 where its holes were.
+
 Even so, the evidence was undeniable and mounting.
 Interloper 2.0, the WARLOCK missions, confirmed for us that
 nuclear signatures do indeed attract UAP and can be used as bait to
@@ -5844,6 +5879,7 @@ When the Senate Select Committee on Intelligence (SSCI) asked for an
 update, I headed to the Hill to brief Senators Warner, Rubio, Rounds,
 Angus King, Tom Cotton, and several senior staff members from the
 intelligence committee. The briefing went exceptionally well.
+
 Within hours, someone from the committee tipped off CNN, which
 reported on it, quoting Senator Warner, who stressed the seriousness of
 the issue. Politico also ran a story featuring comments from Senator
@@ -5853,6 +5889,7 @@ brief-to-media leak, but this has to be a contender.
 Nothing leaked was classified, and this level of coverage could spark
 even more high-level engagement, which was exactly what we needed,
 but a leak is ultimately a leak.
+
 The next morning, June 20, 2019, I received a call from the
 OUSD(I&S). The voice on the other end belonged to someone I’ll call
 Arnold Rimmer. He was furious. I didn’t report to him, but he reported
@@ -5862,18 +5899,21 @@ Rimmer said, “We’re angry about that story in Politico,” tone
 dripping with indignation. “In order to teach Congress a lesson, the
 Department”—he meant the DoD—“will not be briefing Congress about
 UAP for a while.”
+
 I couldn’t believe what I was hearing. Teach Congress a lesson? Who
 was being punished here, the elected officials tasked with oversight, or
 the American public, who deserved answers? I made no attempt to hide
 my irritation. “I’ll still be briefing Congress,” I said bluntly.
 “Jay,” he shot back, “you’re part of the Department, and the
 Department won’t be briefing Congress.”
+
 “I don’t work for you,” I said, cutting him off. “My paycheck comes
 from the DNI.” I know it’s confusing, but for context, ONI is technically
 part of the IC. On paper, we had ties to the Navy, but I ultimately
 answered to the DNI, not the DoD. That made us immune to the kind of
 political pressure OUSD(I&S) liked to throw around, and I wasn’t about
 to let them derail our progress.
+
 I strongly believe OUSD(I&S)’s attempt to block me from briefing
 Congress was really them running interference for the Legacy Program.
 As the saying goes, when you’re over the target, that’s when you take
@@ -5889,6 +5929,7 @@ learned had left them unable to sleep. “Welcome to the club,” I said.
 Knowing that certain elements of the Air Force were deeply involved in
 the Legacy Program and entrenched in their worldviews, I decided to
 take a new approach at piercing their veil.
+
 I’d target the Air Force’s most elite training grounds, where the
 future senior leaders and decision-makers were still in the formative
 stages of their careers. If I could shape their understanding of UAP now,
@@ -5897,6 +5938,7 @@ them, I could build trust and quietly seed a new generation of leaders
 who saw the issue for what it really was. These same people could
 become key points of contact for reporting UAP encounters back to the
 Task Force and grow into powerful allies in the long term.
+
 In late June 2019, that strategy took me to Nellis Air Force Base,
 near Las Vegas, Nevada, a cornerstone of U.S. Air Force tactical
 aviation. Nellis is more than just an air base, it’s the nerve center for
@@ -5905,14 +5947,17 @@ legendary Air Force Weapons School, the Air Force’s equivalent to the
 Navy’s TOPGUN. This was hallowed ground, a place where the sharpest
 minds and the most skilled pilots gathered to push the limits of what
 was possible in air combat.
+
 These weren’t just any pilots or officers; they were the best of the
 best, handpicked for their expertise and ability to think strategically
 under immense pressure. Graduates from this PhD program of air
 combat would go on to become leaders and tacticians in squadrons
 across the globe.
+
 While I briefed these future leaders on UAP, the room’s atmosphere
 shifted as I showed them that this is a real matter of safety and national
 security.
+
 What struck me, as it often did in these environments, was the
 response at the end of the brief. There’s always a moment of hesitation,
 a pause, and then it comes, a pilot stands up and starts to share their
@@ -5921,77 +5966,101 @@ everyone, sometimes it’s whispered in private. Nellis was no different.
 By the end of my time there, I had new cases to add to the database,
 and even more importantly, I forged relationships with senior aircrew
 who would become crucial allies in the years to come.
+
 I also learned about significant UAP events at the base, including
 one that occurred on the test and training range where a UAP was
 caught on film shadowing an A-10 Thunderbolt II.
+
 One of the most interesting conversations happened with a test pilot
 assigned to the base. The test pilot’s office was tucked away in one of
 the quieter corners. When I stepped inside, the cool air was a welcome
 relief from the relentless desert heat outside.
+
 He was sitting behind his desk, his flight suit still on, though the top
 was unzipped, and his sleeves were rolled up. A stack of reports sat next
 to a half-empty cup of coffee. He looked up as I entered. “Jay, glad you
 could come by.”
+
 I closed the door behind me, sensing immediately that this wasn’t a
 casual conversation. His reputation preceded him, one of the best test
 pilots in the Air Force with almost two decades of experience and a
 demeanor that could steady even the most chaotic situations. But today,
 there was an edge to him. He seemed distracted, almost unsettled.
 “What’s going on?” I asked, sitting across from him.
+
 He leaned back, rubbing the bridge of his nose before looking
 straight at me. “You’re the guy to talk to about the weird stuff, right?”
 I raised an eyebrow. “Depends on the kind of weird.”
+
 He smirked faintly, then leaned forward, resting his elbows on the
 desk. “This happened a couple years ago. I was on a test flight out at
 Edwards.” Edwards Air Force Base, sprawling across the high desert of
 Southern California, is a premier flight test center for the U.S. military,
 where cutting-edge aircraft and technologies are pushed to their limits.
 “Edwards?” I said, intrigued. “Go on.”
+
 “Southern part of the range,” he began. “Clear skies, I was flying an
 F-15. My wingman was flying off my right side. Everything was normal,
 until it wasn’t.”
+
 “What do you mean?”
+
 He hesitated, then said, “We saw something. A . . . cube. A massive,
 dark cube just hanging in the air.”
+
 “A cube?” I repeated, my mind racing. Although we had the report
 of the cube within a sphere, just seeing a cube was new to me. “What
 kind of cube? Could it have been a balloon?”
+
 He shook his head firmly. “No. This thing was solid, Jay. It was big,
 a couple stories tall. Dark, almost matte black, like it absorbed light
 instead of reflecting it. And it wasn’t moving. It just . . . sat there,
 defying the wind, defying everything.”
+
 I could feel a chill creep up my spine. “What did you do?”
+
 “What do you think?” he said, cracking a humorless smile. “We got
 closer. But here’s the thing, it didn’t care. No reaction to us. No heat
 signature. No radar return. Nothing. It wasn’t emitting anything. It was
 just . . . there.”
+
 “And your wingman saw it too?” I asked.
+
 He nodded. “Oh yeah. We were both locked on it. Circling it, trying
 to figure it out. But there was this . . . feeling. Like it was watching us.
 Not in a hostile way, but enough to make the hair on the back of my
 neck stand up.”
+
 “Did you engage?” I asked, half expecting the answer.
+
 He shook his head. “Instinct said no. I don’t spook easy, Jay, but
 something about it felt . . . wrong. Like it wasn’t playing by our rules,
 you know?”
+
 I nodded slowly. “What happened next?”
+
 “The cube stayed right where it was,” he said, his voice steady but
 tinged with unease. “We circled it, studied it, and eventually had to
 leave it behind because we were low on fuel. It didn’t move, didn’t
 react, just hung there, defying everything we know about flight.” The
 room fell silent as I processed what he’d just told me.
+
 Edwards Air Force Base was no stranger to cutting-edge technology,
 but this? This was something else entirely. And this wasn’t just some
 rookie pilot overreacting. This was a seasoned pilot who’d seen it all,
 and he was rattled.
+
 “Did you report it?” I asked finally.
+
 “Of course,” he said. “The debrief team took notes, asked questions,
 but you know how it goes. They filed it away somewhere and told us to
 move on. But I thought you should know. Whatever that thing was, it
 wasn’t from here.”
+
 I stayed a little longer, asking questions and taking notes, but as I
 left his office, I couldn’t shake the image of that cube, silent, motionless,
 defying logic.
+
 While I was in Las Vegas, I stopped by Senator Harry Reid’s office at
 the Bellagio hotel. I took the opportunity to catch him up on everything
 that had happened since 2015: the events off the East Coast, the
@@ -6001,11 +6070,13 @@ Before I left, I mentioned the members of Congress and staff who had
 been especially supportive. True to form, he said he’d send them
 personal notes of thanks, a small gesture, but one that carried
 significant weight.
+
 While I was still in the area, I visited Groom Lake, or as the world
 knows it, Area 51, and took the opportunity to brief trusted colleagues
 on the latest developments. Due to security constraints, I’ll leave it at
 that, but suffice it to say, the conversations were productive and
 informative for all of us.
+
 Around this time, I learned of a major historical UAP encounter and
 contact event. That’s right—contact. I was informed by multiple senior
 sources that this major event in human history occurred in 1964 and in
@@ -6013,6 +6084,7 @@ secrecy at Holloman Air Force Base in New Mexico. Three UAP
 approached the base and one landed on the tarmac. A non-human being
 deboarded the craft that landed and interacted with Air Force and CIA
 officials.
+
 I asked the obvious questions, each source knew only that the event
 had happened and been covered up, but not what was communicated.
 Only the CIA gatekeeper for the Legacy Program and the gatekeeper
@@ -6031,23 +6103,28 @@ could not be found. When I confided in Hal Puthoff and Eric Davis
 about this, they informed me that President George H. W. Bush had told
 them about the Holloman Air Force Base contact event in a private
 meeting around 2003, during his son, George W. Bush’s, presidency.
+
 When H.W. Bush became the Director of the CIA during the Ford
 administration, he did not get briefed on the Legacy UAP crash retrieval
 and reverse engineering program, or contact events, but he found out
 some of the basic facts. When he became President, he pursued more of
 the truth but was told he did not have a need-to-know.
+
 That’s right, the President of the U.S., who had also served as the
 Director of the CIA and as Vice President of the U.S. under President
 Reagan, was not given access to the truth and told he did not have a
 need to know it.
+
 Around this time, I also learned there had been contact events at
 other military bases.
+
 Not long after my Nevada trip, something happened that shook me
 to my core. A friend of mine, someone I had known and trusted for
 years, pulled me into his office. He told me he had heard whispers
 about my meetings in Nevada and, more importantly, the growing
 tensions surrounding my involvement with the UAP issue. His
 expression was grave; this wasn’t the usual banter we shared.
+
 “Jay,” he said, his voice low and deliberate, “you need to be careful.
 You’re really poking a hornet’s nest here. You don’t want to get stung.”
 This wasn’t idle advice, and he wasn’t talking about losing my job.
@@ -6060,23 +6137,29 @@ What you’re trying to do. You know what I mean. These people don’t
 play games, Jay. They’ve done worse than threaten people to keep their
 secrets, and they’ll do it again. If you’re not going to drop it, at least . . .
 tread lightly.”
+
 I felt an almost tangible sense of danger. These weren’t the kind of
 veiled threats you brush off as paranoia. It was a significant escalation
 from warnings I had been given in the past. This was coming from a
 friend, someone very senior who knew the players, someone who had
 seen what they were capable of. Someone who had been told to have
 this conversation with me.
+
 My life was at risk.
+
 “Thanks for the heads-up,” I said, my voice steady despite the pit
 forming in my stomach. “But I’m not backing off.”
+
 He nodded slowly, a mixture of disappointment and understanding
 in his eyes, as if he were both respecting my resolve and fearing for it.
 “Just know what you’re walking into. They’ll come at you from angles
 you won’t see coming. Be ready.”
+
 It wasn’t fear I felt, though, it was anger. Anger at the idea that
 information this critical, this transformative, could be buried under old-
 school, gangster-style threats and intimidation. But I also knew he was
 right. I needed to be very careful.
+
 Over the decades, UAP witnesses reported federal agents showing up
 at their homes, warning them they could “vanish” or see their families
 harmed if they spoke. Military personnel were told they’d lose their
@@ -6085,6 +6168,7 @@ were forced to sign NDAs under threat of espionage charges and told
 the Atomic Energy Act laws could be used to sentence them to death.
 The Legacy Program thought they were above the law because their
 tactics have worked for so long.
+
 But as far I was concerned, the hornets’ nest that got poked was me,
 and no one is above the law.
 
@@ -6105,6 +6189,7 @@ world so different from mine that she saw angles I would have
 completely missed. I worked to bring her on board through a joint duty
 assignment, and when the paperwork finally cleared, I knew we’d
 landed a game changer.
+
 Danielle’s network was vast, filled with experts I didn’t even know
 we needed. And through those connections, I finally got the break I’d
 been chasing for months: a briefing at FBI headquarters. This was my
@@ -6117,22 +6202,26 @@ military would never interact with: fishermen at sea, ranchers in remote
 areas, amateur astronomers scanning the skies from their backyards.
 These witnesses were well outside military reporting channels but
 squarely within the FBI’s reach.
+
 I laid out the problem plainly: If the bureau’s local field offices could
 respond to these incidents with the same rigor they brought to major
 criminal investigations, we could capture and preserve data that might
 otherwise be lost forever.
+
 The pitch landed. FBI leadership agreed to assign a senior
 Supervisory Special Agent to my Task Force, someone who could
 coordinate with field offices nationwide and ensure follow-up on
 civilian reports. It was a major win for my mission. We now had the
 bureau as an official partner, and with them came an entirely new set of
 capabilities.
+
 Soon after, the FBI’s Behavioral Analysis Unit (BAU) joined our
 mission. At first glance, it seemed like an odd fit; these were the
 profilers you called for serial killers, not UAP. But their value became
 obvious almost immediately. The BAU agents weren’t there to hunt
 criminals; they were there to tackle the most unpredictable variable in
 any UAP encounter: the human being at the center of it.
+
 When we walked them through our existing case files, they began
 pointing out psychological patterns, stress cues, linguistic tells, and
 memory-distortion markers that changed how we assessed credibility. In
@@ -6143,12 +6232,14 @@ perceptual narrowing caused by task saturation—meaning both pilots
 were likely telling the truth based on what each of them actually
 experienced in the cockpit. That kept us from discarding a report that
 turned out to be one of the most important we had.
+
 In another instance, a witness insisted a UAP was “aggressively
 pursuing” him. The BAU unpacked his stress response, trauma history,
 and the environmental context, showing that while the sighting itself
 was valid, his belief that it was chasing him was a fear-based
 interpretation, not a fact. That distinction helped us separate the event
 from the emotion and kept our analysis grounded.
+
 Their ability to detect patterns in testimony helped us identify
 consistencies we might have overlooked: how pilots describe
 acceleration, how they describe objects, how trained observers react
@@ -6158,6 +6249,7 @@ trigger defensiveness or embarrassment. They coached us through
 witness-engagement strategies and even advised us on crisis
 communication, preparing us to communicate the Task Force’s findings,
 especially to the public.
+
 One BAU member said something that has stayed with me ever
 since: “It’s not just about what people saw. It’s about how they felt
 when they saw it, and how that feeling rewrites the memory.” That
@@ -6180,10 +6272,13 @@ precise, thorough, and neutral. Having them on board wasn’t just a
 boost to the credibility of the effort, it was yet another signal that UAP
 were being taken seriously at the highest levels, and that I had gained
 the trust and confidence of Congress.
+
 Our first meeting with CRS was more than I could have hoped for.
+
 They arrived with two UAP videos in hand, both of which I was already
 familiar with: the DHS Aguadilla, Puerto Rico, UAP event and the
 Chilean Air Force UAP incident.
+
 The Aguadilla incident, captured on April 25, 2013, near Rafael
 Hernández Airport in Puerto Rico, was stunning. A U.S. Customs and
 Border Protection aircraft, while preparing for takeoff, delayed its
@@ -6195,6 +6290,7 @@ transition between air and water without slowing down, without a
 splash, without visible propulsion or loss of velocity. This was a
 technology that was frictionless, that was not impacted by the
 environment it traveled through.
+
 The second case, involving the Chilean Air Force, was no less
 baffling. On November 11, 2014, a helicopter crew flying along the
 coast west of Santiago spotted an object through their infrared camera.
@@ -6206,18 +6302,24 @@ silent. After a thorough analysis by the Committee for the Study of
 Anomalous Aerial Phenomena, Chile’s official government agency for
 investigating such phenomena, the incident was classified as
 “unidentified.”
+
 My meeting with CRS went well, and by the time they left, they
 were not only well-informed of the situation but ready to assist
 whenever I needed their expertise.
+
 Not long after this meeting, my phone rang with a surprising caller:
 NASA!
+
 “Hi, Jay,” a voice said. “This is Rebecca from NASA. I just wanted to
 let you know, we’re on your team.”
+
 I blinked. “You are?” I asked.
+
 “Yes,” she said matter-of-factly. “The congressional committees told
 us you’ve been briefing them. We can’t let the answer be ‘no’ when they
 ask if NASA is involved. So we’re on your team.” Rebecca worked with
 NASA’s Office of Legislative Affairs.
+
 Not long after, I went to NASA headquarters to brief them and met
 with Mike Gold, NASA’s Associate Administrator for Space Policy and
 Partnerships. Mike had also served as Associate Administrator for the
@@ -6229,6 +6331,7 @@ program and several others. Mike joined the Task Force as NASA’s rep
 and really got NASA to go above and beyond, offering me
 unprecedented access to returning astronauts and other unique
 capabilities, which were very eye-opening.
+
 There is a lot of evidence of UAP in NASA’s archives that has never
 seen the light of day. And while I can’t provide the specific examples I
 am aware of, I can say this with certainty: The evidence NASA has
@@ -6245,6 +6348,7 @@ UAP activity, real and immediate, was escalating faster than we’d seen
 yet. Multiple active military witnesses, radar confirmations, and other
 classified data confirmed UAP were operating dangerously close to our
 naval assets, including our nuclear assets.
+
 The intensity and frequency left no room for delay. This wasn’t the
 kind of situation you could analyze at leisure. It demanded swift,
 decisive action. There was no telling what we were dealing with, but
@@ -6307,6 +6411,7 @@ which our ONI analytics team stepped in to enhance capabilities,
 notably developing an innovative data processing technique that
 enabled the visualization of radar tracks from an overhead perspective,
 akin to a bird’s-eye view.
+
 We had numerous UAP tracked by multiple independent radar
 systems operating in different frequency bands. This matters because
 different radars use different wavelengths of radio energy, some
@@ -6316,6 +6421,7 @@ When separate radar systems, each using its own frequency band and
 technology, detect the same object in the same place at the same time,
 it’s one of the strongest ways to rule out sensor error or false returns. In
 this case, the corroboration was rock-solid.
+
 We also had several videos from the Ship’s Nautical or Otherwise
 Photographic Interpretation and Examination (SNOOPIE) team. They’re
 a designated group on the ship tasked with photographing and
@@ -6324,20 +6430,24 @@ include other vessels, aircraft, or phenomena encountered at sea. The
 data collected by SNOOPIE teams is used for analysis, enhancing
 situational awareness, and providing a visual record for further
 exploitation and interpretation by the IC.
+
 By design, this footage is also unclassified, which enables quick
 dissemination when needed. This footage eventually ended up with the
 media. I was surprised it took as long as it did. The two UAP caught on
 camera that garnered media attention were a triangle- or pyramid-
 shaped UAP and a spherical UAP that appeared to drop seamlessly into
 the water.
+
 The triangles or pyramids were captured by the SNOOPIE team
 aboard USS Russell (DDG-59), part of Destroyer Squadron 23 supporting
 CSG 9. The spherical object was captured by USS Omaha (LCS-12), an
 Independence-class Littoral Combat Ship via their Sea Star SAFIRE EO/
 IR system.
+
 As soon as I got the videos, I made my normal rounds to all the
 security managers to rule out the idea of these UAP being classified
 programs.
+
 After looking at every explanation imaginable, we concluded that
 everything caught on radar and on camera was in fact real-deal UAP.
 
@@ -6350,6 +6460,7 @@ On the heels of this event, I was summoned back to the Pentagon for a
 briefing with Dr. Michael Griffin, the Under Secretary of Defense for
 Research and Engineering. Griffin was a senior official with deep roots
 in the scientific and intelligence communities.
+
 His role was pivotal, shaping the technological strategy that would
 ensure the U.S. military stayed ahead of its adversaries. Overseeing
 everything from cutting-edge R&D to rapid prototyping, his position
@@ -6357,6 +6468,7 @@ demanded both visionary leadership and the ability to cut through
 bureaucratic red tape. Adding to his impressive résumé was his time as
 Administrator of NASA, and his credentials as a scientist and engineer
 only underscored the weight of this meeting.
+
 As I prepared for the meeting, I couldn’t help but wonder: Had the
 surge of activity caught the attention of those who knew more than they
 let on? Griffin was known for his no-nonsense demeanor and razor-
@@ -6368,26 +6480,34 @@ Porter, whose résumé read like a greatest-hits list of advanced research
 organizations: the Missile Defense Agency, DARPA, the Intelligence
 Advanced Research Projects Activity, In-Q-Tel, and Teledyne
 Technologies.
+
 But what really caught my eye was a detail I’d uncovered in her
 biography before the meeting; her PhD advisor at Stanford was Dr.
 Peter Sturrock, a well-known UFO researcher. I walked in hoping she’d
 be open-minded, curious to see if the connection might lead to an
 unexpectedly candid conversation.
+
 I placed a paper copy of my briefing slides in front of them. I walked
 them through our findings, laying out the data, the patterns, and what
 they might mean. Dr. Griffin leaned forward, sharp and engaged, firing
 off pointed questions. Each answer seemed to spark another, like he was
 trying to assemble a puzzle of a picture he wasn’t sure he wanted to see.
+
 Dr. Porter was the opposite. She sat perfectly still, head in her
 hands, eyes locked at my slides on the table. She didn’t ask a single
 question, didn’t meet my eyes once. No expression, no reaction, just
 silence.
+
 Finally, I reached the end of my presentation and asked if there were
 any further questions. Dr. Griffin leaned back, arms crossed, and let out
 a long breath.
+
 “I don’t understand any of this,” he said.
+
 My heart sank. Had I missed the mark? Was my briefing unclear?
+
 “Did I not explain it well enough, sir?”
+
 “No,” he replied, shaking his head. “The briefing was excellent.
 What I don’t understand is how we got here. How did this”—he
 gestured to the slides—“get ignored for so long?”
@@ -6395,9 +6515,11 @@ It was a rare moment of vulnerability from someone in his position. I
 explained the powerful hidden hand and agenda of the Legacy Program
 and the impact of the stigma they created. He nodded, but his furrowed
 brow didn’t relax.
+
 The room fell silent. Dr. Porter finally looked up, but she didn’t say a
 word. Her mind was focused on something she wasn’t sharing. I felt she
 already knew everything and more.
+
 As I gathered my materials and left the room, I couldn’t shake an
 uneasy feeling. Had I convinced them this was more serious than they
 realized? Did one, or both, of them know far more than I did? Were
@@ -6413,12 +6535,14 @@ for a reason, a reason that had not been explained to me.
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 The activity at my house continued.
+
 Lights switched on and off by themselves. Footsteps paced up and
 down stairs and along the deck outside. Voices whispered from
 nowhere, sometimes clear enough to make out words, other times little
 more than muffled murmurs. Orbs would glide through walls and
 windows like they owned the place, sometimes pausing long enough to
 make their presence felt before drifting away.
+
 One evening, Ze’eva, Michele, and Jonny were in the downstairs den
 when they were hit with a sudden, inexplicable wave of fear, no reason,
 no trigger. Ze’eva snapped to full alert, hackles raised, growling at the
@@ -6427,12 +6551,14 @@ ground. The moment it was noticed, it slipped away into the dark. The
 fear didn’t leave with it. Instead, it lingered, seeping into the room and
 settling in like an unwanted guest, finally giving way to splitting
 headaches that lasted hours.
+
 Another time, Michele was in the downstairs den with Jonny and
 Chris, the late afternoon light spilling in through the glass patio door.
 Out of the corner of her eye, she caught a flicker. At first, it looked like
 nothing more than a stray glint, the kind sunlight sometimes throws
 across glass. But then it blinked again. And again. A sharp, deliberate
 flash, like a lone LED winking in the backyard.
+
 She walked toward the patio door when another light appeared
 beside it. Then another. Within seconds, the backyard beyond the glass
 was alive with them, dozens, then hundreds, each one blinking as if on
@@ -6440,26 +6566,35 @@ some silent, unknowable signal. Chris took one look and said “nope,”
 quickly going upstairs. At that point in his life, he chose to ignore these
 events. He wanted nothing to do with any of it. I felt terrible for
 bringing it into his life, into any of their lives.
+
 When Michele spoke to Jonny, now standing beside her, the lights
 seemed to respond. Silence brought a synchronized flash of white.
 Calling out a color—red, green, blue—led to them shifting obediently.
 The precision was mesmerizing . . .
+
 Then the playfulness changed.
+
 All at once, the lights turned gold, bleeding together until they
 became a single glowing mass hanging just beyond the patio. The
 surface shimmered like molten metal, a black void forming in its center.
+
 From that void, something stepped out. It was a tall, thin humanoid
 figure that appeared as a dark, defined silhouette with long arms. Was
 the light I had seen that morning a similar portal?
+
 The being began to walk rapidly toward Jonny and Michele.
+
 Michele’s heart hammered in her ears as she kept her eyes locked on the
 figure as it approached the door.
 And then it was gone.
+
 The being and the golden light dissipated, leaving only a faint heat-
 haze shimmer beyond the glass.
+
 Earlier that day, Ze’eva had been barking wildly at something
 unseen. But now, as if the encounter had never happened, she was lying
 sprawled on the rug in the den, calm, asleep.
+
 After this, all of us would see portals open in the backyard at
 random times, but always in the same spot. They would always start as
 a smaller orb floating, then swell to at least 7 or 8 feet in diameter,
@@ -6477,19 +6612,23 @@ safe.
 
 Out of the blue, I got the opportunity to meet with a senior officer at
 Wright-Patterson Air Force Base in Ohio.
+
 During my visit, I met with the Air Force Materiel Command’s
 Director of Operations, a Brigadier General and career test pilot. His
 role was overseeing the development and testing of black programs.
+
 I laid it all out for him: the safety and security concerns, the
 unexplained capabilities we were observing, the urgency of collecting
 better data, and why we needed the Air Force on board. He listened
 intently and then agreed, directing his team to have all test flight pilots
 under his command follow the Range Fouler process I had developed
 for reporting UAP.
+
 I left Wright-Patterson feeling like maybe the Air Force was finally
 cracking the door open for me, but that didn’t last long.
 Back in the Air Force hallway of the Pentagon’s E-Ring, in the offices
 of the Secretary of the Air Force, I had a much different experience.
+
 John Watson and I went to brief the then Under Secretary of the Air
 Force, Matt Donovan. We walked into his office and all sat down. The
 Under Secretary sat at the head of the table. Across from me was the
@@ -6502,6 +6641,7 @@ Before I even started the briefing, the Under Secretary sat back in his
 seat and said, “You know, Jay, the Air Force looked into this topic in
 the fifties and sixties and determined there was nothing to it, didn’t you
 learn anything from that?”
+
 I’m thinking to myself, “What!?” I responded rather
 unprofessionally, but I had to say it. “Yes, sir, I learned not to call UAP
 swamp gas and weather balloons.” Swamp gas and weather balloons was
@@ -6518,6 +6658,7 @@ referred to it as belonging to “the others,” but in this meeting he stayed
 silent. I couldn’t believe it, but I respectfully didn’t out him in front of
 his boss. As usual, I was on my own, so I quickly said, “Can we get into
 the briefing?” . . . and that we did.
+
 I went through the briefing, but it fell on deaf ears. The Vice Chief
 and A-3 sat stone-faced, offering nothing: no clarifying questions, no
 follow-ups, not even the polite nods senior leaders usually give when
@@ -6526,11 +6667,14 @@ not even trying to hide it. Their expressions were fixed somewhere
 between boredom and annoyance, as if they were enduring a briefing
 they had already decided didn’t matter. The silence wasn’t passive; it
 was deliberate.
+
 And in this world, silence speaks volumes.
+
 Their posture, their disinterest, the way they avoided eye contact . . .
 it all sent the same message: The Air Force had no intention of stepping
 outside the narrative shaped by the Legacy Program. No help. No
 information. No partnership.
+
 This wasn’t just another closed door, this was the top of the Air
 Force declaring, without saying a word, that they would not be helping
 the UAPTF.
@@ -6547,19 +6691,23 @@ or functional mission. While the military services—Army, Navy, Air
 Force, Marine Corps, and Space Force—organize, train, and equip
 forces, it is the CCMDs that employ those forces in day-to-day
 operations and wartime missions.
+
 They report directly to the SECDEF and the President, not to the
 service chiefs, giving them broad authority to plan and execute
 operations across the globe. These commands are the ultimate
 consumers of intelligence and operational reporting. If we wanted the
 UAPTF to be effective, I had to bring the CCMDs into the conversation.
+
 For two days straight, I briefed every single CCMD via secure video
 teleconference. The logistics alone were a feat. I left it to each command
 to gather the right people in the room, which resulted in a fascinating
 mix of operators, analysts, and support personnel. Some were skeptical,
 others intrigued, a few were downright stone-faced.
+
 Two of the CCMDs warranted more than a virtual briefing. U.S.
 Space Command (USSPACECOM) and USSTRATCOM sat at the heart of
 the national security equities most directly tied to the UAP mission set.
+
 Both commands had global responsibilities, sophisticated sensor
 networks, and intelligence architectures that could be leveraged for
 collection and analysis. For these reasons, John Watson and I made the
@@ -6567,11 +6715,13 @@ trips in person, sitting down with their senior intelligence and
 operations leaders to build trust, address classified nuances, and secure
 buy-in for integrating UAP reporting into their operational frameworks.
 First was USSPACECOM in Colorado Springs, Colorado.
+
 The Deputy Director of Intelligence there was someone I knew from
 the IC, Dr. Sean Kirkpatrick. I planned to brief his boss, the J-2, an Air
 Force Major General, but when I arrived, Sean informed me that she
 had a “conflict” and wasn’t in the office, so he would be taking the
 briefing.
+
 I walked into the room, gave a polished presentation, and answered
 Sean’s pointed questions. It seemed to go well, at least on the surface.
 But as we exited the room, there she was, the J-2 herself—standing just
@@ -6581,6 +6731,7 @@ failure to serve the best interest of the people, plain and simple. In
 hindsight, knowing what I know now about Sean, I think he simply
 hijacked the meeting without her knowing for his own agenda, which is
 serving the Legacy Program, but we’ll get to that later.
+
 My next stop at USSPACECOM was far more productive: the Director
 of Force Structure, Resources, and Assessment. Here was a team that got
 it. They immediately recognized the scope of the problem and were
@@ -6591,10 +6742,12 @@ I hit it off immediately, and his team’s support became a cornerstone of
 the UAPTF’s operations. I also met one of his defense contractors, David
 Grusch, face-to-face for the first time, and eventually selected him to be
 a member of the UAPTF, but we’ll circle back to David later.
+
 Our next trip was to USSTRATCOM in Omaha, Nebraska. As the
 guardian of our nation’s nuclear mission, USSTRATCOM oversees
 everything from our ICBMs to the nuclear-armed submarines secretly
 patrolling in the depths of the ocean.
+
 My briefing to USSTRATCOM would focus on historical and ongoing
 UAP activity around our nuclear weapon sites. Keep in mind, it was
 video of a UAP over a nuclear missile silo that first set me on this path
@@ -6602,18 +6755,22 @@ years ago. That memory weighed heavily as I prepared to brief Admiral
 Charles “Chas” Richard, the man at the helm of USSTRATCOM and
 someone I had worked closely with during his previous assignment on
 the Navy staff.
+
 Admiral Richard was not just any leader; he was a powerhouse. With
 a background steeped in submarine warfare and nuclear strategy, he
 was one of the most intelligent and influential individuals I would brief
 in this role.
+
 When I arrived at USSTRATCOM headquarters in Nebraska, I was
 immediately struck by the weight of a place designed to ensure the
 survivability and effectiveness of the nation’s nuclear deterrent. Every
 corridor seemed to hum with a quiet sense of purpose.
+
 As I stepped into the briefing room, Admiral Richard greeted me
 with a firm handshake. He wasn’t the type to mince words, which suited
 me just fine. This was going to be a no-nonsense conversation about
 facts, risks, and strategies.
+
 I began the briefing with a historical overview, focusing on the well-
 documented incidents around missile silos. I recounted the 1967
 Malmstrom Air Force Base incident, where UAP were seen hovering
@@ -6621,22 +6778,27 @@ near the base, coinciding with the mysterious shutdown of several
 nuclear missiles. I explained how this and other similar reports had
 been covered up or downplayed over the decades, despite their
 profound implications.
+
 Admiral Richard listened intently, his expression unreadable but his
 eyes sharp. When I shifted to more recent events, detailing reports of
 UAP activity near active missile silo fields, he leaned forward slightly,
 signaling his full engagement.
+
 “These incidents,” I said, “represent a clear safety and security
 concern. Their proximity to our nuclear assets demands our full
 attention.”
+
 Admiral Richard didn’t immediately respond. Instead, he let the
 silence hang in the room, a tactic I’d seen before from senior leaders
 who preferred to let their thoughts settle before speaking. Finally, he
 asked, “What’s your plan for addressing this? Not just at the operational
 level, but strategically?”
+
 I outlined our efforts, including the new reporting process, the steps
 we were taking to normalize UAP investigations across the agencies,
 and our push to ensure this is treated as a legitimate national security
 issue.
+
 What surprised me, though, was that neither Admiral Richard nor
 anyone else in the room indicated they had ever seen UAP activity
 themselves, nor had they been briefed on any events that impacted
@@ -6644,6 +6806,7 @@ nuclear operations. They didn’t come across like they were covering up
 knowledge. It was clear to me and them just how deeply these incidents
 had been kept from the very leaders most responsible for safeguarding
 our strategic arsenal.
+
 Through this and all my briefings, I maintained one guiding
 principle: Make this normal business. If a foreign submarine surfaced off
 the East Coast or a Russian jet entered the Alaskan air defense
@@ -6652,12 +6815,15 @@ no different. The key was to eliminate the stigma that had plagued this
 issue for decades, and to overcome the powerful hidden hand of the
 Legacy Program by tirelessly pursuing the best interest of national
 security and amassing so much support that we couldn’t be stopped.
+
 When I finished my briefing, the Admiral looked me in the eyes and
 said, “This is important work. You’ve got my backing, and I’ll make sure
 my team is fully engaged.”
+
 That endorsement meant more than I can express. USSTRATCOM’s
 involvement was a critical piece of the puzzle, and Admiral Richard’s
 support wasn’t just a win, it was a milestone.
+
 As I left the briefing, I couldn’t help but reflect on how far we’d
 come, and how far we still had to go. It would take more leaders like
 Admiral Richard, willing to ask the hard questions and make the tough
@@ -6674,16 +6840,19 @@ It manages everything from pilot certification to aircraft maintenance
 regulations and runs the air traffic control system that guides millions
 of flights annually. Yet, for all its capabilities and responsibilities,
 there’s one glaring omission in its remit: UAP.
+
 That chilling fact hung heavy as I prepared to brief senior FAA
 leadership in 2019. I knew this meeting would be pivotal, not just for
 the UAPTF but for the safety of everyone who boarded a plane in U.S.
 airspace. Sitting across from representatives of the Office of the
 Administrator, the Air Traffic Organization, Aviation Safety, and other
 key offices, I dove straight into the data.
+
 One key member at the table was a fellow Senior Executive, Brett
 Feddersen. Brett was the Executive Director for National Security
 Programs and Incident Response at the FAA. When Brett joined the
 FAA, he brought with him the kind of résumé you don’t see every day.
+
 Before that, he’d been a Senior Executive in the DoD, where he built
 strategies against terrorism, transnational crime, and cyber threats. At
 the White House, he served as the National Security Council’s Director
@@ -6691,12 +6860,15 @@ of Aviation Security and helped write the playbook for countering
 drones at the national level. Brett knew how to navigate the intersection
 of national security, aviation, and policy. He was also very aware and
 concerned about the UAP issue.
+
 As I laid out the UAP evidence, the room grew tense. The head of
 the Air Traffic Organization sat silently, his expression hardening with
 every slide.
+
 When I finished, he chose his words carefully. “We know the UAP
 are there, but we don’t have the tools to see them.”
 His admission hit like a gut punch.
+
 He went on to explain something I hadn’t fully realized until that
 moment. In the wake of 9/11, the FAA handed over nearly all aviation
 security responsibilities to the DoD and NORAD. On paper, it seemed
@@ -6705,6 +6877,7 @@ equipped to handle them. But in practice, this move wasn’t about
 security, it was about shifting liability. The FAA’s role shrank to airfield
 protection and ensuring planes followed the rules of the sky, but
 anything unidentified became someone else’s problem.
+
 The FAA tracked only aircraft that were broadcasting their position,
 altitude, and speed, what we call squawking. If an aircraft was
 squawking, it could be tracked with near-perfect accuracy. But if
@@ -6712,6 +6885,7 @@ something wasn’t squawking? It was invisible to FAA systems. That
 meant the only way for the FAA to track UAP, even ones posing a flight
 safety risk to commercial airlines, was if a pilot saw it and said
 something.
+
 “We’re blind to anything that’s not broadcasting,” he said bluntly.
 “And if it’s not squawking, it’s the DoD’s responsibility. It’s a problem.”
 I sat back, stunned. The implications were staggering. The FAA, the
@@ -6719,13 +6893,17 @@ agency tasked with ensuring the safety of U.S. airspace, was essentially
 admitting it was blind to a significant portion of the activity in our sky,
 and UAP were putting commercial and military air travel at risk every
 day.
+
 “Let me get this straight,” I pressed. “If a UAP, an aircraft moving
 over 200 miles an hour, or hovering against the wind, enters controlled
 airspace, what happens?”
+
 He shook his head. “Unless someone reports it visually or military
 radar picks it up, nothing. We don’t see it. It’s a very serious national
 security issue.”
+
 The silence in the room was deafening.
+
 Consider this: A Boeing 747 carrying six hundred passengers is
 cruising at 35,000 feet. The pilots, relying on weather radar designed
 for spotting storms, are completely unaware of a fast-moving,
@@ -6734,19 +6912,23 @@ blind to anything without a transponder, has no way to warn them. The
 only thing standing between that plane and a catastrophic collision is
 sheer luck—or the hope that whatever’s controlling the UAP has the
 intelligence to avoid them. It’s like playing Russian roulette every day.
+
 I continued the briefing by delving into the near-miss incidents
 reported by military pilots. If even our best pilots, flying cutting-edge
 aircraft, were having near misses and struggling to make sense of these
 encounters, what chance did civilian aviators have? I thought, “It’s only
 a matter of time before something very bad happens, or maybe it
 already has and it’s just been covered up . . .”
+
 The FAA’s blind spots weren’t just a bureaucratic oversight; they
 were a systemic failure with potentially deadly consequences.
+
 As I walked out of that room, I couldn’t shake the feeling that we
 were teetering on the edge of disaster. The skies we all depended on
 weren’t as friendly as we believed. And unless something changed, it
 was only a matter of time before the next near miss became something
 far worse.
+
 One unexpected win from that tense day: The FAA agreed to have
 Brett join the UAPTF. He would also accompany me to future
 congressional engagements, which was extremely beneficial. With the
@@ -6766,11 +6948,13 @@ control of the narrative. Their response was calculated: remove my
 strongest ally for messaging my learnings to the public. I was informed
 that the DoD would be replacing my outstanding PAO, Joe Gradisher,
 with Susan Gough.
+
 Gough was a DoD PAO in the Office of the Assistant to the Secretary
 of Defense for Public Affairs. Before her current role, she earned a
 master’s degree from the U.S. Army War College. Her thesis, “The
 Evolution of Strategic Influence,” examined the DoD’s historical use of
 disinformation and perception management.
+
 She was more than simply a spokesperson. Her academic work
 showed she had studied, in depth, how the U.S. military uses
 disinformation as a strategic tool. That meant she understood not only
@@ -6778,9 +6962,12 @@ how to control a narrative but how to shape it. In the context of UAP, it
 raised the question: Were the public statements coming from her office
 purely factual, or were they part of a broader influence campaign
 aligned with the Legacy Program’s goals?
+
 Once Joe was gone, public affairs no longer worked for the UAPTF;
+
 they reported directly to the same individuals who had tried to stop the
 Task Force’s progress from the start.
+
 Joe and I had built a transparent, credible public engagement
 strategy. Through honest media interaction, we had introduced the term
 UAP to the American public and made it clear that these objects were
@@ -6790,6 +6977,7 @@ the default was to deny, dismiss, undermine, or explain away sightings
 with absurdities like swamp gas or weather balloons. The intent was to
 minimize the issue and reinforce the stigma. Recycling old tactics in a
 new era wasn’t only outdated, it was dangerous.
+
 The Legacy Program wasn’t going to fight for survival in the open.
 Instead, they adapted, weaponizing modern media, including the use of
 foreign and domestic reporters to manipulate the American public. They
@@ -6802,6 +6990,7 @@ zeitgeist on social media, on TV news, and in politics as if it were
 objective reporting. In reality, it was just another lever the Legacy
 Program pulled to manipulate public perceptions without leaving
 fingerprints.
+
 But without a measure of openness, without acknowledging the
 reality of these encounters and making the public aware of the base
 facts, we risk not only stifling scientific inquiry and progress but also
@@ -6816,6 +7005,7 @@ Beijing or Moscow, then hopefully their leaders won’t jump to the
 conclusion that it’s a hostile move by us. If they think it’s us, it may also
 cause them to spend even more resources trying to catch up with us,
 and that may lead to them achieving a breakthrough we haven’t.
+
 How can we ensure we will fully stay ahead of the technology curve
 if 99 percent of our nation’s scientists and young geniuses don’t even
 know this is a real situation and a valid area of inquiry? There are life-
@@ -6826,7 +7016,9 @@ technology curve and leads in this new chapter for humanity. If we bury
 the public’s head in the sand, we risk an adversarial nation making
 certain critical breakthroughs before we do. And if that happens, it
 could lead to strategic surprise that could destroy our way of life.
+
 My stance has always been clear: Tell the American people the truth.
+
 Own it. Acknowledge the unknown. Share the base facts. Transparency,
 carefully managed, is not a liability, it is a stabilizing force.
 
@@ -6838,26 +7030,31 @@ carefully managed, is not a liability, it is a stabilizing force.
 While still processing the latest efforts by the Legacy Program to keep
 the truth hidden, I was energized by the newfound momentum and the
 flood of offers to join the UAPTF.
+
 In November of 2019, John Watson had set up a meeting for me in
 one of the SCIFs in the Pentagon. The meeting had an air of mystery;
 John hadn’t told me much except that it involved an Army quantum
 physicist with some highly technical concerns that could be related to
 foreign intelligence capabilities within the U.S. airspace or UAP.
 Naturally, I was curious.
+
 When I walked into the room, I found two guests sitting quietly. One
 was David Segala, a Navy Reserve Intelligence Officer. The name rang a
 bell. Turns out, I was aware of his dad, Dr. Jim Segala, through my
 friends Hal Puthoff and Eric Davis. Small world. But it was the other
 guest who really caught my attention.
+
 “Hi, I’m Dr. Travis Taylor.” He introduced himself, extending a
 hand. His thick Southern accent gave me pause for a moment, not
 something you hear every day in the Pentagon, but having grown up in
 eastern Texas, I felt right at home talking to someone from the South.
 No translator required.
+
 As we got into the conversation, I learned he was working for the
 Space and Missile Defense Command (SMDC) down at Redstone Arsenal
 in Huntsville, Alabama, where I had spent countless hours working over
 the years.
+
 As Travis dove deeper into his background, it was like listening to
 the résumé of a Marvel character. He had previously been the chief
 quantum physicist of the Army and worked for NASA and other
@@ -6866,10 +7063,12 @@ master’s degrees (physics, mechanical and aerospace engineering, and
 astronomy), and two (yes, two) PhDs in optical science and aerospace
 systems engineering. And to round it all out, he was also a certified
 professional engineer.
+
 “Okay, wow,” I thought to myself. “But why is he here?” Then he
 handed me a slide deck. I glanced at the title: Skinwalker Ranch. I
 couldn’t help but raise an eyebrow as I looked at Watson, who smirked
 knowingly.
+
 As Travis explained, he had spent the previous summer at
 Skinwalker Ranch with Dr. Jim Segala, conducting investigations and
 making some deeply unsettling discoveries. One stood out. While on the
@@ -6877,6 +7076,7 @@ ranch, Travis had been hit by gamma radiation. Not just a general
 exposure, this was a concentrated beam that traveled from above,
 through his head, his hand, and into his leg. An event even someone
 with his credentials couldn’t explain.
+
 He was convinced it had to be the work of some rogue foreign actor,
 perhaps Russian or Chinese operatives testing experimental tech to
 harass investigators. He wasn’t ready to leap to any UAP-related
@@ -6884,15 +7084,19 @@ conclusions. At this point, all he knew was I dealt with aerospace
 threats, so I decided to reveal the full extent of my portfolio.
 I gave him a quick history of AAWSAP/AATIP, the UAPTF, and
 included a summary of my own involvement with Skinwalker Ranch.
+
 His expression shifted from skepticism to surprise. “So you’re the guy?”
 he asked, piecing together rumors he had heard.
+
 “And you’re the guy who wrote Alien Invasion: How to Defend Earth,”
 I replied with a grin.
+
 That caught him off guard. I had previously read his book but never
 expected to meet him. Travis later told me he had written that book as
 a kind of résumé, hoping that if the U.S. Government ever had a UFO
 program, the person in charge would find him. Well, consider it mission
 accomplished.
+
 But Travis wasn’t just a brilliant theorist. As I dug deeper into his
 background, I found his show Rocket City Rednecks. A mix of scientific
 ingenuity and Southern resourcefulness, the show demonstrated his
@@ -6900,16 +7104,19 @@ ability to tackle complex engineering problems using unconventional
 methods and have fun doing it. The guy could explain wormholes to
 kids one minute and rig up a homemade rocket launcher from beer cans
 and duct tape the next.
+
 What stood out most was his unrelenting curiosity. He didn’t just
 want answers to the questions he had; he wanted to understand the
 questions he didn’t yet know to ask.
 Simply put, Travis embodied the mix of qualities I needed on the
 UAPTF: a scientist and educator, an outside-the-box thinker, and a
 builder.
+
 Not long after our initial meeting, I decided he was the perfect
 candidate for Chief Scientist. When I asked, he immediately said yes,
 but there was still one hurdle: We had to get his leadership at SMDC to
 approve.
+
 We set up a meeting with the Senior Executive in his chain of
 command, a man named Tom. I walked Tom through the seriousness of
 the situation, and why I needed Travis. “He’s got two PhDs and three
@@ -6918,8 +7125,10 @@ He’s somehow uniquely able to explain hard science to anyone, from
 genius aerospace engineers and quantum physicists to members of
 Congress to pilots and boots-on-the-ground soldiers—and he can build
 shit.”
+
 Tom chuckled. “All right, you can borrow him.” And just like that,
 Travis was on board.
+
 Why was the “build shit” part so important? Because if we ever got
 our funding, I wanted Travis to assemble a team to try and replicate
 what we were seeing in these UAP encounters.
@@ -6943,6 +7152,7 @@ that it happened; they have extreme flexibility for the use of lethal force
 and are not permitted to even report the mission up their chain of
 command, as they report to certain elements of the Legacy Program
 when put on a recovery mission.
+
 U.S. special operators are some of the most elite professionals in the
 world, trained to execute the impossible without hesitation. Yet when
 confronted with the unknown, especially something as baffling as a
@@ -6950,6 +7160,7 @@ UAP, I couldn’t help but wonder how they processed it. Did they view it
 as just another mission to complete, or did it leave them with questions
 about the grander scheme of things? Did they have any critical
 learnings that perhaps they kept to themselves?
+
 Leveraging the support of a friend in the special operations
 community, we arranged for a secure meeting for me and a senior
 operator. It was a tense but productive meeting. My focus was on
@@ -6958,23 +7169,30 @@ crucial for me to inform them that a new system for reporting UAP had
 been established, emphasizing that confidentiality would be preserved
 at all costs. “No report will ever be traced back to you by name,” I
 assured them.
+
 His buy-in was critical, and it wasn’t just about trust. UAP were
 operating in his battle spaces, so understanding them wasn’t optional, it
 was a matter of operational security.
+
 And yes, this effort yielded very valuable UAP reports and related
 information, confirming what I already knew. But I must stop there. The
 sensitive nature of the information means I’m bound to keep those
 details concealed.
+
 Later, I found myself in a chance encounter with a very senior
 member of the special operations community with a stellar reputation.
 Away from the formalities of the office and outside the confines of a
 SCIF, this private, unclassified conversation offered the perfect setting
 for him to share a personal experience with me.
+
 “Jay, there’s something you should know.”
+
 “Go on.” He hesitated, scanning his surroundings as if confirming we
 were alone. Then he dropped the bombshell.
+
 “Years ago, my team was called out to recover something. It was
 ‘hot.’ Radioactive.”
+
 I nodded, letting the weight of his words sink in.
 “We were called because of our experience with nuclear materials.
 With broken arrows.” The term broken arrow sent a chill down my
@@ -6985,28 +7203,35 @@ broken arrows are a rare breed, combining technical expertise, radiation
 safety training, and the ability to operate in hostile or unpredictable
 environments. The DOE is a major player in those situations, just as it is
 a major player in the Legacy Program.
+
 “A broken arrow is bad enough,” he continued. “But this . . . this
 was something else. We couldn’t identify it. And I’m not just talking
 about the material; it was the entire structure. The metallurgy, the
 design. It didn’t match anything we’ve seen or handled before.”
 “Where was this?” I asked cautiously, knowing full well he wasn’t
 about to give specifics.
+
 “You know I can’t tell you that,” he replied with a tight smile. “But
 what I can tell you is this: We followed a protocol that had been well
 established. Secured the site, recovered the object, and handed it over
 to . . . well, let’s just say it went up the chain.”
+
 “Do you think it belonged to a foreign adversary? Something
 experimental of ours?”
+
 He shook his head. “It was light-years ahead of anything we’ve got
 or our adversaries got. And I mean that literally. It wasn’t from here.
 That’s a fact.”
+
 We sat in silence for a moment, his confession settling between us. It
 wasn’t just the words, it was the look in his eyes, the way his voice
 lowered as he spoke. This wasn’t a story he told lightly.
+
 “Why are you telling me this?” I finally asked.
 “Because I trust you,” he said simply. “And because you should
 know. If anyone’s going to make sense of this, it’s someone who actually
 gives a damn about the truth.”
+
 He was concerned about the broader implications of the situation.
 What happens when something so far outside our understanding is
 thrust into our reality? Who takes responsibility? And how do we
@@ -7015,6 +7240,7 @@ negative consequences when dealing with the unknown? If humans
 have figured out how to cause UAP to crash and have done so, have
 they unintentionally picked a fight on behalf of all humanity with a far
 more powerful species?
+
 While these were questions I had asked myself many times, hearing
 them voiced by a senior operator who had been on-site at radioactive
 UAP crash retrievals escalated my concerns.
@@ -7029,30 +7255,38 @@ service members, intelligence officers, and civilians exposed to UAP at
 close range developed acute symptoms: burns consistent with ionizing
 radiation, neurological disruption, sudden-onset cognitive impairment,
 and long-lasting psychological trauma.
+
 And the long-term prognosis was almost always grim. Over and over
 again, those with the most intense exposures survived only five to seven
 years past the encounter. That pattern alone demanded attention far
 beyond the national security community.
+
 With these concerns weighing heavily on me, I secured a meeting
 with the Deputy Secretary of Health and Human Services. If any
 organization outside the DoD needed to understand the biological risks,
 it was the Department of Health and Human Services, which was
 responsible for public health oversight and national medical readiness.
+
 I briefed him on what we were observing: energy bursts,
 unexplained radiation signatures, and the alarming medical outcomes
 from multiple UAP encounters. Then I pointed to something he already
 knew well: the constellation of symptoms referred to publicly as Havana
 Syndrome, or, more formally, anomalous health incidents (AHIs).
+
 Diplomats and intelligence officers suffering from AHIs described
 pressure waves, dizziness, head trauma symptoms without impact,
 cognitive fog, nausea, tinnitus, and in some cases, lasting neurological
 injury.
+
 “Sir,” I said, “the symptom profiles match what we’re seeing in UAP
 cases. The patterns are too similar to ignore.”
+
 He sat back, unsettled. Looking at the classified summaries in front
 of him, he finally asked:
+
 “To be clear . . . we’re saying these are related, aren’t we?”
 I clarified carefully.
+
 “We’re saying the effects and other details overlap. In both cases,
 we’re looking at high-energy exposures consistent with directed energy
 or other electromagnetic phenomena. That doesn’t mean the source is
@@ -7064,6 +7298,7 @@ mysteries.”
 As I walked him through several case studies, the Deputy Secretary’s
 concern deepened. What he had viewed as two separate national
 problems were, at minimum, medically intertwined.
+
 He agreed we needed alignment and immediately connected me
 with his Assistant Deputy, Mike, a PhD with experience in biological
 risk management, the White House’s Office of Science and Technology
@@ -7073,31 +7308,38 @@ federal government to develop a unified national strategy for planetary
 protection as space exploration rapidly evolved. Mike had the rare
 combination of scientific rigor and the open-mindedness this subject
 demanded.
+
 I brought up the Hitchhiker Effect, explaining that sometimes after a
 UAP encounter anomalous phenomena seemed to follow individuals
 home. He was intrigued.
+
 “Mike,” I said, “this isn’t just what happens during an incident.
 People report lingering electromagnetic disturbances, chronic health
 declines, even effects on their families. I’ve seen the medical data. I’ve
 experienced it personally. Something transfers.”
 Mike didn’t hesitate.
+
 “Jay, if that’s true, this isn’t just a national security issue. It’s a public
 health issue.”
 He was right. And the parallels with the PP-IWG’s focus areas were
 striking.
-• Forward contamination—preventing Earth organisms from
+  • Forward contamination—preventing Earth organisms from
 contaminating other worlds, mirrored the fear that UAP
 encounters might release something into our environment we
 didn’t understand.
-• Backward contamination—preventing extraterrestrial material
+
+  • Backward contamination—preventing extraterrestrial material
 from harming Earth. This mirrored the medical mystery of UAP-
 associated health injuries.
+
 It was the first time someone outside the DoD framed this the way it
 needed to be seen: as a biological risk that crossed agency boundaries.
+
 With Mike’s help, I was brought into the PP-IWG and appointed a
 Senior Advisor to the White House’s OSTP. Both organizations joined
 the UAPTF, giving us scientific and medical expertise we couldn’t get
 anywhere else.
+
 These partnerships mattered. They allowed us to treat the biological
 consequences of UAP encounters as a legitimate multidisciplinary
 challenge: medical, technological, environmental, and national security
@@ -7114,19 +7356,24 @@ open to discovery. Privately, it sits at the intersection of classified space
 capabilities, national security, and decades of quiet coordination with
 the DoD and IC. That dual role matters and causes complications for
 transparency around UAP and NHI.
+
 NASA does have evidence of UAP and NHI, regardless of whether
 every Administrator of NASA knows it or admits it.
+
 During AAWSAP, I had a memorable conversation with Dr. Edgar
 Mitchell, Apollo 14 astronaut and one of the few NASA veterans willing
 to speak openly about UAP. Mitchell was careful, precise, and talked
 about UAP activity astronauts have seen in space and of his knowledge
 of the Legacy Program’s cover-up of the truth.
+
 Other astronauts have also revealed UAP activity in space.
+
 In 1972, during Apollo 17, the final crewed mission to the moon, a
 series of photographs were taken from a camera mounted on the Lunar
 Excursion Module (LEM). Decades later, Dr. Travis Taylor examined one
 of those images and noticed something that didn’t belong: distinct lights
 forming a triangular pattern in the distance above the lunar surface.
+
 These were not stars. Travis confirmed that through orbital
 geometry and exposure analysis. They weren’t reflections either. To rule
 that out, he went a step further, traveling to the U.S. Space & Rocket
@@ -7135,6 +7382,7 @@ configuration and lighting conditions. There was no plausible way for
 those lights to be internal reflections, lens artifacts, or mission hardware
 bleed-through. Whatever was captured was external, structured, and
 anomalous. Simply put, it was a triangle-shaped craft.
+
 Dr. Travis Taylor and I have both had classified and unclassified
 discussions with NASA officials. In one unclassified engagement, we
 explicitly raised the Apollo 17 imagery. There was no denial that the
@@ -7142,6 +7390,7 @@ photograph existed. No dispute about its authenticity. Just a familiar
 narrowing of the conversation, acknowledgment without engagement.
 Our takeaway was that this one had slipped through the cracks of the
 cover-up. Can’t catch them all, I guess.
+
 Whether by design or forced by direction, the agency has likely
 scrubbed much of its historical archive of UAP-related material. But
 archives this large are never perfectly clean. Some data slips through.
@@ -7150,7 +7399,9 @@ the obvious solution: Use artificial intelligence to systematically scan
 NASA’s historical imagery and telemetry databases for anomalies. If
 done honestly, it would almost certainly uncover a trove of overlooked
 data.
+
 To date, that hasn’t happened.
+
 To be clear, I don’t believe NASA is a core element of the Legacy
 Program like CIA, the Air Force, DOE, and major defense contractors,
 but I do believe it has been a long-term partner, willing or otherwise, of
@@ -7168,6 +7419,7 @@ and Scott Bray stepped into the role. Scott and I were no strangers; our
 professional relationship went back years to his time at ONI’s undersea
 warfare division. Over countless briefings and collaborations, we’d built
 a solid foundation of trust.
+
 Even with our history of mutual respect, I’d be lying if I said there
 wasn’t a moment of hesitation. In an ecosystem warped for decades by
 the Legacy Program, where misinformation, compartmentalization, and
@@ -7178,14 +7430,17 @@ pressure, and manipulation by the very forces working against
 transparency. So while I believed Scott was a solid choice, I also
 understood he was inheriting a battlefield he didn’t choose, with
 enemies he couldn’t yet see. And I was handing him the map.
+
 When he joined, I brought him up to speed on everything, and he
 dove in. He knew the significance of the UAP topic. He told me plainly,
 “This will be one of my key focuses for the year.”
-With the formal establishment of the UAPTF looming, Scott directed
+With the formal establishment of the UAPTF looming, 
+Scott directed
 me to create a Security Classification Guide (SCG), a document that
 would dictate how UAP-related information would be classified, shared,
 and protected moving forward, even after Scott and I were no longer in
 the picture.
+
 It was a standard step for any serious program, ensuring consistency
 in handling sensitive materials and safeguarding national security. This
 was part of making UAP investigations normal business. But as I sat
@@ -7195,6 +7450,7 @@ and skepticism of the UAP topic. Now here I was, charged with creating
 the rules that would inevitably keep some truths locked away. How do
 you fight for openness while simultaneously crafting the rules that
 could keep vital information out of public view?
+
 As I worked through the SCG, I also had to confront an
 uncomfortable truth that handing someone the authority to control UAP
 information was an act of enormous trust. In a world shaped by the
@@ -7202,6 +7458,7 @@ Legacy Program’s deceptions, misdirection, and buried history, how
 could I or anyone be certain that the next person in the seat would use
 that authority responsibly and not as a tool to bury the truth all over
 again?
+
 That potential dilemma weighed heavily on me. It forced me to
 design the SCG with guardrails, clear criteria, checks against arbitrary
 classification, and built-in paths for review and declassification, because
@@ -7209,25 +7466,31 @@ the last thing I wanted was to build a cage someone else could lock
 behind me once I was gone. I knew Scott, and I trusted him, but the
 system had outlived many good people. I had to protect the mission
 from the system.
+
 Mark, the Director of Intelligence and Security for the Deputy Under
 Secretary of the Navy for Policy, became an invaluable ally during this
 time. Over coffee in his office one day, we delved into the thorny issue
 of security classification.
+
 “Jay,” Mark said, tapping a pen against his desk, “we’ll need an
 OCA.”
+
 Original Classification Authority, aka OCA, is a rare and powerful
 responsibility, allowing one person to decide what information is
 classified and at what level. It isn’t just a tool; it’s a weapon against
 leaks, misinformation, and bureaucracy.
+
 “I think it should be you,” Mark said, leaning back in his chair.
 I stared at him, taken aback. Me? The OCA for UAP? It wasn’t
 something I’d ever considered. But the logic was sound. No one else
 understood the nuances of this issue better or had a clearer vision of
 how to balance security with transparency.
+
 But I knew what came with that kind of authority: a target on my
 back. Bureaucracies have a way of turning power into a liability,
 especially when the subject at hand is controversial. Mark must have
 seen the hesitation on my face.
+
 “Jay,” he said, his voice low and serious, “you’ve already taken more
 heat on this than anyone. This will give you the shield to fight back.”
 He was right. If I was going to lead this effort, I needed the tools to
@@ -7241,18 +7504,22 @@ technically unclassified. But the way it was being presented in the
 media created unforeseen ripple effects that were hurdles for our efforts
 and our ability to strategically navigate what our adversaries thought
 we knew and didn’t know.
+
 Earlier in the year, several iPhone photographs of UAP that a pilot
 had taken leaked to the media, and reporting from aircrew dried up
 almost overnight. When I talked to the squadrons to find out why, the
 answer was always the same: fear.
+
 “These leaks,” one squadron commander told me, “have everyone on
 edge. My aircrew don’t want to risk their names getting tied to this
 publicly. They’re worried the next thing they submit will end up on the
 nightly news.”
+
 I understood their concern. I protected their names at all costs, but
 thanks to these so-called harmless leaks in the name of transparency,
 our reporting and data collection, the backbone of the UAPTF, were at
 risk. I couldn’t let that stand.
+
 It’s ironic. The leaks were intended to promote openness, but they
 ended up creating more barriers to getting the truth.
 The SCG wasn’t just a formality, it was a shield. A way to protect the
@@ -7261,6 +7528,7 @@ experiences. It wasn’t about shutting out the public or hiding the truth.
 It was about ensuring that we could keep gathering the data we needed
 to know and understand the truth so we could then responsibly inform
 the public.
+
 I wrote the SCG, protecting what needed to be protected, but I
 deliberately structured it for maximum collaboration with our “Five
 Eyes” partners. I wanted to ensure that our closest allies had the tools
@@ -7269,12 +7537,14 @@ included an easy process for adding additional foreign disclosure
 agreements. Humanity was in this situation together, for better or
 worse, so collaboration with allies was not just a buzzword; it was a
 necessity.
+
 I also built in a clear and deliberate path for declassification and
 sharing with the public. I knew that the public’s trust couldn’t be earned
 quickly, but it could be fostered through incremental transparency. If
 there was information that could be safely shared without
 compromising national security, I wanted to make it as straightforward
 as possible to do so.
+
 In the end, the SCG provided a framework for how we’d move
 forward as a Task Force and as a government. It was the scaffolding on
 which we could bring about disclosure while responsibly looking out for
@@ -7290,11 +7560,13 @@ forward cautiously as warned.
 
 Our next breakthrough came in the form of an invitation to brief Dr.
 Aaron Miles, the White House’s Chief Scientist.
+
 Travis, now our officially designated Chief Scientist, was practically
 buzzing with excitement. “Jay,” he said, “this is huge. If he gets what
 we’re saying, this could open so many doors. Heck, President Trump
 might step to the microphone and tell the world we’re not alone.”
 Needless to say, the stakes were high.
+
 “Good afternoon, gentlemen,” Dr. Miles said with a spark of
 curiosity. “I hear you have some compelling data for me. Let’s not waste
 time, what’s going on up there?” Dr. Miles made it clear he wasn’t
@@ -7305,8 +7577,10 @@ defied the known laws of physics and were confirmed by multiple
 sensors and eyewitnesses. Travis followed by laying out the
 implications: The data was real, and it carried both extraordinary
 scientific potential and profound national security consequences.
+
 Dr. Miles raised an eyebrow. “All right, so we have something
 anomalous. What’s your ask here?”
+
 Travis, barely able to contain himself, interjected. “Dr. Miles, this is
 an opportunity for scientific advancement. If we can understand these
 UAP, we could revolutionize physics, engineering, even medicine. We
@@ -7316,16 +7590,20 @@ we understand all this before our adversaries do, so we can lead the
 way and wield this technology for good, not for evil and domination.
 But first, we need resources, collaboration, and legitimacy to study this
 systematically. We need the White House’s support.”
+
 Dr. Miles seemed to warm up to Travis’s enthusiasm.
+
 After we laid out our findings, Dr. Miles pressed us on whether we
 had any theories about the intentions behind the UAP. I told him
 plainly that we wouldn’t cross that line without sufficient data, our
 credibility depended on discipline, not speculation. He nodded, said he
 appreciated the restraint, and continued. “You’ve piqued my interest.
 Keep me in the loop.”
+
 It was a big moment. We’d moved the conversation to the highest
 level in government. In a town where access is currency, we had just
 been granted a direct channel to the White House.
+
 We’d come armed with what we believed was the right amount of
 information for a first briefing, enough to grab his attention, prove the
 legitimacy of the data, and set the stage for follow-on conversations.
@@ -7334,6 +7612,7 @@ Legacy Program and their UAP crash recoveries, but those aren’t details
 you drop into an opening conversation with the White House’s Chief
 Scientist. That kind of revelation requires trust, context, and time. This
 first meeting was about establishing the foundation.
+
 I knew we’d done exactly what we came to do: plant a flag in the
 White House’s mind that the UAP problem was real, urgent, and worth
 their attention. Or perhaps we just confirmed their suspicion. The
@@ -7341,6 +7620,7 @@ meeting with Dr. Miles set off ripples that carried us higher up the
 chain. Within days, I got word that the National Security Advisor had
 been briefed on our discussion and was intrigued. He wanted a briefing
 directly from us.
+
 Our excitement was tempered by the reality of the COVID-19
 pandemic. As the pandemic swept across the globe, it disrupted every
 facet of life, including government operations. Meetings were
@@ -7358,10 +7638,12 @@ shut down was with the House Armed Services Committee’s Future of
 Defense Task Force to brief them on the UAP issue. The DDNI
 accompanied me, offering a rare and unexpected boost to my
 credibility.
+
 “You have the best and most capable person in the government on
 this problem,” he said to the members. That compliment meant a lot,
 especially since Rimmer, who had been an ongoing thorn in my side,
 was sitting right next to me. I could almost feel his frustration.
+
 Within days, everyone was working from home, the Pentagon offices
 were eerily empty, and everything that wasn’t immediately mission
 critical was put on the back burner. With face-to-face interactions off
@@ -7369,6 +7651,7 @@ the table, I adapted to endless secure calls. I got the new ability to send
 and receive Secret-level messages from home, an adjustment that felt
 equal parts privilege and curse as my home office became an extension
 of the Pentagon.
+
 Despite the world being shut down, data and findings continued to
 pour in. I started to consolidate our findings into something more
 formal—the first written assessment of the UAP issue in decades. Once
@@ -7386,22 +7669,27 @@ materials, and as gatekeepers to some of the most sensitive sites in the
 world. Their facilities had been magnets for UAP activity since the
 Manhattan Project, and any progress toward understanding the
 phenomena involved them.
+
 With help from my friends at Groom Lake and the Defense
 Technology Security Administration, I pried open a door, just enough
 for a meeting with two DOE officials at Oak Ridge National Laboratory.
 I didn’t advertise that I already knew their Legacy Program role.
+
 Instead, I framed my interest around whether they had observed recent
 UAP activity near their nuclear research and storage facilities. When
 they didn’t open up, I referenced consistent, disturbing patterns
 stretching across decades with specific evidence.
+
 I could see it in their body language: My questions were landing
 uncomfortably close to things they didn’t want to discuss. Still, they
 eventually admitted the activity was real and ongoing.
+
 Then came their offer: “Come out to Oak Ridge. You can brief some
 others while you’re here.” On the surface, it sounded like cooperation.
 But I knew enough to recognize an old trick; they wanted me on their
 ground, in their rooms, playing by their rules. This wasn’t just another
 meeting. They wanted to learn what I knew and didn’t know.
+
 If I handled it right, I could crack open one of the most fortified
 doors that has ever existed and finally get an understanding of a major
 missing puzzle piece. If I mishandled it, the door could slam shut for
@@ -7420,17 +7708,20 @@ star borrowed from Naval Intelligence. He had the sharpest tradecraft
 skills I’d ever seen, and together we set out to craft a document that
 could withstand any level of scrutiny. I’m not mentioning his name here
 because he’d prefer to stay behind the scenes.
+
 For the next month, we lived and breathed that report. Every word,
 every sentence was dissected and refined. The stakes were monumental.
 We had to deliver something that could shape the government’s
 understanding of UAP. It needed to be sourced impeccably, crafted with
 precision, and impossible to dismiss.
+
 We made a deliberate choice to focus on the contemporary data and
 capabilities observed, using evidence from multiple intelligence
 collection systems, leaving out any reference to the Legacy Program,
 which we believed would be better addressed once the SECDEF and the
 DNI had a clear understanding of the base facts of the bigger-picture
 situation.
+
 The final product was five tightly written pages: succinct, direct, and
 backed by eight pages of meticulously detailed sourcing. The DDNI
 approved and personally delivered the report to the SECDEF and DNI.
@@ -7441,6 +7732,7 @@ comprehensive, no-nonsense assessment of the UAP issue in their hands.
 It was a career-defining moment for me, but it also represented the
 dedication and hard work of countless people who had contributed to
 this effort.
+
 Of course, not everyone was thrilled. When Rimmer at OUSD(I&S)
 got wind of the report, he was quick to voice his frustration, calling the
 DDNI to complain. At this point, I just viewed him as an extension of
@@ -7452,16 +7744,20 @@ intelligence community, and I don’t think you’re on the right side of
 history.” That didn’t go over well, but frankly, I didn’t care. This report
 wasn’t for them, it was for their boss, and their boss had it. Mission
 accomplished.
+
 It was time to present the report’s findings to Congress, starting with
 a classified briefing for the SSCI.
+
 As we neared the end, then-Senator Rubio asked the question that
 shifted the room’s focus. “What are the next steps for the department?”
 cutting straight to the heart of the matter.
+
 All eyes turned to the senior DoD representative in the room, Neill
 Tipton, Director for Defense Intelligence, Collection and Special
 Programs from OUSD(I&S). This was his moment to shine, to take the
 reins and demonstrate leadership. Instead, he deferred. “Jay?” he said,
 looking to me.
+
 “Thank you, Senator,” I began, taking the proverbial baton. I
 outlined the next steps for the UAPTF, emphasizing the need for
 appropriated funding, coordination across agencies, and the critical
@@ -7469,12 +7765,15 @@ importance of continued congressional engagement. I didn’t sugarcoat
 the challenges or national security threats we faced, but I also made it
 clear that we were ready to meet them head-on—provided we had the
 support to do so.
+
 Senator Rubio assured me I had his support and the committee’s
 support. From his previous classified briefings on the matter, he knew
 how serious and important this issue was.
+
 The question and answer session that followed was lively. At one
 point, a prominent Senator leaned back, smiled, and said, “Jay, I think
 you have the coolest job in the government.”
+
 I couldn’t help but laugh. “I’d have to agree with you, Senator,” I
 replied, “and I appreciate the comment.” Of course, they didn’t know
 about the relentless unsettling things my family and I had to deal with
@@ -7483,26 +7782,32 @@ had come to view our situation at home as a worthwhile sacrifice on a
 patriotic mission for the future of our nation. And honestly, Senator
 Rubio’s response and support was proof of the mission’s success and
 made me proud of the sacrifices we had made.
+
 Senator Rubio closed the session with a strong message of support.
 “This is a high priority for me and the committee,” he stressed, clearly
 emphasizing it to everyone in the room.
+
 He also informed me that the Senate had a plan to give me and the
 UAPTF unprecedented support. They would be directing the DNI and
 the SECDEF to have the UAPTF provide a more detailed classified report
 to the Senate covering what the government knows about UAP and an
 unclassified report to the public. This would be a historic first and
 would help bring more attention and transparency to this urgent issue.
+
 I responded, “I deeply appreciate the support. It’s making a real
 difference.”
 Rubio nodded knowingly.
+
 Soon after, the Senate’s directive was all over the mainstream news.
 It was a monumental action spearheaded by Rubio, who prioritized
 the nation’s best interest, regardless of the potential political
 ramifications. His support will go down in history as a major turning
 point for disclosure.
+
 After years of relentlessly fighting for this issue to be taken
 seriously, all the pushback, the battles, everything I’d dealt with,
 moments like this made it all worth it.
+
 Still, despite all our progress to this point, members of the House
 who were in the pocket of the Legacy Program were still blocking any
 effort to fund the UAPTF.
@@ -7523,26 +7828,32 @@ most skilled and highly trained aviators in the world. Detailed reports
 and telemetry were already being processed and would be sent my way
 shortly. Just that information alone was significant. But then the voice
 hesitated. “There’s something else,” they said.
+
 After a pause . . . “Two flag officers and a commander witnessed a
 UAP hovering over one of our facilities.”
+
 For a moment, I was silent. A ground-level sighting, corroborated by
 senior officers, wasn’t just another addition to the growing pile of
 encounters. It was a rare and potentially historic moment in human
 history—direct, unfiltered confirmation of a UAP in proximity to human
 observers on the ground in a highly restricted environment, witnessed
 by two flag officers and a commander.
+
 I jotted down everything they said, asking a few follow-up questions
 to clarify the details. I couldn’t help but feel a mix of excitement and
 urgency.
+
 Under the constraints of the SCG, I can’t divulge everything here,
 but this was a real-deal, up-close, and recorded UAP encounter at
 TOPGUN. A UAP materialized over a secure facility on the base and did
 so right in front of the base’s senior leadership.
+
 The moment I hung up, I contacted the DDNI to discuss the
 significance of this report and our next steps. Together, we agreed on a
 plan: send debriefers to Fallon as quickly as possible. We needed to
 embed this event into the intelligence record, ensuring it was handled
 with the same rigor as any other national security issue.
+
 What happened next still frustrates me to this day. The two flag
 officers who had witnessed the UAP found themselves at the Pentagon
 shortly after the incident. Flag officers often visit for meetings, but what
@@ -7550,6 +7861,7 @@ should have been an opportunity to capture their firsthand accounts
 turned into a lesson in how deeply embedded the Legacy Program is
 and how the stigma around the UAP topic can be weaponized to silence
 even the most credible voices.
+
 This is where Vice Admiral Jeffrey Trussler, or “JT,” the newly
 minted Director of Naval Intelligence, entered the picture. I had trusted
 JT and made him aware of the event at TOPGUN as well as the names
@@ -7557,24 +7869,30 @@ of the witnesses. JT was a sharp submariner with a self-deprecating
 sense of humor, often joking about being a “dumb ol’ country boy” from
 Oklahoma, but he’s no dummy and knows exactly what he’s doing at all
 times.
+
 When JT spotted the two officers from TOPGUN in a crowded
 Pentagon hallway, he approached them from behind and loudly said, “I
 hear you boys saw a UFO!” with a laugh and a grin. “I’ve been telling
 your story everywhere!”
+
 The officers froze. Embarrassment setting in. Officials eyeing them
 as they pass by. They exchanged glances, their expressions shifting from
 surprise to discomfort. The interaction left the officers feeling that their
 reputations would be impacted negatively if they pursued reporting
 what they saw.
+
 Just like that, the incident report was dead. Despite my best efforts, I
 was no longer able to secure a formal report from the officers.
+
 This incident was emblematic of the larger cultural issues we were
 up against. If even senior military officers felt compelled to deny their
 experiences because of the possibility of their hard-earned reputations
 being damaged, what hope did we have of fostering open and honest
 reporting?
+
 Without trust and credibility, even the most compelling evidence
 can vanish into the ether.
+
 Of course, I wondered whether JT did what he did to serve the
 interest of the Legacy Program.
 
@@ -7592,50 +7910,62 @@ Task Force, and should not have been giving this briefing. In doing so,
 he crossed a line, bypassing established channels and misrepresenting
 himself as an authority on information he neither owned nor
 understood.
+
 According to the Secretary of the Treasury’s Director of Intelligence,
 Rimmer’s “briefing” boiled down to dismissing all UAP as balloons.
+
 “Nothing to see here,” he’d reportedly told the Secretary. This wasn’t
 just careless; it was a complete misrepresentation of the facts on behalf
 of the Legacy Program. The DDNI and I were livid. “Jay,” he said
 firmly, “we’re going back over there, and this time you’re giving the
 briefing.”
+
 It was June of 2020. Downtown Washington, D.C., was alive with
 protests, as the Black Lives Matter movement surged. Streets were filled
 with signs, chants, and clusters of people gathered near landmarks like
 the Supreme Court Building.
+
 When we pulled up to the Treasury Building in a black Suburban,
 the atmosphere outside was electric. These protesters were symbolic of
 the larger turbulence gripping the nation.
+
 I stepped out of the vehicle carrying what, to the untrained eye,
 looked like an ordinary bank bag. Inside, however, were highly
 classified materials: documents and slides meant only for the eyes of the
 Secretary of the Treasury. The bag felt heavier than it was because of
 what it represented. Walking through the crowded streets with no
 security detail, I couldn’t help but feel exposed.
+
 The Treasury Building itself stood as an imposing fortress amid the
 chaos. Once inside, the calm of the marble hallways felt almost eerie
 compared with the streets we’d just navigated.
+
 When we met Secretary Mnuchin, his opening comment surprised
 me. “I’ve been waiting fifty-eight years for this briefing,” he said with a
 wry smile, while maintaining a serious tone. It was clear he wasn’t
 approaching this lightly. This was a man who had been thinking about
 the big questions for a long time.
+
 As I began the briefing, the DDNI at my side, I noticed how intently
 Mnuchin listened. This wasn’t just polite attention, he was fully
 engaged, his body language suggesting he was absorbing every detail.
+
 After a pause, he leaned back in his chair and said something I’ll
 never forget. “I needed to hear this,” he said. “I suppose you’re
 wondering why I wanted a briefing . . . It’s because I’ve been thinking
 about what the economic impacts and other impacts would be if the
 President decides to go to the podium and tell the American people that
 we are not alone.”
+
 It was made extremely clear that this was something President
 Trump was considering. He had learned the base facts, but he didn’t
 have the full picture, not even close.
+
 The administration knew that Rimmer and the OUSD(I&S) crew had
 lied and were covering for the Legacy Program. President Trump’s
 cabinet was collecting educated opinions from the players on the field
 and deciding how the rest of the game would go.
+
 The Secretary of the Treasury, one of the most powerful figures in
 government, whose job it was to safeguard the economy, was not just
 considering the impact disclosure would have on the financial system,
@@ -7643,16 +7973,19 @@ but also the psychological and societal ripple effects of such a
 declaration. He and other cabinet members were thoughtfully
 considering the bigger picture, grappling with the pros and cons of
 disclosure.
+
 It was a sobering reminder that UAP weren’t just a defense issue, or
 a scientific one, it touched everything. From public trust and confidence
 in government, to economic stability, to religion, the implications were
 profound. Mnuchin’s comments assured us the administration was
 conscious of how much was at stake.
+
 I knew from Hal Puthoff that Trump wasn’t the only President to
 have learned the base facts and contemplated going public, despite the
 full picture being hidden from him. Years earlier, Hal had participated
 in a secret think tank organized by President George W. Bush’s
 administration.
+
 President W. Bush had learned the base facts of the situation and
 was told he didn’t have a need to know more, just like his father had
 been told. He debated going public with what he knew and organized a
@@ -7665,8 +7998,10 @@ the Legacy Program didn’t play a role in stopping Bush from making
 any disclosures. Frankly, it would be naïve to think they weren’t
 threatened like everyone else. In any case, President Bush ultimately
 decided not to go public.
+
 Maybe President Trump was going to bravely be the first President
 to break his silence with what he did learn.
+
 The Mnuchin briefing ended with a commitment to keep the lines of
 communication open. As we exited into the energized street filled with
 protestors, we left knowing the biggest decision of all time was being
@@ -7683,15 +8018,18 @@ Would the issue become partisan and ideological?”
 On August 4, 2020, DEPSECDEF David Norquist approved the official
 establishment of the UAPTF and named me its first Director. We still
 had not received appropriated funding.
+
 I had spent the last two years building this whole-of-government
 interagency effort from the ground up. I’d secured the bipartisan
 support from members of Congress and buy-in from senior leaders
 across all elements of the government, yet despite the significance of
 what I had built, not a single dime had been carved out to support it.
 The Legacy Program was simply too powerful.
+
 For the previous two years, ONI had allowed me the rare latitude to
 operate outside my normal Senior Executive position while I built the
 Task Force, but that arrangement was never intended to be permanent.
+
 There was other critical work ONI expected and needed me to do. The
 UAPTF role was a rotational assignment, set to end on December 31,
 2020, and when the clock ran out, ONI expected me to return full-time,
@@ -7700,6 +8038,7 @@ Still, I was very proud of what we had accomplished. My
 persistence, combined with the growing weight of undeniable evidence,
 had forced the conversation into the open, and this time, it wasn’t going
 back into the shadows, no matter how hard the Legacy Program tried.
+
 On August 10, 2020, I had a meeting with DEPSECDEF Norquist and
 the DoD Special Access Program Central Officer (SAPCO), a two-star Air
 Force General. At the time, I was cleared to most of the SAPs across the
@@ -7712,6 +8051,7 @@ right?” His response was definitive: “No sir, they are not.” To be clear,
 if UAP were the product of even the most deeply hidden SAP we ever
 had, he would know. That candid exchange solidified the importance of
 what we were discussing.
+
 During the briefing, I emphasized the collaborative efforts we had
 underway with various agencies, including the FBI and DHS, and
 praised the exceptional support we were receiving from NRO, the
@@ -7719,6 +8059,7 @@ National Geospatial-Intelligence Agency, the Space Force, and the
 Strategic Capabilities Office. The DEPSECDEF appreciated the proactive
 approach, recognizing its importance in strengthening national security.
 Four days later, the DoD issued a press release announcing:
+
 The Department of Defense established the UAPTF to improve its
 understanding of, and gain insight into, the nature and origins of
 UAPs. The mission of the task force is to detect, analyze and catalog
@@ -7731,6 +8072,7 @@ designated airspace very seriously and examine each report. This
 includes examinations of incursions that are initially reported as
 UAP when the observer cannot immediately identify what he or she
 is observing.
+
 On August 19, 2020, the Director of Naval Intelligence—JT—as well
 as the DoD SAPCO, and I found ourselves walking into the office of
 SECDEF Mark Esper. JT came with us not because I wanted him there,
@@ -7739,11 +8081,13 @@ I could choose who attended a SECDEF briefing. In the chain of
 command, you don’t get to curate the room, you operate within it. And
 in this case, that meant bringing someone I already knew had no
 intention of helping our cause.
+
 For sessions like these, senior officials are given read-ahead
 materials, slide decks and summaries, to make sure they’re up to speed
 before the briefing. By the time we stepped into the room, the SECDEF
 had already gone through everything, so the briefing itself turned into a
 focused discussion.
+
 The Pentagon’s office had typical thick carpeting that muffled our
 footsteps and carried the faint scent of freshly polished wood. The
 SECDEF sat across from me at a long conference table, flanked by
@@ -7751,41 +8095,51 @@ advisors with stacks of folders at their elbows, ready to take notes.
 “Let’s talk next steps,” Esper said, glancing at the stack of slides in
 front of him. His tone was direct but curious; he wanted answers, and
 he wanted them yesterday. We dove in, covering everything.
+
 Esper listened intently and gave clear marching orders. “I want you
 to meet with Will Roper,” he said, referring to the Assistant Secretary of
 the Air Force for Acquisition, Technology and Logistics. “And set up a
 briefing for the National Security Advisor and the Chairman of the Joint
 Chiefs.” I assured him both were already in motion, but the
 confirmation from him added urgency to the task.
+
 Just as we started gathering our materials to leave, JT leaned back
 in his chair, a mischievous grin creeping across his face. Out of
 nowhere, he pulled a tinfoil hat from his notebook and casually slid it
 across the table toward the SECDEF.
+
 Time seemed to stop. My brain scrambled to process what I was
 seeing. I froze in disbelief. Was this really happening? The SECDEF,
 clearly taken aback, picked up the hat and turned it in his hands,
 examining it.
+
 “What is this for?” he finally asked, his tone betraying a mix of
 irritation and confusion.
+
 JT didn’t miss a beat. “You’re going to need that, sir,” he said,
 deadpan.
+
 The SECDEF’s expression hardened into something unreadable.
 Without another word, he placed the hat down on the table and looked
 at the rest of us as if to say, “Is this a joke?”
+
 The DDNI and I exchanged wide-eyed glances, both of us clearly
 thinking, “What the hell is going on? Our boss was intentionally
 sabotaging us? Again??” The air in the room was charged with the
 awkward tension of a moment that should never have happened. And
 on that note, the meeting ended.
+
 Once we filed out of the office and were back in the hallway, JT
 sped off to another meeting. I looked at the DDNI and shook my head.
 “Did that just happen?” I asked.
+
 “It happened,” he said, his tone as stunned as mine. “Unbelievable.”
 Here we were, working tirelessly to establish credibility and make
 progress, and JT had just sabotaged us once again. The fact that he felt
 so confident and emboldened to intimidate the SECDEF and make him
 feel uncomfortable pursuing the issue made me once again question
 whose team JT was playing on.
+
 The next day, the fallout began. I received a secure video call from
 Rimmer at OUSD(I&S), who was furious that we had briefed the SECDEF
 without informing them. His frustration was palpable. I looked him
@@ -7793,8 +8147,10 @@ dead in the eye and said, “How important are you”—I paused for
 dramatic effect—“if I can brief your top boss without you knowing
 about it?” He wasn’t pleased, but JT had done the damage he would
 have anyway.
+
 I only had a few months left and was determined to make every day
 count.
+
 By the end of August, I made my way to the Office of the Director of
 National Intelligence to brief DNI John Ratcliffe, along with the DDNI
 and Dr. Danielle Jackson. As we stepped into the conference room, the
@@ -7803,12 +8159,14 @@ I sat to his left. Across from me sat the Principal Deputy Director of
 National Intelligence, who always had an intense presence. Dr. Danielle
 Jackson was seated against the wall, quietly observing but ready to
 contribute if needed.
+
 Before the briefing began, a small collection of staff and aides
 filtered into the room, folders in hand, whispering among themselves.
 DNI cut through the noise with a calm but authoritative tone. “Let’s
 keep this small,” he said, dismissing the extra attendees. They hesitated
 for a moment before shuffling out, leaving just the core group. It
 immediately shifted the tone of the meeting.
+
 Ratcliffe, ever the Texan, couldn’t resist making the moment
 personal. “Isn’t it cool,” he said with a grin, “the guy who runs the
 government’s UFO program is from East Texas?” He leaned back in his
@@ -7818,6 +8176,7 @@ I smiled. “Yes, sir,” I replied, borrowing a line from my old boss,
 General James Jones. “It’s an honor to serve.” The lighthearted
 exchange set a positive tone, breaking the ice before we dove into the
 real work.
+
 The briefing itself was direct and focused. I walked DNI Ratcliffe
 through the OPLAN, laying out the framework for what we had built so
 far and what was needed to make it most effective. When we hit the
@@ -7827,13 +8186,16 @@ Ratcliffe tasked his staff with working alongside me to identify
 funding strategies, signaling that he was serious about moving this
 forward. It was refreshing to have someone at his level not only pay
 attention but take actionable steps to help.
+
 Before we wrapped up, DNI shifted the conversation to future
 briefings. “I’ve heard the National Security Advisor is very interested in
 this,” he said. “He told me he’s eager to get your briefing.”
 I nodded, meeting his gaze. “It’s already in the works, sir. We’re
 coordinating the schedule now.”
+
 Ratcliffe seemed pleased. “Good. Use the same materials you’ve
 presented here. They’re sharp.”
+
 As we gathered our materials and prepared to leave, Ratcliffe stood
 and extended a firm handshake. “Keep me in the loop on this,” he said.
 To put our funding issue into perspective: In 2020, the DoD operated
@@ -7858,6 +8220,7 @@ organizations, including OUSD(I&S). It was an opportunity to highlight
 the work we were doing and address the interference we faced from
 within the department. The IG’s office had a reputation for cutting
 through red tape and holding organizations accountable.
+
 Not surprisingly, Rimmer from OUSD(I&S) was present, along with
 our public affairs spokesperson, Susan Gough. He had a habit of inviting
 himself to meetings. True to form, Rimmer repeatedly interrupted my
@@ -7870,24 +8233,29 @@ answered all the IG’s questions and concluded the briefing, Rimmer
 hurried off to another meeting, leaving me alone with the IG’s team.
 I seized the opportunity. “You are the oversight for the department,
 correct?” I asked. “Yes,” one of them replied.
+
 “Including OUSD(I&S), right?”
 Another affirmative.
+
 “Well,” I said, “you see what happened here, right?”
 There was a brief pause before one of them nodded. “Yes.”
 “Great,” I said with a smile, “thanks for taking my brief.” Their
 subtle acknowledgment was satisfying; they had seen firsthand the
 hurdles we faced and, I hoped, would carry that insight forward in their
 oversight role.
+
 While the IG briefing underscored the internal challenges of
 advancing our mission, my next meeting took me into an entirely
 different arena: innovation. I secured a meeting with the leadership of
 In-Q-Tel, the enigmatic organization that acts as the bridge between the
 IC and cutting-edge private sector technology.
+
 In-Q-Tel’s mission is straightforward on paper: accelerate the
 adoption of innovative technologies to bolster national security. Their
 expertise in sensors, artificial intelligence, and data analysis could be
 transformative for the UAPTF, offering tools to refine our data
 collection, analyze patterns, and uncover hidden truths.
+
 Sitting at the table would be [CIA], In-Q-Tel’s Executive Vice
 President and former Deputy Director of Science and Technology at the
 CIA. [CIA] was the CIA’s gatekeeper for the Legacy Program. He was
@@ -7897,6 +8265,7 @@ door in my face. He knew everything. And now, here he was, ready to
 listen to my briefing, pretending to be just another player in the room,
 putting on a hell of a performance. You could cut the tension with a
 knife.
+
 The meeting took place at In-Q-Tel’s sleek offices, and the COVID-19
 pandemic added an eerie undertone. Masks covered faces, obscuring
 expressions. The muted atmosphere only heightened the tension. As I
@@ -7906,9 +8275,12 @@ what I had learned, what I knew. [CIA] could have done the right thing,
 knowing I was briefing Congress and senior officials across the
 government, and helped fill in some of the gaps for us, but instead, he
 sat there offering only a handful of polite, probing questions.
+
 I pressed forward, keeping my tone professional, but inside I
 seethed.
+
 When the meeting concluded, I left with a mix of emotions.
+
 Frustration, certainly. But also, surprisingly, a glimmer of hope. The
 engagement was progress, however incremental. A major gatekeeper of
 fundamental truths, of the Legacy Program, a man who had once
@@ -7933,33 +8305,41 @@ fluctuations, radio frequency emissions, gamma radiation, GPS
 anomalies, temperature changes, and acoustics. From the very first day
 it was activated, the system detected sharp spikes in radio frequency
 and gamma radiation that correlated directly with anomalous events.
+
 When an orb appeared, the sensors reacted instantly. Travis monitored
 the sensor remotely. More than once, he knew something had happened
 before I picked up the phone to call him.
+
 We regularly saw small yellow orbs, ranging from the size of golf
 balls to basketballs, rise silently from the floor or pass straight through
 walls as if they weren’t there.
+
 Sometimes they would drift directly into the path of our dog, Ze’eva,
 passing straight through her body. Each time it happened, she collapsed
 into violent tremors, her claws scraping the floor as if she were trying to
 anchor herself to something solid. She never cried out. She just shook
 until it passed. It was heartbreaking to see. Each time it happened, I felt
 like I did that night in the hospital with Jonny.
+
 Eventually, the biological effects became undeniable. Cancer spread
 rapidly through Ze’eva’s body, riddling her organs. We lost her far too
 young.
+
 This is what it all came down to in my home. Consequences. And
 those consequences remind me every day that this subject is not
 abstract, not theoretical. It is real. And it has costs that we as a species
 have only just begun to understand.
+
 For us, living under constant exposure, stress, and uncertainty took a
 toll on our bodies and health, our family dynamic, and our marriage.
+
 The psychological and emotional burden is real. Michele carried more
 than her share of that weight during those years, protecting our
 children while watching the person she loved walk deeper into
 something neither of us fully understood. While our circumstances
 could have destroyed our marriage, our bond and shared experiences
 continuously brought us closer together.
+
 While we felt alone and isolated with what we were experiencing,
 we often wondered how many more people and families around the
 world were dealing with the same circumstances.
@@ -7971,29 +8351,34 @@ world were dealing with the same circumstances.
 
 As the end of 2020 approached, my assignment as Director of the
 UAPTF drew to a close, and I faced a professional dilemma.
+
 I had built the foundation of the UAPTF, and it was working.
 Momentum was on our side, and I knew I could make more of an
 impact if I had another year to run the Task Force. Naval Intelligence
 needed me back full-time on other issues, but I respectfully requested an
 extension on my assignment.
+
 Unfortunately, the timing could not have been worse. The Navy was
 under strain, juggling pandemic impacts, urgent operational demands,
 rising maritime tensions, a lack of senior leadership at my Senior
 Executive level, and all of Congress’s attempts to appropriate funding
 for the UAPTF had been blocked by the Legacy Program.
 The Commander of ONI made it clear that ONI needed me back.
+
 They said it was not a slight against me or the UAPTF; in fact, it was a
 compliment. She valued my leadership on the UAP mission, but she also
 knew I was one of a few who could be trusted to handle the Navy’s
 other sensitive issues. The call was hers to make, and I respected it, but
 it didn’t feel right. I had a strong suspicion the hidden hand of the
 Legacy Program had something to do with the denial of my request.
+
 Starting January 1, 2021, I would resume my role at ONI. However,
 at the request of the Deputy Director of National Intelligence, I
 remained on the UAPTF as Senior Advisor. The Commander of ONI
 agreed that I should continue to assist the Task Force as appropriate,
 ensuring my experience and institutional knowledge stayed in the fight,
 even as my primary focus returned to ONI’s broader mission.
+
 It was a bittersweet moment, returning to an organization I valued
 deeply at the highest level possible—a Senior Executive, the equivalent
 of a two-star Admiral—while leaving behind a crucial initiative that had
@@ -8007,6 +8392,7 @@ The bureaucratic machinery that had long resisted serious UAP
 discussions, and the Legacy Program that wielded it, was still in place,
 and I knew that maintaining the momentum we had built would be a
 challenge for my successor.
+
 As the handoff to my successor approached, we began sketching out
 the framework for the reports requested by Congress. The deadline was
 real, and the stakes were high. I worked with the team to outline the
@@ -8028,6 +8414,7 @@ misplaced. They had watched us transform the government’s approach
 to UAP and worried that without my leadership, the Legacy Program
 would use the opportunity to get back the ground they lost and put the
 truth back in a box. Unfortunately, they were right.
+
 In my absence, the stewards of the biggest cover-up and
 disinformation campaign in the history of humanity exerted their will,
 swiftly dismantling two years of progress. Over fifty separate
@@ -8038,6 +8425,7 @@ Program pulled its bureaucratic strings to have the Pentagon create a
 new program that would replace the UAPTF. The Legacy Program’s
 actions were an affront to our tireless work and the best interest of the
 American people.
+
 Rimmer and his crew at OUSD(I&S), acting as a covert tool of the
 Legacy Program, had one mission: Put it all “back in the box.” By the
 end of 2021, they facilitated the creation of a new office,
@@ -8046,16 +8434,20 @@ Management Synchronization Group (AOIMSG). Rimmer wrote the
 memo himself and scurried like a rat down the hallway to get his boss,
 the DEPSECDEF, to sign it, thus officially seizing control of the UAP
 topic.
+
 What replaced the UAPTF was a shadow of its former self. AOIMSG
 was essentially a façade that would pretend to investigate UAP but
 would actually report to the Legacy Program.
+
 It’s a heinous narrative, one that every American should regard with
 disappointment and righteous indignation.
+
 In practice, AOIMSG would not focus on UAP at all, and instead
 would focus only on balloons and other air trash that we previously
 forwarded to another office within the DoD. AOIMSG was completely
 duplicative of another organization’s mission while keeping up the
 façade of a UAP investigation.
+
 One day I got a call from a longtime friend, Jon Estridge, who was a
 Senior Staff Member on the SSCI and Rubio’s point man on the UAP
 issue. Jon had attended a joint hearing with the SSCI and the SASC
@@ -8065,6 +8457,7 @@ SECDEF and discouraged senior military witnesses from officially
 reporting one of the most significant UAP encounters of all time. He
 also played a role in denying my request to remain the Director of
 UAPTF.
+
 In the classified setting, among dozens of senior Senators, JT had
 criticized my performance as the Director of the UAPTF. Hearing this
 obviously made my heart sink. I asked what exactly was said. JT’s
@@ -8076,6 +8469,7 @@ of the problem. It was clear my request to remain the Director of UAPTF
 was actually denied thanks to JT’s agenda. Fortunately, this was also
 clear to every Senator and staff member in that room. It’s like the
 saying goes: A tiger can’t hide its stripes.
+
 Jon reassured me that the Senators in the room saw it for exactly
 what it was, especially Rubio. They weren’t confused, and they certainly
 weren’t persuaded. To them, JT had revealed more about himself than
@@ -8084,14 +8478,17 @@ about me. Jon put it plainly:
 The only reason anyone was taking shots at you was because you had
 gotten too close to the truth and done too good a job of making us
 aware of the truth.”
+
 It was at that moment I realized that after more than thirty-two
 years of service to the U.S., it was time to retire and continue my
 mission as a private citizen with less restrictions, so I could best serve
 the American people.
+
 Around this time, I learned from some of my colleagues of a film and
 TV producer named Dan Farah, who would go on to become a close
 friend and collaborator and play a major role in bringing about
 disclosure.
+
 Dan had produced the blockbuster Ready Player One directed by
 Steven Spielberg, among other successes, and had very strong and
 senior relationships in mainstream media. He had formed relationships
@@ -8099,6 +8496,7 @@ with some of my colleagues and come to learn about the reality of the
 situation. People like Hal Puthoff and Jim Semivan thought very highly
 of him and trusted him. Fortunately, he made the decision to use his
 talents and resources to help the disclosure cause behind the scenes.
+
 My colleagues who had gone public had limited reach when it came
 to securing media opportunities. After all, we were IC and government
 guys. We knew how to operate in our world, but media was a different
@@ -8109,6 +8507,7 @@ usually brief and often paired with silly music and UFO graphics, as if
 the network had to half service the stigma and half service the news.
 We needed to reach everyone with substantial and serious reporting.
 And we needed help to do that.
+
 With this goal in mind, Dan reached out to his relationships at
 Viacom and got on the phone with decision-makers at CBS’s 60 Minutes.
 The widely respected news program offers serious, hard-hitting
@@ -8118,6 +8517,7 @@ problem was that 60 Minutes had never covered the topic of UFO/UAP
 and was afraid of the stigma. It seemed impossible to get them to cover
 the topic and to do it seriously, but Dan was determined to make it
 happen.
+
 Dan explained to the 60 Minutes team what he had learned about the
 seriousness of the UAP situation, what was at stake, how informed
 Congress had become, why the stigma around the topic wasn’t justified,
@@ -8127,10 +8527,12 @@ with him and some of my colleagues who were already public. The
 Zoom went well, and I was told the 60 Minutes team had committed to
 move forward with a report; one of the 60 Minutes producers even said
 they believed the story would be their magnum opus.
+
 Dan helped put the piece together behind the scenes, though he
 didn’t take or get any credit for it, and only a small group of us knew
 how it came together. Several of my colleagues did on-camera
 interviews, including Rubio.
+
 The historic 60 Minutes report aired in May of 2021. Bill Whitaker of
 60 Minutes opened the report with: “It’s the story of the U.S.
 Government’s grudging acknowledgement of unidentified aerial
@@ -8140,6 +8542,7 @@ and the U.S. Senate wants to know what it is. The intelligence
 committee has ordered the Director of National Intelligence and the
 Secretary of Defense to deliver a report on the mysterious sightings by
 next month.”
+
 The fourteen-minute report was not only the most serious and
 substantial mainstream news reporting done to date on the topic, it also
 informed the public about the UAPTF, how seriously Congress was
@@ -8147,28 +8550,35 @@ taking the UAP issue, and the classified and unclassified reports being
 put together per the Senate’s instructions. Most important, it was one of
 the most watched stories in the fifty-year history of 60 Minutes. It made
 a major impact.
+
 The report ended with an exchange between Rubio and Whitaker:
 Marco Rubio: “Anything that enters an airspace that’s not supposed
 to be there is a threat.”
+
 Bill Whitaker narration: “After receiving classified briefings on
 UAPs, Senator Marco Rubio called for a detailed analysis. This past
 December, while he was still head of the intelligence committee, he
 asked the Director of National Intelligence and the Pentagon to present
 Congress an unclassified report by next month. . . .”
+
 Bill Whitaker: “The Pentagon and other branches of the military
 have a long history of sort of dismissing this. What makes you think
 that this time’s gonna be different?”
+
 Marco Rubio: “We’re gonna find out when we get that report. You
 know, there’s a stigma on Capitol Hill. I mean, some of my colleagues
 are very interested in this topic and some kinda, you know, giggle when
 you bring it up. But I don’t think we can allow the stigma to keep us
 from having an answer to a very fundamental question.”
+
 Bill Whitaker: “What do you want us to do about this?”
+
 Marco Rubio: “I want us to take it seriously and have a process to
 take it seriously. I want us to have a process to analyze the data every
 time it comes in. That there be a place where this is cataloged and
 constantly analyzed, until we get some answers. Maybe it has a very
 simple answer. Maybe it doesn’t.”
+
 Watching the 60 Minutes report, especially seeing Rubio step up
 publicly like this, was a surreal and proud moment for me. The times
 they were a-changing, and the work we had done was driving that
@@ -8187,6 +8597,7 @@ the House Intelligence Committee held a historic public and bipartisan
 congressional hearing on UAP. It was chaired by Congressman André
 Carson, who had learned a lot about the cover-up and wanted to make
 the public more aware.
+
 One of the witnesses was my old boss from Naval Intelligence, Scott
 Bray. In the hearing, he mentioned the UAPTF as if it were still in
 existence. That’s because it was still operating at the time for a couple
@@ -8196,11 +8607,13 @@ encountering UAP and continued reporting it to the UAPTF. Even
 though the effort was on life support, it made me very happy that DDNI
 Bray continued to work the issue despite bureaucratic roadblocks
 created by OUSD(I&S) and the Legacy Program.
+
 Of course, I would have preferred to have been there testifying on
 behalf of Naval Intelligence and the UAPTF, but that was not possible
 given the circumstances. The hearing made headlines around the world
 and left Congress with more questions than answers. They were leaning
 in more than ever.
+
 Around this time, I was briefed on a UAP event that occurred above
 Cheyenne Mountain Air Force Base, one of the most secure facilities in
 the country, and an alternative command location for NORAD and
@@ -8210,6 +8623,7 @@ smooth surface and shimmering white appearance. It hovered above the
 base for about three minutes and then suddenly vanished before their
 eyes. Given the credibility of the witnesses and the location, this was
 very concerning.
+
 In July 2022, pressured by Congress, the DoD took a step that had
 the illusion of being historic, to make Congress feel like the DoD was
 hearing them and taking action. The DoD established the All-domain
@@ -8221,6 +8635,7 @@ all efforts—OUSD(I&S), Rimmer’s organization. Once again, a façade
 was put in place, one that would tell Congress and the American people
 that the situation is not real. The Legacy Program’s playbook is simple
 and predictable, yet sadly it has worked for decades.
+
 When AARO was stood up, Dr. Sean Kirkpatrick was appointed as its
 first Director. He was a physicist with a long background of working for
 Air Force intelligence, which is deeply involved in the Legacy Program.
@@ -8228,16 +8643,19 @@ This was the same guy who had intercepted and derailed my meeting
 with the J-2 while I was building the UAPTF. He was exactly what both
 the OUSD(I&S) and the Legacy Program wanted, a career insider who
 would help put the truth back in a box.
+
 Those of us who understood what was happening, and what was at
 stake, doubled down on our efforts, locking arms with trusted senior
 members of Congress, staffers, and IC allies to keep the truth from being
 buried. A battle waged in the shadows. The fight for truth and
 transparency didn’t die when I left the UAPTF, it simply moved to a
 different battlefield.
+
 We championed more historic UAP legislation that was proposed by
 Rubio and a bipartisan group of Congress members. The goal was to
 have it signed into law as part of the NDAA for FY 2023. The language
 was designed to fight back against the Legacy Program.
+
 Among the most notable provisions were requirements for updates
 on coordination with U.S. allies and partners to track and understand
 UAP, assessments of any health effects experienced by personnel who
@@ -8246,6 +8664,7 @@ any efforts underway in our country or allied or adversarial nations to
 capture or exploit discovered UAP. It also directed the DoD to brief
 Congress annually on a wide range of UAP-related matters. The fact that
 such language appeared in proposed legislation spoke volumes.
+
 Once again, Rubio bravely acted as patriotic leader with honorable
 principles and put the best interest of our nation above all else, despite
 knowing he, too, was now kicking a hornet’s nest. This legislation he
@@ -8253,14 +8672,17 @@ fought for mandated that AARO report directly to the DEPSECDEF and
 the Deputy Director of National Intelligence, cutting out OUSD(I&S) and
 their ability to interfere. It was a bold move meant to let Congress cut
 through the bureaucratic red tape the Legacy Program yielded.
+
 Pushback came from members of Congress who were in the pocket of
 the Legacy Program, but Rubio and others continued to fight for the
 legislation behind the scenes.
+
 Around this time, we learned that OUSD(I&S) was planning a few
 high-profile news interviews for Kirkpatrick, who would tell the public
 that there was no evidence of non-human intelligent life, no UAP crash
 retrieval program, no truth to any of it. That was his mission. To
 blatantly lie to the public.
+
 Members of Congress had access to classified intelligence proving
 that the Director of AARO was compromised and controlled by the
 Legacy Program, but the public didn’t know that and would fall victim
@@ -8268,11 +8690,13 @@ to the disinformation campaign if we didn’t find a way to win the battle
 publicly. We had to open the public’s eyes to the truth in a way that
 couldn’t be ignored and that would overcome the Legacy Program’s
 disinformation campaign.
+
 Fortunately, a secret documentary film project that Dan Farah had
 been putting together in the shadows started to gain the support and
 momentum it needed to become the most unprecedented and historic
 public-facing disclosure effort yet. A documentary entitled The Age of
 Disclosure, which Dan would direct and produce.
+
 At this point, Dan had gained unprecedented access, trust, and
 support at the highest levels of the U.S. Government, including the SSCI
 and SASC, and across the intelligence and military communities. The 60
@@ -8290,6 +8714,7 @@ that would cause an unprecedented national conversation and drive real
 change at the White House level. He intended to interview only people
 with direct knowledge of UAP and NHI as a result of their work for the
 government, no exceptions.
+
 Dan understood that many individuals he had formed relationships
 with didn’t want to step out of the shadows alone and be subject to the
 pushback, so his plan was to make the film in complete secrecy, and
@@ -8301,11 +8726,13 @@ outside of the traditional studio system, so he could keep his hands on
 the reins and truly make it off-the-grid, in the shadows with a small,
 trusted team, staying off the radar of the Legacy Program for as long as
 possible.
+
 Dan had a clear plan for how to inform the public of the very
 complicated eighty-year situation in a way that was digestible for the
 average person. He passionately reminded us that films have the unique
 power to open people’s eyes to new ideas and new information, to
 inform and drive real cultural change, not only in the U.S. but globally.
+
 Films capture an audience’s focus and mind for an extended period of
 time. They don’t just come and go like a news report or a podcast, they
 can get engrained in the zeitgeist, spread like wildfire, the flames fueled
@@ -8317,6 +8744,7 @@ If Dan executed his vision, he would help us change the course of
 history for the better and inform the public of an almost eighty-year
 cover-up of the existence of non-human intelligent life and the U.S.
 Government’s role in it. The biggest news in human history.
+
 The major news networks would never achieve this. They are all
 either compromised by the Legacy Program or afraid of the historical
 stigma around the topic. Brave, smart, and thoughtful civilian
@@ -8324,12 +8752,14 @@ journalism was the only way to make this happen.
 Dan’s plan and unique set of skills came at the perfect moment. It
 was what we needed to overcome the Legacy Program’s efforts and
 open the public’s eyes to the truth.
+
 The Age of Disclosure quickly became the plan for disclosure. Those
 of us who had uncovered the truth and knew the extent of the cover-up
 decided we would participate in the film and reveal what we lawfully
 could. We would also help Dan behind the scenes, making introductions
 to potential interview subjects and information sources and making sure
 he was aware of everything he legally could be.
+
 Among those who committed to be in the film with me were
 Secretary Rubio, Senator Mike Rounds, Senator Kirsten Gillibrand, Dr.
 Hal Puthoff, Dr. Eric Davis, Jim Semivan, Mike Gold, General James
@@ -8339,11 +8769,13 @@ Commander Fravor, Lieutenant Graves, Congressman Mike Gallagher,
 Brett Feddersen, Chris Mellon, Lue Elizondo, and many others who
 knew the truth and chose to reveal what they lawfully could to the
 public in the documentary.
+
 Those of us involved were prepared to deal with the Legacy
 Program’s pushback when it came but hoped to keep the project secret
 as long as possible. Certain authorities who were involved in my UAPTF
 were made aware so they could have Dan’s back, both if problems arose
 and to assist with getting him access to credible information and people.
+
 If the fight for disclosure was a war, The Age of Disclosure would be a
 nuclear weapon that would bring about the end of the war. We knew it
 would take a long time for Dan to make the film, to do it right, and
@@ -8355,6 +8787,7 @@ the shadows and into the light, and it would create a demand for action
 from the White House. Dan had a tremendously difficult task at hand,
 but we all believed in him, his talent as a filmmaker, and his unique
 understanding of the complicated situation.
+
 A new chapter of the fight for disclosure was beginning.
 
 
@@ -8373,6 +8806,7 @@ Program provided and tried to put the truth back in a box.
 Kirkpatrick actually did a media tour, arranged by DoD public
 relations, and assured Congress and the public there was no evidence of
 non-human intelligent life, a blatant lie.
+
 Leaders in Congress, the IC, and military who knew the truth
 became only more willing to participate in and help The Age of
 Disclosure while preparing new legislation to propose.
@@ -8384,31 +8818,38 @@ from South Dakota, along with bipartisan cosponsors like Marco Rubio,
 the UAPDA was modeled after the President John F. Kennedy
 Assassination Records Collection Act of 1992, itself a landmark in
 government transparency. The UAPDA aimed to achieve several goals:
+
 • Create a centralized UAP records collection at the National
 Archives, ensuring that records on UAP, NHI, and related
 technologies would be systematically preserved and publicly
 accessible.
+
 • Mandate timely declassification, with a presumption in favor of
 release unless expressly waived for grave national security
 reasons.
+
 • Empower the federal government with eminent domain over
 recovered technologies and biological evidence of non-human
 origin in private hands. This would allow the government to
 reclaim non-human technology given to defense contractors over
 the years.
+
 • Establish a review board of independent experts to oversee the
 disclosure process and safeguard against unchecked institutional
 control.
+
 • Legally define “Legacy Program” as any program existing before
 the act that collected, tried to reverse engineer, or exploited
 technologies of unknown origin or biological evidence of NHI,
 effectively codifying the notion that many such programs have
 operated in secrecy for decades.
+
 The importance of this legislation cannot be overstated. By placing
 the words UAP and NHI into the language of law, Congress validated
 the reality of those matters. For decades, secrecy, ridicule, and
 compartmentalization had prevented open discussion, but the UAPDA
 promised to bring oversight, transparency, and legitimacy.
+
 The UAPDA was also designed to pierce the secrecy that the Legacy
 Program and its bureaucratic protectors wielded for decades. It would
 dismantle the layers of classification that kept Congress and the public
@@ -8421,15 +8862,18 @@ excluded. What remained was the requirement to establish a UAP
 records repository and conduct periodic reviews for potential release,
 but unfortunately that would be run by the same folks who had been
 hiding the truth.
+
 That narrowing reflected the enduring influence of the Legacy
 Program, most notably their defense contractors and their lobbyists,
 who worked behind the scenes to blunt reform. Simply put, they had
 certain members of Congress in their pocket.
+
 Despite the setback, it still represented the most significant
 legislative step toward government transparency on the subject and
 made the public aware this was a real situation that had bipartisan
 support. The extreme pushback also emphasized for Congress how
 significant, active, and powerful the cover-up was.
+
 For me, the UAPDA was validation. It showed that years of effort to
 legitimize this issue inside the system had not been in vain. The act was
 proof that persistence could change the course of history, and that
@@ -8438,6 +8882,7 @@ It was only a matter of time. The UAPDA’s passage, even in a limited
 form, was a foundation, one upon which future efforts could build. We
 would take new ground with each battle, we would be relentless, and
 we would one day win the war.
+
 Meanwhile, The Age of Disclosure, the nuke being built to bring about
 the end of the disclosure war, was coming together at a level that far
 exceeded any of our hopes.
@@ -8459,6 +8904,7 @@ hidden not only from the public, but also from Congress, and backed by
 misappropriated funding. What he described was consistent with
 information he had been exposed to while supporting the UAPTF and
 through individuals connected to earlier efforts I led.
+
 Flanking him were two naval aviators, Commander David Fravor,
 one of my key witnesses during the Tic Tac investigation, and
 Lieutenant Ryan Graves, one of my key witnesses during the 2014 to
@@ -8469,10 +8915,12 @@ any nation. In Fravor’s case, the 2004 Tic Tac event had sat largely
 ignored for years. In his testimony to Congress, he said no one from the
 government ever reached out to ask about it, and it was never treated as
 important until I called him and opened the first official investigation.
+
 For the first time, these voices were not confined to closed-door
 briefings in secure facilities; they were broadcast live to the American
 public and all of humanity. Their military service and credibility lent
 weight that no amount of ridicule could erase.
+
 It was both vindicating and frustrating to watch. Vindicating,
 because these were the kinds of testimonies I had spent years providing
 to Congress long before they ever reached a public hearing. Frustrating,
@@ -8483,13 +8931,16 @@ on record before Congress, under oath, asserting that we were in
 possession of craft not made by humans, marked a significant moment
 in bringing the issue into the public domain. The genie was not going
 back in the bottle.
+
 This hearing was followed by another on November 13, 2024. Held
 by the House Oversight Committee, this one was titled Unidentified
 Anomalous Phenomena: Exposing the Truth.
+
 Retired Rear Admiral (Lower Half) Timothy Gallaudet, a good friend
 of mine, was among the witnesses. With decades of naval experience
 under his belt, Gallaudet told Congress about the 2015 events that my
 team and I investigated back with AATIP.
+
 One of the most compelling voices to emerge during the hearings
 was NASA’s Mike Gold, a veteran of both space policy and UAP
 research. Mike was a member of NASA’s UAP study team and also a
@@ -8502,6 +8953,7 @@ commercial operators, and the broader public in data-driven analysis.
 Lue Elizondo, a former DoD official, also testified about the extent of
 the cover-up, describing what he had learned about the UAP issue while
 part of my working group, AATIP.
+
 Watching my former colleagues step into the spotlight was a
 moment of deep pride for me. To see them carrying the mission
 forward, sticking their necks out, confirming the reality of the situation
@@ -8522,10 +8974,12 @@ reverse engineer technology of non-human origin. Everyone who speaks
 on camera in the film has direct knowledge of these matters as a result
 of their work for the U.S. Government and is breaking their silence with
 what they can lawfully disclose.
+
 The film is hands down the most credible, serious, and revealing
 documentary ever made about UAP, non-human intelligent life, and the
 government’s involvement with these matters. It’s a landmark work. A
 true game changer. Simply put, it is disclosure.
+
 I couldn’t be prouder to be one of the main interview subjects in the
 film and to have helped support Dan behind the scenes. I introduced
 him to a number of his interview subjects and friends who helped from
@@ -8535,10 +8989,12 @@ we could with the world in a thoughtful and credible film that will live
 on beyond any of us or any single disclosure milestone. I was honored
 when Dan gave me an Executive Producer credit in recognition of my
 help.
+
 The film premiered at the South by Southwest (SXSW) Film Festival
 in Austin, Texas, in March of 2025. For those that don’t know,
 independent films often have their debut screenings at film festivals
 before they make their distribution plans.
+
 I attended along with Hal Puthoff, Jim Semivan, Commander Fravor,
 Lieutenant Graves, Mike Gold, Admiral Gallaudet, Congressman
 Burchett, Eric Davis, Garry Nolan, and many others who supported the
@@ -8550,6 +9006,7 @@ around me as they watched and learned about all these things I had
 done in the shadows for so much of my life. Their reactions made it
 clear this film was making an impact no news report or congressional
 hearing ever could.
+
 When the film ended, it received an instant standing ovation, and
 then a dozen of us participated in a question and answer session with
 Dan Farah in front of a riveted audience that had just experienced a
@@ -8561,14 +9018,17 @@ that confirms the existence of non-human intelligent life” and said it’s
 “a once-in-a generation cultural flashpoint. It confronts an enormous
 cover-up in U.S. history with credibility, urgency, and staggering
 implications for all of us.”
+
 Fearing the impact the film would have when officially released to
 the public, the Legacy Program started orchestrating a public campaign
 to try to undermine the topic, the film, and some of us featured in it.
 The Legacy Program’s coordinated efforts laid a minefield of
 disinformation designed to shape public perception and poison the well
 before anyone could drink from it.
+
 The Empire was striking back, but they were cocky and sloppy. Their
 long-hidden hand was now showing.
+
 On June 8, 2025, a Wall Street Journal article entitled “The Pentagon
 Disinformation That Fueled America’s UFO Mythology” was published,
 written by Joel Schectman, who relied heavily on commentary from Dr.
@@ -8579,6 +9039,7 @@ AARO to literally work for elements of the Legacy Program. In this
 article, Kirpatrick does the Legacy Program’s dirty work and asserts that
 his investigation found no evidence of UAP or non-human intelligent
 life.
+
 He conveniently fails to mention that he only joined the UAP
 conversation late in the game and was never part of any of the earlier
 investigations or interagency efforts like AAWSAP/AATIP or the UAPTF.
@@ -8589,6 +9050,7 @@ to all the classified evidence we had, and yet he still boldly lied to the
 American public he serves, and humanity at large, by declaring there is
 no evidence of non-human intelligent life or technology of non-human
 origin.
+
 The article tries to conflate genuine investigation into UAP with
 disinformation, wrapping decades of effort by career intelligence
 professionals, scientists, and lawmakers into one tidy smear. While it
@@ -8596,6 +9058,7 @@ was presented as journalism, it read like a counternarrative, one that
 just happened to drop as the release plans for The Age of Disclosure were
 being figured out and as members of Congress were attempting to rally
 support for disclosure legislation.
+
 Only a few days later, on June 13, 2025, The Wall Street Journal
 published a follow-up piece by the same author titled “Was It Scrap
 Metal or an Alien Spacecraft? The Army Asked an Elite Defense Lab to
@@ -8605,22 +9068,27 @@ such labs to study unusual materials collected from UAP incidents. In
 doing so, the Journal was not just questioning one event or one
 investigation, it was signaling to the public that the entire topic should
 be treated with suspicion and mockery.
+
 The pairing of these two articles was no accident. Together, they
 were a one-two punch: The first paints the entire UAP effort as a
 disinformation campaign, the second paints the scientific inquiry behind
 it as delusional.
+
 Neither article even mentioned the findings or conclusions of
 AAWSAP/AATIP or the UAPTF, or the bipartisan UAP Disclosure Act
 fought for by leaders from both parties who had access to the classified
 facts regarding non-human intelligent life, technology of non-human
 origin, and the Legacy Program.
+
 Worse, follow-ups, meant to kick ’em when they’re down, were quickly
 orchestrated. Scientific American, a magazine once known for
 championing scientific inquiry, joined the fray.
+
 Around that same time, useful idiots and bad actors were given
 information to share on social media and elsewhere in efforts to muddy
 the waters, and compromised “journalists” spread the disinformation
 narratives they were asked to.
+
 All of these efforts were designed to prevent the maximum impact of
 historic disclosure efforts and to bury the truth. They were an active
 countermeasure, despicable actions pulled from the same playbook
@@ -8628,10 +9096,12 @@ that’s been run for decades, a form of narrative warfare, a desperate
 attempt to undermine and dull the impact of The Age of Disclosure, and
 this book, before they reached the public and before Congress got more
 support internally for disclosure.
+
 It was all part of a strategy as old as the topic itself: Discredit the
 people, discredit the process, plant undermining and dismissive stories,
 and hope the public thinks there is nothing to any of it and loses
 interest.
+
 The Legacy Program’s strategy has evolved with the times, and it
 now uses social media as a powerful tool to manipulate the public.
 There is a growing orbit of online personalities who have made
@@ -8643,6 +9113,7 @@ These self-proclaimed authorities have never been involved in
 classified investigations of UAP and NHI, never sat in a secure briefing
 room, and never been accountable for the lives and decisions that hang
 on the edge of intelligence.
+
 I was responsible for the credibility and accuracy of intelligence
 assessments briefed to Congress, senior leaders across the executive
 branch, cabinet officials, national security advisors, and the very
@@ -8657,6 +9128,7 @@ playing with fire, people who’ve never once stood in a room where
 getting it wrong had real consequences. But that doesn’t stop them from
 presenting themselves as authorities on a subject they’ve only ever
 watched from the cheap seats.
+
 For some, they’re motivated by the attention they receive on social
 media. Some have been convinced they are doing something important
 for their puppet masters. Some think they are getting access to
@@ -8665,15 +9137,18 @@ disinformation for those who want it spread, some unwittingly do the
 dirty work. Some are simply doing a job they are paid to do, and some
 are compromised. But ultimately, their purpose is to drown out serious
 discourse with noise and mockery.
+
 Social media was once hailed as the great equalizer, a platform
 where truth could rise above gatekeepers and where the public could
 speak freely. But like any powerful tool, it can be turned into a weapon.
 And it has been. Sadly, social media is the most effective tool
 disinformation agents have ever had.
+
 One of the most obvious and consistent bad actors is an employee of
 the New York Post named Steven Greenstreet, who positions himself as a
 “journalist” but is clearly less interested in the truth than he is in
 defaming anyone who reveals it.
+
 In one video, Greenstreet claims, “I have a source who told me
 Stratton was fired for being crazy.” The line is delivered without
 evidence, accountability, or concern for the truth, and it was a blatant
@@ -8681,6 +9156,7 @@ lie. Because he wraps his unverified claims and personal attacks in a
 veneer of journalism, many people unfortunately believe him, and
 damage is left in his wake. It’s not journalism. It’s professional character
 assassination. It’s defamation.
+
 This tactic of quoting “a source” to wash one’s hands of the smear
 has become a favored tool among bad-faith actors. It offers the illusion
 of credibility without the burden of verification. And in a topic already
@@ -8690,6 +9166,7 @@ Greenstreet don’t inform. They confuse. They don’t investigate. They
 provoke. And they do it intentionally, which ultimately serves the
 agenda of the Legacy Program and keeps the public from learning the
 truth.
+
 Interestingly, on an episode of the Expanding Frontiers podcast with
 Erica Lukes, released August 18, 2021, and still publicly available on
 YouTube, Greenstreet recounts his time working for the U.S. State
@@ -8697,6 +9174,7 @@ Department. He states that he held a Secret-level security clearance and
 tells the host, “I was making soft American propaganda and collecting
 taxpayers’ money to do it. I was hired as a contractor by the U.S. State
 Department, I had Secret clearance.”
+
 The casual tone and self-congratulatory amusement he displays
 while describing his role isn’t just flippant, it’s emblematic of how cocky
 and emboldened those involved in the disinformation campaign are. It’s
@@ -8706,6 +9184,7 @@ matter what. The irony of Greenstreet is he refers to himself as a
 people like me and whistleblowers of spreading misinformation, all
 while actively spreading misinformation and openly admitting that he
 was once paid by the U.S. Government to make and spread propaganda.
+
 A new layer of the disinformation campaign is manufactured by so-
 called whistleblowers stepping into the spotlight of the social media and
 podcast arena, often urged on by bad actors doing the Legacy Program’s
@@ -8714,14 +9193,17 @@ credible, but because they’re sensational, and because a hungry online
 community, desperate for any breadcrumb, eats them up without
 question and elevates these individuals as authoritative voices on the
 topic.
+
 To be clear, there are certainly credible whistleblowers who bravely
 speak up about this issue, mostly in private with Congress, but these
 planted phonies undermine the impact of the real-deal whistleblowers
 and confuse the public.
+
 These people muddy the waters because they are not credible; their
 stories are bullshit. They are loose cannons, and eventually, as planned,
 the public will realize it, with most unfortunately dismissing the topic
 as a whole.
+
 These so-called whistleblowers have different motivations for telling
 their fantastical stories. Some simply find the momentary fame
 appealing and plan to monetize it somehow. Some are convinced they
@@ -8730,23 +9212,28 @@ eye and their reputations are on the line, they feel they’re in too deep to
 change course.
 It’s all human nature, and the Legacy Program has spent decades
 learning exactly how to exploit it.
+
 What makes it worse is that some of this fiction has found its way
 into testimony before Congress, implying a reality that doesn’t exist but
 cloaked in just enough theater to suggest credibility.
 These distractions pull focus from the real work, the real history, the
 real programs, and the truth.
+
 I’ve spent most of my life in the IC, where arguments were grounded
 in data, analysis, and consequence. Observing the conversation about
 UAP and NHI on social media, where most of humanity sadly gets its
 information, is like walking into a theater of chaos—loud, fast, and
 mostly unconcerned with what’s true.
+
 In the lead-up to the public release of The Age of Disclosure and this
 book, the coordinated disinformation campaign against me went to
 another level. They even came after my family. That’s the line for me,
 and they shouldn’t have crossed it.
+
 My wife’s image was circulated in social media threads, with
 disparaging comments about her, which were then socialized by certain
 podcasters.
+
 I don’t say this for sympathy. I say it because the pattern matters,
 and it’s time the public opens their eyes and sees it for what it is,
 especially on social media. The Legacy Program’s perspective is that the
@@ -8754,22 +9241,29 @@ public doesn’t deserve to know the truth, and when they can’t refute the
 message being shared with the public, they must try to destroy the
 messenger. In the age of digital echo chambers, that destruction can be
 crowdsourced.
+
 Every time we step closer to the truth, you can watch the resistance
 light up online like a signal flare.
+
 I’ve watched how social media platforms are used not just to share
 opinions but to shape reality. Falsehoods are repeated until they stick.
 Memes replace evidence. Rage replaces rigor. And in the middle of that
 noise, critical public dialogue about the most important issues of our
 time gets drowned out.
+
 But here’s the thing about noise: It fades.
+
 Truth doesn’t.
+
 And if you’ve made it this far into the book, then you’re already
 proving the point: There are still people out there looking for truth.
 Looking for clarity on what’s real.
+
 If you let a lie echo long enough, it starts to sound like history. But
 history isn’t written by the loudest voice in the room. It’s written by
 those who lived it, who bore the weight of the decisions, who were
 there when it mattered.
+
 Despite the attempts to undermine it, I am proud to say The Age of
 Disclosure was too well executed and too powerful for the
 disinformation campaign. The film legitimately changed the course of
@@ -8779,11 +9273,13 @@ Video. People all over the world started learning the truth all at once,
 and it spread like wildfire, making an irreversible impact. Most
 importantly, the White House, Department of War, DNI, and FBI learned
 the truth.
+
 Mainstream media embraced and championed the film on an
 unprecedented level. Support poured in, from Joe Rogan to Bret Baier,
 Sean Hannity, and Jesse Watters on Fox News, to Jake Tapper, Laura
 Coates, and Elex Michaelson on CNN, to Bill Maher, ABC News, CBS
 News, the BBC, and many more.
+
 For the average person watching the film, it was a mind-blowing and
 sobering reality check to see thirty-four individuals from the
 government, military, and IC, notably including Marco Rubio—now our
@@ -8796,6 +9292,7 @@ the fact that the truth has been hidden from U.S. Presidents.
 I supported the release by stepping into the public arena,
 participating in a series of screenings, premiere events, and moderated
 discussions to bring attention to the film and the truths it revealed.
+
 I, along with a dozen others in the film, attended the New York City
 premiere in November of 2025, a few days before the public release.
 The event was held aboard the U.S. Navy’s Intrepid aircraft carrier. It
@@ -8803,6 +9300,7 @@ was a powerful moment, placing the conversation squarely in the heart
 of America’s military and aerospace history. Of course, being on a Navy
 aircraft carrier for the event had special meaning for me, Commander
 Fravor, and Lieutenant Graves, who also attended.
+
 Each event I participated in for the film reinforced the same new
 reality: The conversation around this topic had forever been changed.
 The film’s release was a major milestone for disclosure. Just as we
@@ -8818,6 +9316,7 @@ Age of Disclosure, and in response to the unprecedented national
 conversation it started and the impact of the film within the White
 House, President Trump issued a historic presidential directive for
 federal agencies to identify and declassify evidence of NHI and UAP.
+
 President Trump publicly announced, “Based on the tremendous
 interest shown, I will be directing the Secretary of War, and other
 relevant Departments and Agencies, to begin the process of identifying
@@ -8827,6 +9326,7 @@ unidentified aerial phenomena (UAP), and unidentified flying objects
 complex, but extremely interesting and important, matters.” For the
 first time in U.S. history, a sitting President started an official disclosure
 process and made disclosure a national priority.
+
 President Trump’s cabinet then worked behind the scenes to attempt
 to identify evidence held by all the federal agencies and branches of the
 military, in the hopes of determining what could safely be declassified
@@ -8844,6 +9344,7 @@ the door, handing over some files, UAP images, and UAP videos that
 were meaningful but barely scratched the surface of what they had.
 Some federal agencies had active UAP investigations open and didn’t
 want to share evidence related to ongoing classified investigations.
+
 Some simply do not want to share what they have and know because
 they do not want to lose their control over technology of non-human
 origin and the power that comes with it. Some view their fight for
@@ -8861,6 +9362,7 @@ gatekeepers feel emboldened to keep it that way. It’s also important to
 remember defense contractors play a major role in the Legacy Program,
 have years of evidence, and are not subject to the directive President
 Trump issued.
+
 As the White House faced these obstacles, I was brought in behind
 the scenes to advise and help the White House, Department of War, and
 Director of National Intelligence navigate disclosure. My meetings have
@@ -8870,6 +9372,7 @@ in the right directions, and advising them on ways to overcome the
 hurdles and on how to go about disclosing the facts to the public.
 I made it clear that my opinion is people can handle the truth, but
 they can’t handle being lied to.
+
 Following our first meeting, the White House and DNI took my
 suggestion and began messaging to the intelligence community that it is
 not looking to punish anyone who comes forward with evidence and
@@ -8884,18 +9387,21 @@ ground at these locations, where FBI agents are observing and recording
 UAP activity on a daily basis. I am receiving regular updates on these
 investigations directly from the FBI, and I’m providing my expertise to
 help them.
+
 Of all the federal agencies, the FBI has emerged as the one
 prioritizing the investigating of UAP and NHI and collaborating the
 most with the White House to follow through with the President’s
 directive for disclosure. They have made this a major priority and have
 a senior team focused on it, which is great because they are our nation’s
 best law enforcement investigators.
+
 On May 8, 2026, the first batch of UAP evidence was released by the
 White House and Department of War with the promise that it would be
 followed by a rolling disclosure process. This is because the effort to get
 the White House access to the evidence will be an ongoing effort and
 evidence can only be declassified as the White House identifies and gets
 access to it.
+
 The Department of War issued the following public statement:
 Today, the Department of War announced the initial release of new,
 never-before-seen files on Unidentified Anomalous Phenomena
@@ -8908,11 +9414,13 @@ Administration (NASA), the Federal Bureau of Investigation (FBI),
 and additional components of U.S. intelligence agencies. The
 collection will be housed on WAR.GOV/UFO and additional files will
 be released by the Department of War on a rolling basis.
+
 This release follows the direction of President Donald J. Trump
 to begin the process of identifying and declassifying government
 files related to UAP in the interest of total transparency. No other
 President or administration in history has followed through on this
 level of UAP transparency.
+
 The American people can now access the federal government’s
 declassified UAP files instantly. The latest UAP videos, photos, and
 original source documents from across the entire United States
@@ -8921,10 +9429,12 @@ administrations sought to discredit or dissuade the American people,
 President Trump is focused on providing maximum transparency to
 the public, who can ultimately make up their own minds about the
 information contained in these files.
+
 The American people have asked for more transparency on these
 topics, and President Trump is delivering. While all of the files have
 been reviewed for security purposes, many of the materials have not
 yet been analyzed for resolution of any anomalies.
+
 Secretary of War Pete Hegseth: “The Department of War is in
 lockstep with President Trump to bring unprecedented transparency
 regarding our government’s understanding of Unidentified
@@ -8933,6 +9443,7 @@ have long fueled justified speculation—and it’s time the American
 people see it for themselves. This release of declassified documents
 demonstrates the Trump Administration’s earnest commitment to
 unprecedented transparency.”
+
 Director of National Intelligence Tulsi Gabbard: “The
 American people have long sought transparency about the
 government’s knowledge of unidentified anomalous phenomena.
@@ -8943,6 +9454,7 @@ ensure a careful, comprehensive, and unprecedented review of our
 holdings to provide the American people with maximum
 transparency. Today’s release is the first in what will be an ongoing
 joint declassification and release effort.”
+
 FBI Director Kash Patel: “The FBI is proud to stand alongside
 President Trump and our interagency partners in this landmark
 release of UAP records. For the first time in history, the American
@@ -8953,6 +9465,7 @@ supporting this rolling declassification effort with the same rigor and
 integrity we bring to every national security matter. As these files
 continue to be reviewed and released, the American people can be
 confident that their security remains our highest priority.”
+
 NASA Administrator Jared Isaacman: “I applaud President
 Trump’s whole-of-government effort to bring greater transparency to
 the American people on unidentified anomalous phenomena. At
@@ -8962,8 +9475,10 @@ learn. We will remain candid about what we know to be true, what
 we have yet to understand, and all that remains to be discovered.
 Exploration and the pursuit of knowledge are core to NASA’s mission
 as we endeavor to unlock the secrets of the universe.”
+
 WAR.GOV/UFO is a dedicated Department of War webpage to
 stay up to date with the latest UAP file releases.
+
 The evidence released in the first tranche included UAP reports,
 video of UAP performing in ways no known aircraft can, reports by
 NASA astronauts of UAP in space, and even the photos of UAP above
@@ -8971,10 +9486,12 @@ the moon during the 1972 Apollo mission, which I had made the
 administration aware of, but this evidence was mostly from only the FBI
 and NASA, just two of the dozens of federal agencies, and is just a
 fraction of the evidence even they have, so this was just the start.
+
 The public interest in the first batch of declassified evidence was
 massive. The Department of War announced that WAR.GOV/UFO, the
 government’s website where you can find the evidence, was visited by
 over 1 billion users from the around the world in the first ten days.
+
 On May 22, 2026, the Department of War released the second batch
 of declassified evidence, including more UAP reports and videos. On
 June 12, 2026, just a few hours before I turned in the final edits on this
@@ -8982,6 +9499,7 @@ book, the third batch of evidence was released by the Department of
 War. Notably, it included information revealing one of the active FBI
 investigation sites. The Department of War also announced WAR.GOV/
 UFO had received 1.7 billion visits by that point.
+
 While we celebrate the progress we have made for disclosure, and
 the fact that leaders in our government are finally taking action on this
 issue, it’s important we all remember that no matter how far we have
@@ -8989,6 +9507,7 @@ come, disclosure will be a process, full of milestones, hurdles, and
 pushback. What has been declassified so far is just the tip of the iceberg.
 We are still at the beginning of the biggest paradigm shift in human
 history.
+
 The bad actors will desperately continue with their dirty tricks, the
 gatekeepers will keep pushing back against disclosure every step of the
 way. However, there are now cracks in their armor. I’ve learned there
@@ -9001,6 +9520,7 @@ they finally started to learn it. The public is more interested than ever
 and wants to learn more. They deserve to know more.
 The Trump administration now knows the truth, that we are not
 alone in the universe.
+
 Only time will tell whether President Trump and his cabinet will
 decide to tell the public all they have learned or if they will be
 convinced to keep the full truth classified. If they choose the path of
@@ -9009,6 +9529,7 @@ disinformation campaign designed to undermine me and to gaslight the
 public. If they choose the path to full disclosure, they will change the
 trajectory of our species for the better and I will proudly continue to
 work with them to thoughtfully and responsibly navigate disclosure.
+
 While the debate is happening in small private rooms, it’s clear to
 me that no matter how long it takes, the big picture will eventually be
 revealed. There are simply too many of us now who know the truth. We
@@ -9029,6 +9550,7 @@ preserve national security and strategic advantage. While there have
 been valid reasons for such caution, it has come at a cost that can no
 longer be justified. The time has come for a new approach, one that
 respects security but prioritizes progress.
+
 We now need the leadership of the Legacy Program to embrace
 disclosure. To get to that point, I have come to realize we as a people
 must acknowledge the complicated circumstances that prevent Legacy
@@ -9045,6 +9567,7 @@ appropriate oversight mechanisms. But if the priority is to finally
 understand the full scope of what has been learned, then creating a path
 for disclosure must come first. We should leave the past in the past and
 focus on the future.
+
 I’ve come to learn that we must also keep in mind that the Legacy
 Program might have been operating under legal authorities granted by
 President Harry S. Truman following the UAP crash at Roswell. If that is
@@ -9055,12 +9578,14 @@ even if that is the case, I believe an executive order publicly offering
 amnesty is still needed to get Legacy Program leadership to step
 forward, as they would otherwise fear being treated like criminals in
 the court of public opinion and the response that could lead to.
+
 As much as I would like to see people held accountable for actions I
 believe were immoral and not in the best interest of the American
 people, it’s important we get to full disclosure. I’d like to see us get to
 the following scenario: A U.S. President, now informed more than ever,
 steps forward to the podium to make the most important speech in the
 history of humanity, boldly and honestly stating:
+
 We are not the only intelligent life in the universe. There are other
 intelligent species with advanced technology. The United States is in
 possession of technology of non-human origin and so are our
@@ -9070,6 +9595,7 @@ destroy everything. As President Kennedy said when we entered the
 space race, technology has no conscience of its own, it’s up to
 mankind whether it is used for good or evil. For these reasons, there
 are learnings that we cannot yet share for national security reasons.
+
 However, the following is what I can share at this time. The United
 States is committing to leading the way as humanity enters this new
 chapter, to ensure this technology is used for the betterment of all of
@@ -9077,6 +9603,7 @@ humanity and not used for destruction and evil. To ensure that
 humanity is viewed by other intelligence species as an ally and not
 an adversary. We will lead with the best interest of not only the
 United States but all of humankind.
+
 A statement such as this, profound and measured, would ignite an era
 of innovation and discovery greater than we can imagine, and lead to
 unprecedented international collaboration, causing the leaders and
@@ -9085,6 +9612,7 @@ humans than their differences. It would validate decades of curiosity
 and speculation, providing a foundation for scientists, engineers, and
 thinkers to work together in uncovering the unknown and making the
 future better for those that come after us.
+
 Beyond the philosophical and diplomatic implications, if the
 technology that exists were to be made public, it would fundamentally
 alter life on Earth. Imagine harnessing propulsion systems that require
@@ -9096,12 +9624,14 @@ breakthroughs that extend human life and eradicate disease. Properly
 stewarded, these discoveries could improve the lives of everyone on the
 planet. Mismanaged, they could become tools of domination and
 destruction. The stakes could not be higher.
+
 Transparency, however, must be balanced. Full disclosure of
 technological advances or replication efforts would have to remain
 protected to safeguard national security. Our adversaries shouldn’t
 know everything we know and don’t know. It’s important to remember,
 we can’t tell our friends (the public and our allies) without telling our
 enemies.
+
 Congress could serve as a catalyst by directing resources toward
 uniting academia, industry, and government in a cohesive,
 multidisciplinary initiative. Academia’s role would be essential, not only
@@ -9113,10 +9643,12 @@ disciplinary thinking that breakthroughs demand. But the leadership of
 this effort must reside with the private sector, where agility, creativity,
 and rapid iteration are not constrained by bureaucratic red tape like
 government is.
+
 The government must serve as a facilitator, not a gatekeeper. It must
 respect private enterprise and academia. Venture capital and
 nongovernmental investment will be critical and provide the financial
 backbone for researchers and innovators.
+
 Make no mistake, the race is already underway. We are in a covert
 technological arms race, one far more serious than any in history. This
 is like the Manhattan Project with infinitely higher stakes. When the
@@ -9127,22 +9659,26 @@ capability so profound that the first nation to unlock all the secrets of
 this technology will hold a decisive advantage militarily, economically,
 and geopolitically for the next century and shape the course of history
 for generations to come.
+
 Reflecting on the turbulent tenure that was both my burden and my
 pride, I stand firm in the belief that we—humanity—could have soared
 beyond our current understanding and place in the universe a long time
 ago if not for the anchors of gatekeepers, complacency, and fear of the
 unknown. It is my greatest hope that despite the setbacks of the past,
 disclosure will unfold with a renewed spirit of inquiry.
+
 We must not allow for past mistakes to be repeated. We must
 demand our elected representatives fight for a future that will be
 elevated by embracing our reality, the bigger picture, UAP, NHI; to
 understand and live up to our potential, and to expand our role in the
 universe.
+
 However, the future of UAP discovery does not lie in waiting for the
 government to tell us what to think. It lies in the hands of private
 individuals and organizations who dare to ask the big questions and
 pursue the bold answers. Together, we can break free from the ways of
 the past and create progress for all of humanity.
+
 Remember, our government is by and for the people, it’s the people
 who possess the power, the boundless ingenuity and audacious spirit
 needed to push humanity into the future. Our collective curiosity is a
@@ -9158,6 +9694,7 @@ up on this mission? At first, I believed it was because I was in the right,
 or perhaps wrong, place at the right time. But the deeper I delved into
 the unknown, the more I began to suspect that my role wasn’t a matter
 of coincidence.
+
 A comment from a colleague once stopped me in my tracks: “The
 more you influence perceptions in an open-minded and optimistic
 direction, the sooner humanity will get a very public visit.” At first, I
@@ -9166,6 +9703,7 @@ extraordinary encounters I’ve investigated over the years weren’t
 random provocations? What if they were deliberate nudges? Subtle
 invitations to shift humanity’s focus, to break through our fear of the
 unknown, and to prepare us for something far greater than ourselves?
+
 From my earliest days at DIA, helping to create the first UAP
 program since Project Blue Book, to the nights spent at Skinwalker
 Ranch staring into the unexplainable, to the UAPTF days and beyond,
@@ -9175,6 +9713,7 @@ hesitation of scientists wary of ridicule, and the gatekeepers who work
 tirelessly to keep the truth buried. I’ve come to realize their driving
 force is fear. Fear of what we don’t understand. Fear of change. Fear of
 losing control.
+
 Reflecting on my journey as I write this book, I realize my role
 wasn’t to solve the entire mystery, but to light a spark in others. I
 wasn’t meant to be the one who unlocked every door, perhaps my
@@ -9182,12 +9721,14 @@ purpose was to help others realize those doors existed in the first place.
 Being a catalyst isn’t about claiming the spotlight; it’s about setting the
 first domino in motion, creating a chain reaction that can lead to
 something extraordinary.
+
 The pursuit of UAP disclosure has never been a straightforward
 path. It’s been an intricate dance of bureaucracy, power, and secrecy,
 often shadowed by resistance from within. I’ve learned that the system
 resists change not because the topic is insignificant, but because it is
 profoundly important. If it weren’t, there wouldn’t be forces working so
 hard to suppress it.
+
 From the halls of Congress to the cockpits of naval aviators, from
 private industry to the scientific community, the conversation is
 shifting. The walls of ridicule and secrecy are cracking, and those cracks
@@ -9198,6 +9739,7 @@ dedicates their life to solving the unsolved mysteries and forever
 changes the course of human history. Maybe it’s a pilot who finally feels
 safe reporting an encounter. Maybe it’s you who are inspired and go on
 to do something that changes everything.
+
 In the meantime, behind the scenes, I am quietly helping our
 nation’s leaders who are pursuing the truth and the best interest of the
 American people. When asked, I will always serve the best interest of
@@ -9205,6 +9747,7 @@ my country, and recently that has meant sharing information I’ve
 learned with those who have the clearances to hear it, pointing them in
 the right direction, and helping guide them on their own pursuit to the
 still-classified truths I discovered.
+
 Humanity’s strength lies not in its certainty but in its curiosity. We
 are, at our core, explorers—of worlds, of truths, and of ourselves. So as
 you turn the final pages of this book, keep asking questions, keep
