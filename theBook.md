@@ -1681,7 +1681,7 @@ Battelle contributed deep scientific and engineering expertise to the
 program and played a critical role in analyzing recovered materials,
 even in helping to develop containment and study protocols.
 
-EG&G, originally Edgerton, Germeshausen and Grier, was another
+EG&amp;G, originally Edgerton, Germeshausen and Grier, was another
 key player. Known for its work in high-speed photography, nuclear
 physics, and classified defense programs, EG&G supported not just
 technical aspects but also testing and infrastructure, particularly in
@@ -1901,7 +1901,7 @@ life slipped away, it left the doctor with a single, haunting message:
 
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2 id="ch9"9. The Hidden Hand Pushes Back</h2>
+<h2 id="ch9">9. The Hidden Hand Pushes Back</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 In a congressional SCIF, we briefed Senator Reid on what we had
 learned from Ryder, including our intent to store at least one recovered
