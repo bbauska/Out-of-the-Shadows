@@ -1438,11 +1438,32 @@ It's the people who possess the power, the balance ingenuity and audacious spiri
 <h2>Chapter 68. Why me?</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-Over the years, I've grappled with a haunting question. Why did I end up on this mission? At first, I believed it was because I was in the right, or perhaps wrong place at the right time. But the deeper I delved into the unknown, the more I began to suspect my role wasn't a matter of coincidence. 
+Over the years, I've grappled with a haunting question. Why did I end up on this mission? At first, 
+I believed it was because I was in the right, or perhaps wrong place at the right time. But the deeper 
+I delved into the unknown, the more I began to suspect my role wasn't a matter of coincidence. 
 
-A comment from a colleague once stopped me in my tracks. The more you influence perceptions and an open-minded and optimistic direction, the sooner humanity will get a very public visit. At first, I dismissed it as wishful thinking, yet the idea lingered. What if the extraordinary encounters I've investigated over the years weren't random provocations? What if they were doubly written edges? Settle invitations to shift humanity's focus to break through our fear the unknown, and to prepare us for something far greater than ourselves? From my earliest days at DiA, helping to create the first UAP program since Project Bluebook to the night spent at Skimwalker Ratch staring into the unexplainable to the UAPTF days and beyond, I felt the weight of both discovery and resistance. I've seen the raw fear and the eyes of pilots to scared to report their encounters, the hesitation of scientists wary of ridicule, and the gatekeepers who worked tirelessly to keep the truth buried. I've come to realize their driving force is fear. 
+A comment from a colleague once stopped me in my tracks. The more you influence perceptions and an 
+open-minded and optimistic direction, the sooner humanity will get a very public visit. At first, I 
+dismissed it as wishful thinking, yet the idea lingered. What if the extraordinary encounters I've 
+investigated over the years weren't random provocations? What if they were doubly written edges? Settle 
+invitations to shift humanity's focus to break through our fear the unknown, and to prepare us for 
+something far greater than ourselves? From my earliest days at DiA, helping to create the first UAP 
+program since Project Bluebook to the night spent at Skimwalker Ratch staring into the unexplainable 
+to the UAPTF days and beyond, I felt the weight of both discovery and resistance. I've seen the raw 
+fear and the eyes of pilots to scared to report their encounters, the hesitation of scientists wary 
+of ridicule, and the gatekeepers who worked tirelessly to keep the truth buried. I've come to realize 
+their driving force is fear. 
 
-Fear of what we don't understand, fear of change, fear, of losing control. Reflecting on my journey as I write this book, book. I realized my role wasn't to solve the Fear of change, fear of losing control. Reflecting on my journey is a right to this book. I realized my role wasn't to solve the entire mystery, but to light a spark in others. I wasn't meant to be the one who unlocked every door. Perhaps my purpose was to help others realize those doors existed in the first place. Being a catalyst isn't about claiming the spotlight. It's about setting the first dominoe motion, creating a chain reaction that can lead to something extraordinary. The pursuit of UAP disclosure has never been a straightforward path. It's been an intricate dance of bureaucracy, power, and secrecy, often shadowed by resistance from within. I've learned that the system resist change not because of the topic is insignificant, but because it is profoundly important. If it weren't, there wouldn't be forces working so hard to suppress it. 
+Fear of what we don't understand, fear of change, fear, of losing control. Reflecting on my journey as 
+I write this book, book. I realized my role wasn't to solve the Fear of change, fear of losing control. 
+Reflecting on my journey is a right to this book. I realized my role wasn't to solve the entire mystery, 
+but to light a spark in others. I wasn't meant to be the one who unlocked every door. Perhaps my purpose 
+was to help others realize those doors existed in the first place. Being a catalyst isn't about claiming 
+the spotlight. It's about setting the first dominoe motion, creating a chain reaction that can lead to 
+something extraordinary. The pursuit of UAP disclosure has never been a straightforward path. It's been 
+an intricate dance of bureaucracy, power, and secrecy, often shadowed by resistance from within. I've 
+learned that the system resist change not because of the topic is insignificant, but because it is profoundly 
+important. If it weren't, there wouldn't be forces working so hard to suppress it.
 
 From the halls of Congress to the co-pits of Naval Aviators, from private industry to the scientific community, that conversation is shifting. The walls of ridicule and secrecy are cracking, and those cracks are letting in the light. Light, they can ripple outward, inspiring others to push boundaries and challenge the status quo. Maybe it's a young scientist who listens to this book and watches the age of disclosure and then dedicates their life to solving the unsolved mysteries and forever changes the course of human history. Maybe, it's a pilot who finally feels safe reporting in a counter. Maybe it's you who are inspired and go on to do something that changes everything. In the meantime, behind the scenes, I'm quietly helping our nation's leader. you who are inspired and go on to do something that changes everything. In the meantime, behind the scenes, I'm quietly helping our nation's leaders who are pursuing the truth and the best interest of the American people. When asked, I will always serve the best interests of my country and recently that has meant sharing information I've learned with those who have the clenances to hear it, pointing them in the right direction and helping guide them on their own pursuit to the still classified truths I discovered. 
 
