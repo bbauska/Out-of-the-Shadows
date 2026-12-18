@@ -416,3 +416,18 @@ thead tr:nth-child(2) th {
   text-align: center;
   font-weight: 700;
 }
+/* For two column dl,dt,dd */
+.two-col-pairs {
+  display: grid;
+  /* Left column fits the widest term; right column takes remaining space */
+  grid-template-columns: max-content 1fr; 
+  gap: 0.75rem 1.5rem;
+}
+.two-col-pairs dt {
+  font-weight: bold;
+  grid-column: 1; /* Forces all terms into column 1 */
+}
+.two-col-pairs dd {
+  margin: 0; /* Removes default browser left-indent */
+  grid-column: 2; /* Forces all descriptions into column 2 */
+}
